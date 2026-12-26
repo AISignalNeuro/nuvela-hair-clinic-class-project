@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Enter your code{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="card auth-card">
+    <span class="eyebrow">Step 2 of 2</span>
+    <h1>Enter the code</h1>
+    <p class="muted">We sent a 6-digit code to <strong>{{ phone }}</strong>.</p>
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      {% include "partials/_form.html" %}
+      <button class="btn btn-primary btn-block" type="submit">Verify and sign in</button>
+    </form>
+    <p class="small muted" style="margin-top:14px"><a href="{% url 'accounts:login_phone' %}">Use another number or send a new code</a></p>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}My public profile{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head"><div><span class="eyebrow">Doctor dashboard</span><h1 style="margin:0">Profile &amp; specialties</h1></div></div>
+  {% include "dashboard/_doctor_tabs.html" %}
+  <section class="card" style="max-width:820px">
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      {% include "partials/_form.html" %}
+      <div><button class="btn btn-primary" type="submit">Save profile</button></div>
+    </form>
+  </section>
+</div>
+{% endblock %}

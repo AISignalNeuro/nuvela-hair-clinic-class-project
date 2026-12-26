@@ -1,0 +1,34 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Content dashboard{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head"><div><span class="eyebrow">Editor dashboard</span><h1 style="margin:0">Content &amp; reviews</h1></div><a class="btn btn-primary" href="/admin/journal/blogpost/add/">New article</a></div>
+  {% include "dashboard/_staff_tabs.html" %}
+  <div class="stats" style="margin-bottom:18px">{% for label, value in counts.items %}<div class="stat"><div class="label">{{ label }}</div><div class="value">{{ value }}</div></div>{% endfor %}</div>
+  <div class="layout-side">
+    <section class="card">
+      <h2>Patient reviews</h2>
+      <div class="table-wrap"><table class="table">
+        <thead><tr><th>Doctor</th><th>Rating</th><th>Comment</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          {% for r in reviews %}
+          <tr data-row>
+            <td>{{ r.doctor.name }}<br><span class="small muted">{{ r.created_at|date:"d M Y" }}</span></td>
+            <td>{{ r.rating|stars }}</td>
+            <td class="small" style="max-width:300px">{{ r.comment|truncatewords:22 }}</td>
+            <td><span class="badge {% if r.is_published %}badge-ok{% else %}badge-muted{% endif %}" data-published>{% if r.is_published %}Published{% else %}Hidden{% endif %}</span></td>
+            <td><form method="post" action="{% url 'dashboard:review_toggle' r.pk %}">{% csrf_token %}<button class="btn btn-ghost btn-sm" type="submit" data-ajax-toggle data-url="{% url 'dashboard:review_toggle' r.pk %}">{% if r.is_published %}Hide{% else %}Publish{% endif %}</button></form></td>
+          </tr>
+          {% empty %}<tr><td colspan="5"><div class="empty">No reviews.</div></td></tr>{% endfor %}
+        </tbody>
+      </table></div>
+      {% include "partials/_pagination.html" with page=reviews %}
+    </section>
+    <aside class="card">
+      <h3>Latest articles</h3>
+      <ul class="list">{% for p in posts %}{% with c=p|tr:"en" %}<li><a href="{{ p.get_absolute_url }}">{{ c.title|truncatewords:7 }}</a><span class="small muted">{{ p.published_at|date:"d M" }}</span></li>{% endwith %}{% endfor %}</ul>
+      <p class="small"><a href="/admin/clinic/service/">Edit treatments</a> · <a href="/admin/journal/faq/">Edit FAQ</a></p>
+    </aside>
+  </div>
+</div>
+{% endblock %}

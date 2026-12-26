@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Create your account{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="card auth-card">
+    <span class="eyebrow">Patients</span>
+    <h1>Create your account</h1>
+    <p class="muted">We will send a confirmation link to your e-mail. You can also confirm your phone with an SMS code.</p>
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      {% include "partials/_form.html" %}
+      <button class="btn btn-primary btn-block" type="submit">Create account</button>
+    </form>
+    <div class="divider">or</div>
+    <a class="btn btn-ghost btn-block" href="{% url 'accounts:login_phone' %}">Sign up with your phone (SMS code)</a>
+    <p class="small muted" style="margin-top:14px">Already registered? <a href="{% url 'accounts:login' %}">Sign in</a></p>
+  </div>
+</div>
+{% endblock %}

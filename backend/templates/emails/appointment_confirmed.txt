@@ -1,0 +1,14 @@
+Hello {{ appointment.full_name }},
+
+Your appointment is confirmed.
+
+Reference: {{ appointment.reference }}
+{% if appointment.doctor %}Doctor:    {{ appointment.doctor.name }}
+{% endif %}{% if appointment.starts_at %}When:      {{ appointment.starts_at|date:"l, d F Y · H:i" }} (Istanbul time)
+{% endif %}Where:     Nuvela Hair Clinic, Teşvikiye, Şişli, Istanbul
+
+You can view or cancel it here (up to 12 hours before the visit):
+{{ public_url }}{{ appointment.get_absolute_url }}
+
+See you soon,
+Nuvela Hair Clinic

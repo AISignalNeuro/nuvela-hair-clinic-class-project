@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <strong style="color:#fff">{{ site.name }}</strong><br>
+      {{ site.address.street }}, {{ site.address.district }}, {{ site.address.city }}<br>
+      {{ site.phone }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+    <div>
+      <a href="{% url 'appointments:request' %}">Free consultation request</a> ·
+      <a href="{% url 'clinic:gallery' %}">Results</a> ·
+      <a href="/admin/">Staff admin</a><br>
+      <span class="small">Demo project · fictional clinic · Django + PostgreSQL</span>
+    </div>
+  </div>
+</footer>

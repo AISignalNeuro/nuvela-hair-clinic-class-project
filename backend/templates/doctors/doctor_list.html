@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Find a doctor{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head">
+    <span class="eyebrow">Online appointments</span>
+    <h1>Find a doctor</h1>
+    <p>Search by name or specialty, then pick a free time in the doctor's calendar.</p>
+  </div>
+  <form method="get" class="card card-tight filters" role="search">
+    <div>{{ form.q.label_tag }}{{ form.q }}</div>
+    <div>{{ form.specialty.label_tag }}{{ form.specialty }}</div>
+    <button class="btn btn-primary" type="submit">Search</button>
+    {% if form.q.value or form.specialty.value %}<a class="btn btn-ghost" href="?q=&specialty=">Clear</a>{% endif %}
+  </form>
+  <div class="chips" style="margin:14px 0">
+    {% for s in specialties %}<a class="chip" href="?specialty={{ s.slug }}">{{ s.name }}</a>{% endfor %}
+  </div>
+  {% if doctors %}
+    <div class="grid grid-3">{% for doctor in doctors %}{% include "partials/_doctor_card.html" %}{% endfor %}</div>
+    {% include "partials/_pagination.html" with page=page_obj %}
+  {% else %}
+    <div class="empty">No doctor matches your search. Try another name or specialty.</div>
+  {% endif %}
+  {% if recent %}
+  <section class="section">
+    <h3>Recently viewed</h3>
+    <div class="row">{% for d in recent %}<a class="btn btn-ghost btn-sm" href="{{ d.get_absolute_url }}">{{ d.name }}</a>{% endfor %}</div>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Patient · {{ patient.display_name }}{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head"><div><span class="eyebrow">Patient information</span><h1 style="margin:0">{{ patient.display_name }}</h1></div><a class="btn btn-ghost" href="{% url 'dashboard:home' %}">← Dashboard</a></div>
+  <div class="layout-side">
+    <section class="card">
+      <h2>Visits{% if user.role == "DOCTOR" %} with you{% endif %}</h2>
+      <div class="table-wrap"><table class="table">
+        <thead><tr><th>Reference</th><th>When</th><th>Doctor</th><th>Treatment</th><th>Status</th></tr></thead>
+        <tbody>{% for a in visits %}<tr><td class="mono"><a href="{{ a.get_absolute_url }}">{{ a.reference }}</a></td><td>{{ a.starts_at|date:"d M Y H:i"|default:"Request" }}</td><td>{{ a.doctor.name|default:"—" }}</td><td>{% with s=a.service|tr:content_locale %}{{ s.short_title|default:"—" }}{% endwith %}</td><td><span class="badge {{ a.status|status_class }}">{{ a.get_status_display }}</span></td></tr>{% endfor %}</tbody>
+      </table></div>
+      {% with notes=visits|dictsortreversed:"created_at" %}{% for a in notes %}{% if a.note %}<p class="small" style="margin-top:12px"><strong>{{ a.reference }}:</strong> {{ a.note }}</p>{% endif %}{% endfor %}{% endwith %}
+    </section>
+    <aside class="card">
+      <h3>Contact</h3>
+      <dl class="kv small">
+        <dt>E-mail</dt><dd>{{ patient.email|default:"—" }} {% if patient.email_verified %}<span class="badge badge-ok">✓</span>{% endif %}</dd>
+        <dt>Phone</dt><dd>{{ patient.phone|default:"—" }} {% if patient.phone_verified %}<span class="badge badge-ok">✓</span>{% endif %}</dd>
+        <dt>Language</dt><dd>{{ patient.get_locale_display }}</dd>
+        <dt>Patient since</dt><dd>{{ patient.date_joined|date:"d M Y" }}</dd>
+        <dt>Total visits</dt><dd>{{ visits|length }}</dd>
+      </dl>
+    </aside>
+  </div>
+</div>
+{% endblock %}

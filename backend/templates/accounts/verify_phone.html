@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Confirm your phone{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="card auth-card">
+    <h1>Confirm your phone</h1>
+    {% if user.phone_verified %}<p class="alert alert-success">{{ user.phone }} is already confirmed. You can confirm a new number below.</p>{% endif %}
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      <input type="hidden" name="action" value="send">
+      {% include "partials/_form.html" with form=phone_form %}
+      <button class="btn btn-ghost" type="submit">{% if code_sent %}Send a new code{% else %}Send code{% endif %}</button>
+    </form>
+    {% if code_sent %}
+    <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      <input type="hidden" name="action" value="verify">
+      {% include "partials/_form.html" with form=code_form %}
+      <button class="btn btn-primary btn-block" type="submit">Confirm number</button>
+    </form>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

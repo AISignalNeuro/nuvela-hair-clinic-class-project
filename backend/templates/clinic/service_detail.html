@@ -1,0 +1,40 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}{{ copy.meta_title|default:copy.title }}{% endblock %}
+{% block description %}{{ copy.meta_description }}{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head">
+    <span class="eyebrow">{{ service.get_category_display }}</span>
+    <h1>{{ copy.title }}</h1>
+    <p>{{ copy.tagline }}</p>
+  </div>
+  <div class="layout-side">
+    <article class="card prose">
+      <p>{{ copy.intro }}</p>
+      {% for section in copy.sections %}
+        <h2 id="{{ section.id }}">{{ section.heading }}</h2>
+        {% for paragraph in section.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+        {% if section.bullets %}<ul>{% for b in section.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+      {% endfor %}
+      {% if copy.steps %}<h2>Step by step</h2><ol>{% for step in copy.steps %}<li><strong>{{ step.title }}</strong> {{ step.text }}</li>{% endfor %}</ol>{% endif %}
+      {% if copy.faqs %}<h2>Questions</h2><div class="faq">{% for faq in copy.faqs %}<details><summary>{{ faq.q }}</summary><p>{{ faq.a }}</p></details>{% endfor %}</div>{% endif %}
+    </article>
+    <aside class="stack">
+      <div class="card">
+        <p class="price" style="font-size:1.5rem;margin:0">from {{ service.price_from|money:service.currency }}{% if service.price_unit %} <span class="small muted">/ {{ service.price_unit }}</span>{% endif %}</p>
+        <dl class="kv small" style="margin-top:12px">{% for fact in service.facts %}<dt>{{ fact.key|capfirst }}</dt><dd>{{ fact.value }} {{ fact.unit|default:"" }}</dd>{% endfor %}</dl>
+        <a class="btn btn-primary btn-block" style="margin-top:14px" href="{% url 'appointments:request' %}?service={{ service.slug }}">Free consultation</a>
+      </div>
+      {% if doctors %}
+      <div class="card">
+        <h3>Doctors for this treatment</h3>
+        <ul class="list">{% for d in doctors %}<li><a href="{{ d.get_absolute_url }}">{{ d.name }}</a>{% if d.rating_avg %}<span class="small">{{ d.rating_avg|stars }}</span>{% endif %}</li>{% endfor %}</ul>
+      </div>
+      {% endif %}
+      {% if cases %}
+      <div class="card"><h3>Results</h3>{% for case in cases %}{% with c=case|tr:content_locale %}<p class="small"><strong>{{ case.grafts }} grafts · {{ case.months_after }} months</strong><br>{{ c.highlight }}</p>{% endwith %}{% endfor %}</div>
+      {% endif %}
+    </aside>
+  </div>
+</div>
+{% endblock %}

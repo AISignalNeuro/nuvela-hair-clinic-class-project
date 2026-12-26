@@ -1,0 +1,9 @@
+Hello {{ user.display_name }},
+
+Please confirm your e-mail address for your Nuvela Hair Clinic account:
+
+{{ link }}
+
+The link is valid for 3 days. If you did not create an account, you can ignore this e-mail.
+
+Nuvela Hair Clinic · Istanbul

@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Journal{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head">
+    <span class="eyebrow">Journal</span>
+    <h1>Guides written by our doctors</h1>
+  </div>
+  <form method="get" class="filters card card-tight" role="search">
+    <div><label for="q">Search articles</label><input id="q" type="search" name="q" value="{{ query }}" placeholder="e.g. cost, aftercare"></div>
+    <div><label for="category">Category</label>
+      <select id="category" name="category"><option value="">All categories</option>{% for value, label in categories %}<option value="{{ value }}" {% if category == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+    <button class="btn btn-primary" type="submit">Search</button>
+  </form>
+  <div class="grid grid-2" style="margin-top:16px">
+    {% for post in posts %}{% with copy=post|tr:content_locale %}
+    <article class="card">
+      <div class="cover {{ post.theme }}">{{ post.get_category_display }}</div>
+      <h3><a href="{{ post.get_absolute_url }}">{{ copy.title }}</a></h3>
+      <p class="small muted">{{ copy.excerpt }}</p>
+      <p class="small muted">{{ post.published_at|date:"d M Y" }} · {{ post.read_time }} min read{% if post.author %} · {{ post.author.name }}{% endif %}</p>
+    </article>{% endwith %}
+    {% empty %}<div class="empty">No articles found.</div>{% endfor %}
+  </div>
+  {% include "partials/_pagination.html" with page=page_obj %}
+</div>
+{% endblock %}

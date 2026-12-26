@@ -1,0 +1,4001 @@
+{
+ "site": {
+  "name": "Nuvela Hair Clinic",
+  "shortName": "Nuvela",
+  "legalName": "Nuvela Saç Ekim Kliniği (Demo)",
+  "city": "Istanbul",
+  "country": "TR",
+  "phone": "+90 212 000 00 00",
+  "phoneHref": "tel:+902120000000",
+  "whatsapp": "902120000000",
+  "whatsappDisplay": "+90 212 000 00 00",
+  "email": "hello@nuvela-clinic.example",
+  "address": {
+   "street": "Teşvikiye Mah. Valikonağı Cad. No: 00",
+   "district": "Şişli",
+   "postalCode": "34365",
+   "city": "İstanbul",
+   "country": "Türkiye"
+  },
+  "geo": {
+   "lat": 41.0506,
+   "lng": 28.9931
+  },
+  "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=28.9851%2C41.0458%2C29.0011%2C41.0554&layer=mapnik&marker=41.0506%2C28.9931",
+  "mapLinkUrl": "https://www.openstreetmap.org/?mlat=41.0506&mlon=28.9931#map=16/41.0506/28.9931",
+  "hours": [
+   {
+    "days": "mon-sat",
+    "open": "09:00",
+    "close": "19:00"
+   },
+   {
+    "days": "sun",
+    "open": null,
+    "close": null
+   }
+  ],
+  "socials": {
+   "instagram": "https://instagram.com/",
+   "youtube": "https://youtube.com/",
+   "facebook": "https://facebook.com/"
+  },
+  "stats": {
+   "procedures": 12000,
+   "countries": 60,
+   "rating": 4.9,
+   "reviews": 2400,
+   "years": 14
+  },
+  "airports": [
+   "IST",
+   "SAW"
+  ],
+  "currency": "EUR"
+ },
+ "services": [
+  {
+   "slug": "sapphire-fue",
+   "category": "hair",
+   "icon": "gem",
+   "art": "scalp",
+   "featured": true,
+   "popular": true,
+   "priceFrom": 2350,
+   "facts": [
+    {
+     "key": "duration",
+     "value": "6–8",
+     "unit": "hours"
+    },
+    {
+     "key": "grafts",
+     "value": "2,500–4,500",
+     "unit": "grafts"
+    },
+    {
+     "key": "anesthesia",
+     "value": "local",
+     "unit": null
+    },
+    {
+     "key": "recovery",
+     "value": "7–10",
+     "unit": "days"
+    },
+    {
+     "key": "results",
+     "value": "9–12",
+     "unit": "months"
+    },
+    {
+     "key": "stay",
+     "value": "3",
+     "unit": "nights"
+    }
+   ]
+  },
+  {
+   "slug": "dhi-hair-transplant",
+   "category": "hair",
+   "icon": "pen",
+   "art": "scalp",
+   "featured": true,
+   "priceFrom": 2850,
+   "facts": [
+    {
+     "key": "duration",
+     "value": "7–9",
+     "unit": "hours"
+    },
+    {
+     "key": "grafts",
+     "value": "2,000–3,500",
+     "unit": "grafts"
+    },
+    {
+     "key": "anesthesia",
+     "value": "local",
+     "unit": null
+    },
+    {
+     "key": "recovery",
+     "value": "5–7",
+     "unit": "days"
+    },
+    {
+     "key": "results",
+     "value": "9–12",
+     "unit": "months"
+    },
+    {
+     "key": "stay",
+     "value": "3",
+     "unit": "nights"
+    }
+   ]
+  },
+  {
+   "slug": "womens-hair-transplant",
+   "category": "women",
+   "icon": "female",
+   "art": "female",
+   "featured": true,
+   "priceFrom": 2650,
+   "facts": [
+    {
+     "key": "duration",
+     "value": "6–8",
+     "unit": "hours"
+    },
+    {
+     "key": "grafts",
+     "value": "1,500–3,000",
+     "unit": "grafts"
+    },
+    {
+     "key": "anesthesia",
+     "value": "local",
+     "unit": null
+    },
+    {
+     "key": "recovery",
+     "value": "5–7",
+     "unit": "days"
+    },
+    {
+     "key": "results",
+     "value": "10–12",
+     "unit": "months"
+    },
+    {
+     "key": "stay",
+     "value": "3",
+     "unit": "nights"
+    }
+   ]
+  },
+  {
+   "slug": "beard-transplant",
+   "category": "facial",
+   "icon": "beard",
+   "art": "beard",
+   "featured": true,
+   "priceFrom": 1950,
+   "facts": [
+    {
+     "key": "duration",
+     "value": "4–6",
+     "unit": "hours"
+    },
+    {
+     "key": "grafts",
+     "value": "1,500–3,000",
+     "unit": "grafts"
+    },
+    {
+     "key": "anesthesia",
+     "value": "local",
+     "unit": null
+    },
+    {
+     "key": "recovery",
+     "value": "5–7",
+     "unit": "days"
+    },
+    {
+     "key": "results",
+     "value": "6–12",
+     "unit": "months"
+    },
+    {
+     "key": "stay",
+     "value": "2",
+     "unit": "nights"
+    }
+   ]
+  },
+  {
+   "slug": "eyebrow-transplant",
+   "category": "facial",
+   "icon": "brow",
+   "art": "brow",
+   "featured": true,
+   "priceFrom": 1650,
+   "facts": [
+    {
+     "key": "duration",
+     "value": "3–4",
+     "unit": "hours"
+    },
+    {
+     "key": "grafts",
+     "value": "300–700",
+     "unit": "grafts"
+    },
+    {
+     "key": "anesthesia",
+     "value": "local",
+     "unit": null
+    },
+    {
+     "key": "recovery",
+     "value": "5–7",
+     "unit": "days"
+    },
+    {
+     "key": "results",
+     "value": "6–10",
+     "unit": "months"
+    },
+    {
+     "key": "stay",
+     "value": "2",
+     "unit": "nights"
+    }
+   ]
+  },
+  {
+   "slug": "prp-therapy",
+   "category": "treatment",
+   "icon": "drop",
+   "art": "scalp",
+   "featured": true,
+   "priceFrom": 150,
+   "priceUnit": "session",
+   "facts": [
+    {
+     "key": "duration",
+     "value": "45–60",
+     "unit": "minutes"
+    },
+    {
+     "key": "sessions",
+     "value": "3–4",
+     "unit": "sessions"
+    },
+    {
+     "key": "anesthesia",
+     "value": "topical",
+     "unit": null
+    },
+    {
+     "key": "recovery",
+     "value": "0",
+     "unit": "days"
+    },
+    {
+     "key": "results",
+     "value": "3–6",
+     "unit": "months"
+    }
+   ]
+  },
+  {
+   "slug": "hair-mesotherapy",
+   "category": "treatment",
+   "icon": "sparkle",
+   "art": "female",
+   "featured": false,
+   "priceFrom": 120,
+   "priceUnit": "session",
+   "facts": [
+    {
+     "key": "duration",
+     "value": "30–45",
+     "unit": "minutes"
+    },
+    {
+     "key": "sessions",
+     "value": "4–6",
+     "unit": "sessions"
+    },
+    {
+     "key": "anesthesia",
+     "value": "topical",
+     "unit": null
+    },
+    {
+     "key": "recovery",
+     "value": "0",
+     "unit": "days"
+    },
+    {
+     "key": "results",
+     "value": "2–4",
+     "unit": "months"
+    }
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "slug": "sapphire-fue-3800-norwood-4",
+   "service": "sapphire-fue",
+   "art": "scalp",
+   "grafts": 3800,
+   "age": 34,
+   "gender": "male",
+   "country": "GB",
+   "months": 12,
+   "severity": 4,
+   "seed": 11,
+   "featured": true
+  },
+  {
+   "slug": "dhi-2600-hairline",
+   "service": "dhi-hair-transplant",
+   "art": "scalp",
+   "grafts": 2600,
+   "age": 29,
+   "gender": "male",
+   "country": "DE",
+   "months": 10,
+   "severity": 2,
+   "seed": 27,
+   "featured": true
+  },
+  {
+   "slug": "beard-2200-full-design",
+   "service": "beard-transplant",
+   "art": "beard",
+   "grafts": 2200,
+   "age": 31,
+   "gender": "male",
+   "country": "SA",
+   "months": 9,
+   "severity": 4,
+   "seed": 5,
+   "featured": true
+  },
+  {
+   "slug": "eyebrow-550-reconstruction",
+   "service": "eyebrow-transplant",
+   "art": "brow",
+   "grafts": 550,
+   "age": 38,
+   "gender": "female",
+   "country": "NL",
+   "months": 8,
+   "severity": 4,
+   "seed": 19,
+   "featured": false
+  },
+  {
+   "slug": "womens-2100-part-line",
+   "service": "womens-hair-transplant",
+   "art": "female",
+   "grafts": 2100,
+   "age": 42,
+   "gender": "female",
+   "country": "FR",
+   "months": 12,
+   "severity": 3,
+   "seed": 33,
+   "featured": true
+  },
+  {
+   "slug": "sapphire-fue-4500-crown",
+   "service": "sapphire-fue",
+   "art": "scalp",
+   "grafts": 4500,
+   "age": 45,
+   "gender": "male",
+   "country": "US",
+   "months": 14,
+   "severity": 5,
+   "seed": 41,
+   "featured": false
+  },
+  {
+   "slug": "dhi-3000-unshaven",
+   "service": "dhi-hair-transplant",
+   "art": "scalp",
+   "grafts": 3000,
+   "age": 36,
+   "gender": "male",
+   "country": "AE",
+   "months": 11,
+   "severity": 3,
+   "seed": 8,
+   "featured": false
+  },
+  {
+   "slug": "beard-1600-cheek-line",
+   "service": "beard-transplant",
+   "art": "beard",
+   "grafts": 1600,
+   "age": 27,
+   "gender": "male",
+   "country": "IE",
+   "months": 8,
+   "severity": 3,
+   "seed": 14,
+   "featured": false
+  },
+  {
+   "slug": "eyebrow-380-density",
+   "service": "eyebrow-transplant",
+   "art": "brow",
+   "grafts": 380,
+   "age": 30,
+   "gender": "female",
+   "country": "TR",
+   "months": 7,
+   "severity": 3,
+   "seed": 52,
+   "featured": false
+  }
+ ],
+ "doctors": [
+  {
+   "slug": "selin-aras",
+   "name": "Dr. Selin Aras",
+   "initials": "SA",
+   "years": 14,
+   "languages": [
+    "tr",
+    "en",
+    "de"
+   ],
+   "hue": 182
+  },
+  {
+   "slug": "kerem-yalcin",
+   "name": "Dr. Kerem Yalçın",
+   "initials": "KY",
+   "years": 11,
+   "languages": [
+    "tr",
+    "en"
+   ],
+   "hue": 205
+  },
+  {
+   "slug": "leyla-demir",
+   "name": "Dr. Leyla Demir",
+   "initials": "LD",
+   "years": 9,
+   "languages": [
+    "tr",
+    "en",
+    "ar"
+   ],
+   "hue": 34
+  },
+  {
+   "slug": "ayse-korkmaz",
+   "name": "Ayşe Korkmaz",
+   "initials": "AK",
+   "years": 8,
+   "languages": [
+    "tr",
+    "en",
+    "ar",
+    "de"
+   ],
+   "hue": 330
+  }
+ ],
+ "packages": [
+  {
+   "slug": "essential",
+   "priceFrom": 2350,
+   "technique": "sapphire-fue",
+   "popular": false,
+   "includes": [
+    "consultation",
+    "procedure",
+    "medication",
+    "hotel4",
+    "nights2",
+    "transfer",
+    "interpreter",
+    "firstWash",
+    "aftercareKit",
+    "prp1",
+    "followUp6"
+   ]
+  },
+  {
+   "slug": "comfort",
+   "priceFrom": 2850,
+   "technique": "sapphire-fue",
+   "popular": true,
+   "includes": [
+    "consultation",
+    "procedure",
+    "medication",
+    "hotel5",
+    "nights3",
+    "vipTransfer",
+    "interpreter",
+    "firstWash",
+    "aftercareKit",
+    "prp2",
+    "followUp12",
+    "certificate"
+   ]
+  },
+  {
+   "slug": "premium",
+   "priceFrom": 3650,
+   "technique": "dhi-hair-transplant",
+   "popular": false,
+   "includes": [
+    "consultation",
+    "procedure",
+    "medication",
+    "hotelBosphorus",
+    "nights4",
+    "chauffeur",
+    "interpreter",
+    "firstWash",
+    "aftercareKit",
+    "prp3",
+    "followUp24",
+    "certificate",
+    "companion",
+    "cityTour"
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "slug": "hair-transplant-cost-turkey",
+   "category": "costs",
+   "publishedAt": "2026-09-18",
+   "readTime": 7,
+   "theme": "gold",
+   "icon": "tag",
+   "author": "ayse-korkmaz",
+   "featured": true
+  },
+  {
+   "slug": "sapphire-fue-vs-dhi",
+   "category": "techniques",
+   "publishedAt": "2026-09-02",
+   "readTime": 6,
+   "theme": "turquoise",
+   "icon": "gem",
+   "author": "kerem-yalcin",
+   "featured": true
+  },
+  {
+   "slug": "aftercare-first-14-days",
+   "category": "aftercare",
+   "publishedAt": "2026-08-21",
+   "readTime": 6,
+   "theme": "teal",
+   "icon": "drop",
+   "author": "selin-aras",
+   "featured": false
+  },
+  {
+   "slug": "istanbul-trip-planner",
+   "category": "travel",
+   "publishedAt": "2026-08-05",
+   "readTime": 5,
+   "theme": "navy",
+   "icon": "plane",
+   "author": "ayse-korkmaz",
+   "featured": false
+  },
+  {
+   "slug": "choose-safe-clinic-turkey",
+   "category": "guides",
+   "publishedAt": "2026-07-22",
+   "readTime": 7,
+   "theme": "rose",
+   "icon": "shield",
+   "author": "selin-aras",
+   "featured": false
+  },
+  {
+   "slug": "hair-growth-timeline",
+   "category": "aftercare",
+   "publishedAt": "2026-07-08",
+   "readTime": 5,
+   "theme": "sage",
+   "icon": "calendar",
+   "author": "leyla-demir",
+   "featured": false
+  }
+ ],
+ "testimonials": [
+  {
+   "id": "t1",
+   "name": "James W.",
+   "country": "GB",
+   "rating": 5,
+   "service": "sapphire-fue"
+  },
+  {
+   "id": "t2",
+   "name": "Markus H.",
+   "country": "DE",
+   "rating": 5,
+   "service": "dhi-hair-transplant"
+  },
+  {
+   "id": "t3",
+   "name": "Omar A.",
+   "country": "SA",
+   "rating": 5,
+   "service": "beard-transplant"
+  },
+  {
+   "id": "t4",
+   "name": "Sophie V.",
+   "country": "NL",
+   "rating": 5,
+   "service": "womens-hair-transplant"
+  },
+  {
+   "id": "t5",
+   "name": "Daniel K.",
+   "country": "IE",
+   "rating": 4,
+   "service": "sapphire-fue"
+  },
+  {
+   "id": "t6",
+   "name": "Lina M.",
+   "country": "AE",
+   "rating": 5,
+   "service": "eyebrow-transplant"
+  }
+ ],
+ "locales": {
+  "en": {
+   "services": {
+    "sapphire-fue": {
+     "title": "Sapphire FUE Hair Transplant",
+     "shortTitle": "Sapphire FUE",
+     "tagline": "Finer channels, faster healing, natural density.",
+     "summary": "Our most requested technique: follicles are placed into micro-channels opened with sapphire blades for dense, natural results and quick healing.",
+     "intro": "Sapphire FUE is a refinement of classic Follicular Unit Extraction. Grafts are harvested one by one from the donor area, then implanted into tiny V-shaped channels opened with blades made of polished sapphire instead of steel. The sharper, smoother edge creates cleaner incisions, which means less tissue trauma, minimal scabbing and the ability to place grafts closer together for higher density.",
+     "sections": [
+      {
+       "id": "how-it-works",
+       "heading": "How Sapphire FUE works",
+       "paragraphs": [
+        "After mapping your donor capacity and designing your new hairline together, your surgeon extracts individual follicular units from the back and sides of the scalp using a micro-punch of 0.6–0.8 mm. The grafts are sorted under magnification and kept in a cooled holding solution to protect them.",
+        "The recipient channels are then opened with sapphire blades whose size is matched to each graft. Your surgeon controls the angle and direction of every channel so the new hair grows in the same pattern as your natural hair, the single most important factor in an undetectable result."
+       ]
+      },
+      {
+       "id": "why-sapphire",
+       "heading": "What makes sapphire blades different?",
+       "paragraphs": [
+        "Sapphire is extremely hard and can be polished to a very fine, smooth edge that stays sharp throughout the procedure. Compared with steel slits, the channels are more uniform and heal faster, which is why most patients look socially presentable after seven to ten days.",
+        "It is worth knowing that the extraction step is identical to classic FUE: the blade refines the implantation stage. That is why we always stress that surgeon experience and planning matter more than the label on the technique."
+       ],
+       "bullets": [
+        "Smaller, cleaner micro-channels",
+        "Less redness, swelling and scabbing",
+        "Higher graft density per cm²",
+        "No linear scar in the donor area"
+       ]
+      },
+      {
+       "id": "recovery",
+       "heading": "Recovery and results",
+       "paragraphs": [
+        "Tiny scabs form in the first days and are gently removed during your professional washes. Around weeks two to six the transplanted hairs shed; this is normal and called shock loss. New growth starts in months three to four, density builds visibly by month six and the final result is usually seen between months nine and twelve."
+       ]
+      }
+     ],
+     "benefits": [
+      "Natural hairline designed around your facial proportions",
+      "Quick healing with minimal visible marks",
+      "Up to 4,500 grafts in a single session when the donor area allows",
+      "Ideal for men with Norwood 2–6 hair loss"
+     ],
+     "candidates": [
+      "Men with stable pattern hair loss",
+      "Patients with a healthy, dense donor area",
+      "Anyone wanting maximum coverage in one session",
+      "Patients correcting an older, less natural transplant"
+     ],
+     "steps": [
+      {
+       "title": "Planning & hairline design",
+       "text": "Your surgeon draws the hairline, counts grafts and confirms the plan with you."
+      },
+      {
+       "title": "Local anesthesia",
+       "text": "Needle-free or micro-needle anesthesia keeps the procedure comfortable."
+      },
+      {
+       "title": "Graft extraction",
+       "text": "Follicles are harvested one by one and stored in a cooled solution."
+      },
+      {
+       "title": "Sapphire channels & implantation",
+       "text": "Channels are opened at the natural angle and grafts are placed."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Is Sapphire FUE painful?",
+       "a": "You will feel the local anesthetic for a few minutes at the start. After that most patients relax, watch films or sleep. Mild tightness is common for two to three days and is managed with simple painkillers."
+      },
+      {
+       "q": "Do I need to shave my head?",
+       "a": "For larger sessions the donor area and usually the recipient area are shaved. If you need fewer grafts, ask about unshaven DHI, where only small donor zones are trimmed."
+      },
+      {
+       "q": "How many grafts will I need?",
+       "a": "It depends on the area to cover and the density you want. Typical sessions range from 2,500 to 4,500 grafts. Send us four photos and we will give you a personal estimate."
+      },
+      {
+       "q": "Will the result look natural?",
+       "a": "Yes, when channels follow your natural hair direction and the hairline is designed with irregular, single-hair grafts at the front. That design work is where most of our time goes."
+      }
+     ],
+     "metaTitle": "Sapphire FUE Hair Transplant in Istanbul",
+     "metaDescription": "Sapphire FUE hair transplant in Istanbul from €2,350 all-inclusive: natural hairline design, up to 4,500 grafts, hotel, VIP transfer and 12-month aftercare."
+    },
+    "dhi-hair-transplant": {
+     "title": "DHI Hair Transplant (Choi Implanter)",
+     "shortTitle": "DHI",
+     "tagline": "Precision implantation, shaved or unshaven.",
+     "summary": "Grafts are implanted directly with a Choi pen, giving precise control of angle and depth. Excellent for hairlines and unshaven procedures.",
+     "intro": "Direct Hair Implantation (DHI) uses a specialised Choi implanter pen to place each graft directly into the scalp. Because the channel is created and filled in a single motion, your surgeon has fine control over the depth, angle and direction of every hair. DHI is particularly suited to hairline refinement, increasing density between existing hairs and unshaven procedures.",
+     "sections": [
+      {
+       "id": "how-it-works",
+       "heading": "How DHI works",
+       "paragraphs": [
+        "The extraction phase is the same as FUE: grafts are harvested individually from the donor area. Each graft is then loaded into a hollow needle inside the Choi pen. Pens come in different diameters, so we can match the pen to single-, double- or triple-hair grafts.",
+        "The surgeon presses the pen into the scalp at the planned angle and the graft is released at exactly the right depth. Several pens are used in rotation by our technicians so grafts spend as little time outside the body as possible."
+       ]
+      },
+      {
+       "id": "unshaven",
+       "heading": "Unshaven DHI",
+       "paragraphs": [
+        "Because DHI can implant between existing hairs, many patients choose an unshaven procedure. Only narrow strips in the donor area are trimmed and are hidden by the surrounding hair, so you can return to work with almost no visible sign of surgery."
+       ],
+       "bullets": [
+        "Best for sessions up to ~2,500 grafts",
+        "Ideal for hairline refinement and density boosts",
+        "Discreet, with minimal visible downtime"
+       ]
+      },
+      {
+       "id": "dhi-vs-fue",
+       "heading": "DHI or Sapphire FUE?",
+       "paragraphs": [
+        "DHI is slower per graft and usually allows slightly fewer grafts in one day, but it offers maximum control in delicate zones. Sapphire FUE is more efficient for large areas. In practice we often combine both: Sapphire FUE for the mid-scalp and crown, DHI for the hairline. Your doctor will recommend the right mix after assessing your photos."
+       ]
+      }
+     ],
+     "benefits": [
+      "Precise control of angle, depth and direction",
+      "Implantation between existing hair without damaging it",
+      "Unshaven option for discreet recovery",
+      "Shorter time grafts spend outside the body"
+     ],
+     "candidates": [
+      "Patients with early-stage hair loss (Norwood 2–4)",
+      "Hairline lowering or refinement",
+      "Density boosts in thinning areas",
+      "Patients who cannot shave for work or personal reasons"
+     ],
+     "steps": [
+      {
+       "title": "Design & graft count",
+       "text": "The hairline is drawn and pens are matched to graft sizes."
+      },
+      {
+       "title": "Comfortable anesthesia",
+       "text": "Local anesthesia numbs both donor and recipient areas."
+      },
+      {
+       "title": "Extraction",
+       "text": "Grafts are harvested individually with a micro-punch."
+      },
+      {
+       "title": "Direct implantation",
+       "text": "Each graft is implanted with a Choi pen at the planned angle."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Is DHI better than FUE?",
+       "a": "Neither is universally better. DHI excels at precision and unshaven work; Sapphire FUE is more efficient for large areas. Results depend most on the surgeon's planning and skill."
+      },
+      {
+       "q": "How long does a DHI session take?",
+       "a": "Usually seven to nine hours including breaks and lunch. Large cases may be split across two consecutive days."
+      },
+      {
+       "q": "Why does DHI cost more?",
+       "a": "DHI requires more single-use implanter needles and more surgical team time per graft, which increases the cost of the procedure."
+      },
+      {
+       "q": "Can women have DHI?",
+       "a": "Yes. Unshaven DHI is often our first choice for women because existing hair can stay long and cover the treated area."
+      }
+     ],
+     "metaTitle": "DHI Hair Transplant in Istanbul (Choi Pen)",
+     "metaDescription": "DHI hair transplant in Istanbul with Choi implanter pens, shaved or unshaven, from €2,850 all-inclusive. Precise hairlines, discreet recovery, 12-month aftercare."
+    },
+    "womens-hair-transplant": {
+     "title": "Women's Hair Transplant",
+     "shortTitle": "Women's transplant",
+     "tagline": "Restore density without cutting your hair short.",
+     "summary": "Long-hair, unshaven techniques for widening parts, high foreheads and traction alopecia, planned by doctors who specialise in female hair loss.",
+     "intro": "Female hair loss is different from male pattern baldness. It is often diffuse, follows the part line or affects the temples, and can have hormonal, nutritional or traction-related causes. That is why every women's transplant at Nuvela starts with a medical evaluation, and why we usually recommend unshaven DHI so your existing hair can stay long.",
+     "sections": [
+      {
+       "id": "causes",
+       "heading": "Understanding female hair loss",
+       "paragraphs": [
+        "Before recommending surgery we look at the cause. Blood tests for iron, thyroid function and vitamin D are reviewed, and we ask about hormonal changes, medication and hairstyles that pull on the hair. Some women respond well to medical treatment, PRP or mesotherapy alone.",
+        "A transplant is ideal when the hair loss is stable and localised, for example a widening part, a high or uneven hairline, thinning temples, scars or traction alopecia."
+       ]
+      },
+      {
+       "id": "technique",
+       "heading": "Our long-hair technique",
+       "paragraphs": [
+        "Grafts are taken from small, discreetly trimmed windows in the donor area that are hidden under your hair. They are then implanted between existing hairs with fine Choi pens, following the natural direction of your part and hairline."
+       ],
+       "bullets": [
+        "No full shave required",
+        "Feminine hairline design with soft, irregular edges",
+        "Can be combined with PRP to support existing hair"
+       ]
+      },
+      {
+       "id": "results",
+       "heading": "What to expect",
+       "paragraphs": [
+        "Most women return to normal social life within a week. Transplanted hair sheds in the first weeks and regrows from month three. Because new hair grows among existing hair, the improvement in density becomes visible gradually and looks completely natural."
+       ]
+      }
+     ],
+     "benefits": [
+      "Unshaven procedure: keep your length",
+      "Doctor-led medical evaluation of the cause",
+      "Soft, feminine hairline design",
+      "Discreet recovery within about a week"
+     ],
+     "candidates": [
+      "Widening part or thinning crown with a stable cause",
+      "High or uneven hairline, including hairline lowering",
+      "Traction alopecia from tight hairstyles",
+      "Scars from surgery or injury"
+     ],
+     "steps": [
+      {
+       "title": "Medical evaluation",
+       "text": "We review blood tests, history and trichoscopy before surgery."
+      },
+      {
+       "title": "Discreet donor windows",
+       "text": "Small zones are trimmed and hidden under your hair."
+      },
+      {
+       "title": "Long-hair implantation",
+       "text": "Grafts are placed between existing hairs with fine pens."
+      },
+      {
+       "title": "PRP support",
+       "text": "An optional PRP session strengthens existing follicles."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Will I have to shave my head?",
+       "a": "No. We use small trimmed donor windows hidden under your hair, and implant between existing hairs without shaving."
+      },
+      {
+       "q": "Am I a candidate?",
+       "a": "If your hair loss is stable and localised, very likely. Diffuse thinning with an active cause is usually treated medically first."
+      },
+      {
+       "q": "Can I colour my hair afterwards?",
+       "a": "Wait at least four weeks before colouring or chemical treatments, and use gentle products recommended by your doctor."
+      },
+      {
+       "q": "Is it safe during menopause?",
+       "a": "Yes, provided the hair loss is stable. We may combine the transplant with medical treatment to protect your existing hair."
+      }
+     ],
+     "metaTitle": "Unshaven Women's Hair Transplant in Istanbul",
+     "metaDescription": "Unshaven women's hair transplant in Istanbul for widening parts, high foreheads and traction alopecia. Medical evaluation, feminine hairline design, from €2,650."
+    },
+    "beard-transplant": {
+     "title": "Beard & Moustache Transplant",
+     "shortTitle": "Beard transplant",
+     "tagline": "A fuller, sharper beard designed around your face.",
+     "summary": "Fill patchy areas, define your cheek line or build a full beard and moustache with single-hair grafts placed at the natural angle.",
+     "intro": "A beard transplant moves follicles (usually from the back of the scalp) to the cheeks, jawline, chin and moustache. Because facial hair grows at very low angles and in changing directions, beard work demands meticulous planning. We design the shape with you, then implant mostly single-hair grafts for a soft, natural look.",
+     "sections": [
+      {
+       "id": "design",
+       "heading": "Designing your beard",
+       "paragraphs": [
+        "Your beard should suit your face shape, age and style. We discuss the cheek line, neckline, moustache connection and density, then draw the design so you can see it before surgery. Many patients only need to fill gaps; others want a complete full-beard design."
+       ],
+       "bullets": [
+        "Patchy beard correction",
+        "Cheek line & jawline definition",
+        "Moustache and goatee reconstruction",
+        "Scar camouflage"
+       ]
+      },
+      {
+       "id": "procedure",
+       "heading": "The procedure",
+       "paragraphs": [
+        "Grafts are extracted with FUE from the donor area, where hair texture is closest to facial hair. Implantation is done with fine sapphire blades or DHI pens at a very acute angle, following the direction of natural beard growth. The procedure takes four to six hours under local anesthesia."
+       ]
+      },
+      {
+       "id": "recovery",
+       "heading": "Healing and growth",
+       "paragraphs": [
+        "Small crusts around each graft fall off within five to seven days. You can usually shave with a trimmer after around ten days. Transplanted hairs shed in the first weeks and regrow from month three; the full result is typically visible after six to twelve months and can be shaved and styled like natural beard hair."
+       ]
+      }
+     ],
+     "benefits": [
+      "Permanent, natural facial hair",
+      "Custom design for your face shape",
+      "Single-hair grafts for soft edges",
+      "Shave and style normally once grown"
+     ],
+     "candidates": [
+      "Men with patchy or thin beard growth",
+      "Patients wanting a defined cheek line or moustache",
+      "Scars on the face from injury, surgery or acne",
+      "Anyone with a good donor area on the scalp"
+     ],
+     "steps": [
+      {
+       "title": "Shape design",
+       "text": "We draw your beard line and agree the density together."
+      },
+      {
+       "title": "Local anesthesia",
+       "text": "Face and donor area are numbed for a comfortable session."
+      },
+      {
+       "title": "FUE extraction",
+       "text": "Fine grafts are harvested from the back of the scalp."
+      },
+      {
+       "title": "Low-angle implantation",
+       "text": "Each hair is placed following natural beard direction."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "How many grafts does a beard need?",
+       "a": "Filling gaps can need 1,000–1,500 grafts, while a full beard and moustache design typically uses 2,500–3,000."
+      },
+      {
+       "q": "When can I shave?",
+       "a": "Most patients can use a trimmer after about ten days and a razor after about one month."
+      },
+      {
+       "q": "Will it leave scars on my face?",
+       "a": "The micro-channels are tiny and heal without visible marks. Slight redness fades within a week or two."
+      },
+      {
+       "q": "Can I combine it with a hair transplant?",
+       "a": "Sometimes, if your donor area is strong enough. We will check donor capacity carefully so your scalp is never over-harvested."
+      }
+     ],
+     "metaTitle": "Beard Transplant in Istanbul",
+     "metaDescription": "Beard and moustache transplant in Istanbul from €1,950 all-inclusive. Custom beard design, single-hair grafts, natural angles and quick five-to-seven-day healing."
+    },
+    "eyebrow-transplant": {
+     "title": "Eyebrow Transplant",
+     "shortTitle": "Eyebrow transplant",
+     "tagline": "Fuller, symmetrical brows that grow naturally.",
+     "summary": "Restore over-plucked, thin or scarred eyebrows with fine single-hair grafts, designed to frame your eyes and suit your face.",
+     "intro": "An eyebrow transplant restores brows thinned by over-plucking, scars, medical conditions or genetics. It is one of the most delicate procedures we perform: each brow typically receives 150 to 350 single-hair grafts, placed one by one at an almost flat angle to recreate the natural flow of brow hair.",
+     "sections": [
+      {
+       "id": "design",
+       "heading": "Brow design comes first",
+       "paragraphs": [
+        "We map your brows using your facial proportions: the start point aligned with the nose, the arch above the outer iris and a tapering tail. You can bring reference photos and fill in your brows with makeup on the day so we can match the shape you love."
+       ]
+      },
+      {
+       "id": "procedure",
+       "heading": "The procedure",
+       "paragraphs": [
+        "The finest single-hair grafts are selected from behind the ears or the nape, where hair is thinner. They are implanted with ultra-fine DHI pens or micro-blades so the hair lies flat against the skin and follows the direction of the brow: upward at the head, then gradually sideways towards the tail."
+       ],
+       "bullets": [
+        "150–350 grafts per brow",
+        "Three to four hours under local anesthesia",
+        "Back to work in two to three days"
+       ]
+      },
+      {
+       "id": "aftercare",
+       "heading": "Aftercare and trimming",
+       "paragraphs": [
+        "Avoid makeup on the brows for one week and sleep on your back for a few nights. Because transplanted hair keeps the growth cycle of scalp hair, it grows longer than natural brow hair, so you will need to trim it every two to three weeks; many patients like the extra control."
+       ]
+      }
+     ],
+     "benefits": [
+      "Permanent alternative to microblading",
+      "Custom shape and symmetry",
+      "Natural-looking single hairs",
+      "Short downtime"
+     ],
+     "candidates": [
+      "Over-plucked or naturally sparse brows",
+      "Scars interrupting the brow",
+      "Patients tired of daily makeup or tattoo refresh",
+      "Brow loss after injury (once the cause is stable)"
+     ],
+     "steps": [
+      {
+       "title": "Shape mapping",
+       "text": "We design symmetric brows that frame your eyes."
+      },
+      {
+       "title": "Graft selection",
+       "text": "Only fine single hairs are chosen for the brows."
+      },
+      {
+       "title": "Flat-angle implantation",
+       "text": "Hairs are placed to follow natural brow flow."
+      },
+      {
+       "title": "Check & aftercare",
+       "text": "We check symmetry and explain gentle aftercare."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Will the eyebrows look natural?",
+       "a": "Yes. Using single-hair grafts at the right angle and direction is what makes transplanted brows indistinguishable from natural ones."
+      },
+      {
+       "q": "Do I need to trim them?",
+       "a": "Yes, usually every two to three weeks, because transplanted hair grows like scalp hair."
+      },
+      {
+       "q": "Can I have it over microblading?",
+       "a": "Yes. Old pigment does not prevent a transplant, and the new hair often makes tattooing unnecessary."
+      },
+      {
+       "q": "When will I see results?",
+       "a": "New brow hairs start to appear around month three, with the final result at six to ten months."
+      }
+     ],
+     "metaTitle": "Eyebrow Transplant in Istanbul",
+     "metaDescription": "Eyebrow transplant in Istanbul from €1,650 all-inclusive. Custom brow design, 150–350 single-hair grafts per brow, natural direction and a two-day recovery."
+    },
+    "prp-therapy": {
+     "title": "PRP Hair Therapy",
+     "shortTitle": "PRP therapy",
+     "tagline": "Your own growth factors to strengthen thinning hair.",
+     "summary": "Platelet-rich plasma from your own blood is injected into the scalp to support weak follicles and speed healing after a transplant.",
+     "intro": "Platelet-rich plasma (PRP) is prepared from a small sample of your own blood. Spinning the blood in a centrifuge concentrates platelets, which release growth factors involved in tissue repair. Injected into the scalp, PRP can help strengthen miniaturising follicles, slow shedding and support healing after a transplant.",
+     "sections": [
+      {
+       "id": "process",
+       "heading": "How a PRP session works",
+       "paragraphs": [
+        "We draw around 20 ml of blood, process it in a medical centrifuge and separate the plasma layer rich in platelets. After a cooling or numbing cream, the plasma is injected across the thinning areas with very fine needles. The whole session takes 45 to 60 minutes and you can go straight back to your day."
+       ]
+      },
+      {
+       "id": "who",
+       "heading": "Who benefits from PRP?",
+       "paragraphs": [
+        "PRP works best on hair that is thinning rather than completely lost; the follicles must still be alive. It is popular for early male and female pattern hair loss and as a supporting treatment after transplants. Results vary from person to person, which we explain honestly at your consultation."
+       ],
+       "bullets": [
+        "Early-stage thinning in men and women",
+        "Support after a hair transplant",
+        "Patients who prefer a non-surgical option"
+       ]
+      },
+      {
+       "id": "plan",
+       "heading": "Treatment plan",
+       "paragraphs": [
+        "We typically recommend three to four sessions about a month apart, followed by a maintenance session every six months. Because PRP comes from your own blood, the risk of allergic reaction is very low."
+       ]
+      }
+     ],
+     "benefits": [
+      "Non-surgical and quick",
+      "Uses your own blood, so allergy risk is very low",
+      "No downtime",
+      "Supports transplant healing"
+     ],
+     "candidates": [
+      "Early thinning in men and women",
+      "Post-transplant patients",
+      "Patients not ready for surgery"
+     ],
+     "steps": [
+      {
+       "title": "Blood draw",
+       "text": "A small sample is taken like a routine blood test."
+      },
+      {
+       "title": "Centrifuge",
+       "text": "Platelets are concentrated in a medical-grade system."
+      },
+      {
+       "title": "Scalp comfort",
+       "text": "A cooling or numbing cream is applied."
+      },
+      {
+       "title": "Micro-injections",
+       "text": "PRP is injected evenly across the thinning areas."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Does PRP hurt?",
+       "a": "Most patients feel only mild pinpricks thanks to the numbing cream. The scalp may feel tender for a day."
+      },
+      {
+       "q": "How many sessions will I need?",
+       "a": "Usually three to four sessions about four weeks apart, then maintenance every six months."
+      },
+      {
+       "q": "Can PRP replace a transplant?",
+       "a": "No. PRP can strengthen existing hair but cannot regrow hair where follicles are gone. For bald areas a transplant is needed."
+      },
+      {
+       "q": "Is PRP included in your packages?",
+       "a": "Yes, every transplant package includes at least one PRP session to support healing."
+      }
+     ],
+     "metaTitle": "PRP Hair Treatment in Istanbul",
+     "metaDescription": "PRP hair therapy in Istanbul from €150 per session. Strengthen thinning hair and support transplant healing with your own platelet-rich plasma, with no downtime."
+    },
+    "hair-mesotherapy": {
+     "title": "Hair Mesotherapy",
+     "shortTitle": "Mesotherapy",
+     "tagline": "Vitamin-rich micro-injections for healthier hair.",
+     "summary": "A personalised cocktail of vitamins, amino acids and minerals delivered to the scalp to nourish follicles and improve hair quality.",
+     "intro": "Hair mesotherapy delivers a blend of vitamins, minerals, amino acids and hyaluronic acid directly into the scalp through micro-injections. The aim is to improve the environment around the follicles, supporting hair that has become thin, dull or brittle due to stress, diet or seasonal shedding.",
+     "sections": [
+      {
+       "id": "how",
+       "heading": "How it works",
+       "paragraphs": [
+        "After cleansing the scalp, your doctor injects tiny amounts of the solution into the upper layer of the skin at regular intervals. Sessions take around 30 to 45 minutes and are well tolerated. Mesotherapy can be combined with PRP for a complementary effect."
+       ]
+      },
+      {
+       "id": "who",
+       "heading": "Who is it for?",
+       "paragraphs": [
+        "Mesotherapy suits men and women with diffuse thinning, seasonal or stress-related shedding, or patients who want to improve hair quality before or after a transplant. It is not a substitute for surgery where follicles have been lost."
+       ],
+       "bullets": [
+        "Diffuse thinning and shedding",
+        "Dull, brittle or weak hair",
+        "Pre- and post-transplant support"
+       ]
+      }
+     ],
+     "benefits": [
+      "Quick sessions with no downtime",
+      "Personalised formula",
+      "Pairs well with PRP"
+     ],
+     "candidates": [
+      "Diffuse thinning",
+      "Stress or seasonal shedding",
+      "Patients preparing for a transplant"
+     ],
+     "steps": [
+      {
+       "title": "Scalp analysis",
+       "text": "We assess hair density and scalp health."
+      },
+      {
+       "title": "Personal formula",
+       "text": "The blend is tailored to your needs."
+      },
+      {
+       "title": "Micro-injections",
+       "text": "The solution is delivered across the scalp."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "How many sessions are recommended?",
+       "a": "Usually four to six sessions two weeks apart, followed by occasional maintenance."
+      },
+      {
+       "q": "Is there any downtime?",
+       "a": "No. You may see small red dots for a few hours. Avoid washing your hair for the rest of the day."
+      },
+      {
+       "q": "Can I combine mesotherapy with PRP?",
+       "a": "Yes, many patients alternate the two treatments for a complementary effect."
+      }
+     ],
+     "metaTitle": "Hair Mesotherapy in Istanbul",
+     "metaDescription": "Hair mesotherapy in Istanbul from €120 per session: vitamin-rich micro-injections to nourish follicles, reduce shedding and improve hair quality."
+    }
+   },
+   "cases": {
+    "sapphire-fue-3800-norwood-4": {
+     "highlight": "Full frontal and mid-scalp coverage with a soft, irregular hairline.",
+     "tags": [
+      "Hairline",
+      "Mid-scalp",
+      "Norwood 4"
+     ]
+    },
+    "dhi-2600-hairline": {
+     "highlight": "Temple points rebuilt and hairline lowered by 1.5 cm with DHI pens.",
+     "tags": [
+      "Hairline",
+      "Temples",
+      "DHI"
+     ]
+    },
+    "beard-2200-full-design": {
+     "highlight": "Cheek line defined and patchy jaw areas filled for a full beard.",
+     "tags": [
+      "Cheek line",
+      "Full beard"
+     ]
+    },
+    "eyebrow-550-reconstruction": {
+     "highlight": "Over-plucked brows rebuilt with fine single-hair grafts.",
+     "tags": [
+      "Shape",
+      "Symmetry"
+     ]
+    },
+    "womens-2100-part-line": {
+     "highlight": "Widening part restored with unshaven long-hair DHI.",
+     "tags": [
+      "Unshaven",
+      "Part line"
+     ]
+    },
+    "sapphire-fue-4500-crown": {
+     "highlight": "Advanced hair loss: hairline, mid-scalp and crown in one session.",
+     "tags": [
+      "Crown",
+      "Norwood 5–6",
+      "Max session"
+     ]
+    },
+    "dhi-3000-unshaven": {
+     "highlight": "Unshaven DHI density boost, back at work after four days.",
+     "tags": [
+      "Unshaven",
+      "Density"
+     ]
+    },
+    "beard-1600-cheek-line": {
+     "highlight": "Sharper cheek line and moustache connection.",
+     "tags": [
+      "Moustache",
+      "Cheek line"
+     ]
+    },
+    "eyebrow-380-density": {
+     "highlight": "Thin tails filled for fuller, balanced brows.",
+     "tags": [
+      "Density",
+      "Tails"
+     ]
+    }
+   },
+   "doctors": {
+    "selin-aras": {
+     "role": "Medical Director · Dermatologist",
+     "bio": "Dr. Aras founded Nuvela's medical team after a decade in hospital dermatology. She leads every hairline design session and specialises in complex and repair cases.",
+     "specialties": [
+      "Hairline design",
+      "Repair cases",
+      "Trichoscopy"
+     ]
+    },
+    "kerem-yalcin": {
+     "role": "Hair Transplant Surgeon",
+     "bio": "A plastic surgeon by training, Dr. Yalçın performs large Sapphire FUE and combined sessions and trains Nuvela's surgical technicians.",
+     "specialties": [
+      "Sapphire FUE",
+      "Large sessions",
+      "Beard design"
+     ]
+    },
+    "leyla-demir": {
+     "role": "Aesthetic Medicine Physician",
+     "bio": "Dr. Demir leads our non-surgical programme (PRP, mesotherapy and medical treatment plans) with a special focus on female hair loss.",
+     "specialties": [
+      "Female hair loss",
+      "PRP",
+      "Mesotherapy"
+     ]
+    },
+    "ayse-korkmaz": {
+     "role": "Head of International Patient Care",
+     "bio": "Ayşe and her multilingual team look after every detail of your trip, from the first WhatsApp message to your 12-month follow-up.",
+     "specialties": [
+      "Travel planning",
+      "Patient support",
+      "Aftercare follow-up"
+     ]
+    }
+   },
+   "blog": {
+    "hair-transplant-cost-turkey": {
+     "title": "Hair Transplant Cost in Turkey (2026): What's Really Included",
+     "excerpt": "Prices in Istanbul range from about €1,500 to €6,000. Here is what drives the cost, what an all-inclusive package should cover and the red flags to avoid.",
+     "sections": [
+      {
+       "id": "price-range",
+       "heading": "The real price range in 2026",
+       "paragraphs": [
+        "Published prices for an all-inclusive hair transplant in Istanbul typically fall between €1,500 and €6,000. Most reputable, doctor-led clinics sit between €2,300 and €4,500 for Sapphire FUE, with DHI usually a few hundred euros more. That is often 50–70% less than the same procedure in the UK, Germany or the US.",
+        "The lower price is not about lower standards: operating costs, salaries and rent are simply lower in Turkey, and high patient volume makes all-inclusive logistics efficient. But extremely cheap offers (below about €1,200) are a warning sign."
+       ]
+      },
+      {
+       "id": "what-drives-cost",
+       "heading": "What drives the cost?",
+       "paragraphs": [
+        "Five factors explain most of the difference between quotes:"
+       ],
+       "bullets": [
+        "Who performs the surgery: a doctor or mostly technicians",
+        "Technique: Sapphire FUE, DHI or a combination",
+        "Number of grafts (per-graft pricing vs. a maximum-graft package)",
+        "Hotel class, number of nights and transfer type",
+        "Aftercare: PRP sessions, medication and follow-up period"
+       ]
+      },
+      {
+       "id": "package",
+       "heading": "What a good all-inclusive package covers",
+       "paragraphs": [
+        "A complete package should include the consultation, the procedure, blood tests, medication, an aftercare kit, the first professional wash, hotel nights, airport and clinic transfers, an interpreter and structured online follow-up for at least six to twelve months.",
+        "Always ask for a written, dated quote that states the technique, the maximum graft number and exactly who performs each step. At Nuvela we send a fixed quote after your free online assessment, and the price does not change on the day of surgery."
+       ]
+      },
+      {
+       "id": "red-flags",
+       "heading": "Red flags to watch out for",
+       "paragraphs": [
+        "Be cautious if a clinic shows any of the following:"
+       ],
+       "bullets": [
+        "No named surgeon or no way to verify the doctor's license",
+        "A price that rises on arrival or depends on 'final graft count'",
+        "Several patients operated on at the same time by one team",
+        "Pressure to pay a large deposit immediately"
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Is a cheaper hair transplant in Turkey worse?",
+       "a": "Not necessarily, but very low prices often mean technicians do most of the work or several patients share one team. Compare who operates, not just the price."
+      },
+      {
+       "q": "Do I pay per graft?",
+       "a": "Some clinics charge €1–4 per graft. We prefer a fixed package covering the maximum safe number of grafts for your donor area, so there are no surprises."
+      }
+     ]
+    },
+    "sapphire-fue-vs-dhi": {
+     "title": "Sapphire FUE vs DHI: Which Technique Is Right for You?",
+     "excerpt": "Both techniques are variations of FUE. The difference is how grafts are implanted, and which one suits you depends on your hair loss, goals and lifestyle.",
+     "sections": [
+      {
+       "id": "common-ground",
+       "heading": "What the two techniques have in common",
+       "paragraphs": [
+        "Sapphire FUE and DHI start the same way: individual follicular units are extracted from the donor area with a micro-punch. There is no strip, no stitches and no linear scar. The difference lies entirely in the implantation phase."
+       ]
+      },
+      {
+       "id": "sapphire",
+       "heading": "Sapphire FUE in a nutshell",
+       "paragraphs": [
+        "The surgeon first opens all recipient channels with sapphire blades, then the team places the grafts into them. Opening channels in advance is efficient, so Sapphire FUE is ideal for larger sessions of 3,000–4,500 grafts and for covering the mid-scalp and crown."
+       ],
+       "bullets": [
+        "Best for large areas",
+        "High density possible",
+        "Usually slightly lower cost"
+       ]
+      },
+      {
+       "id": "dhi",
+       "heading": "DHI in a nutshell",
+       "paragraphs": [
+        "With DHI, a Choi implanter pen creates the channel and places the graft in one motion. That gives fine control of angle and depth and allows implantation between existing hairs, which is why DHI is popular for hairlines, density boosts and unshaven procedures."
+       ],
+       "bullets": [
+        "Best for hairlines and density boosts",
+        "Unshaven option",
+        "Slower per graft, so smaller sessions"
+       ]
+      },
+      {
+       "id": "which",
+       "heading": "So which one should you choose?",
+       "paragraphs": [
+        "If you have extensive hair loss and want maximum coverage, Sapphire FUE is usually the more efficient choice. If you have early hair loss, want to keep your hair long or mainly need a refined hairline, DHI often makes more sense. Many of our patients receive a combination.",
+        "Most importantly, the technique label matters less than the surgeon's planning, hairline design and graft handling. Ask any clinic who will design your hairline and who will implant the grafts."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Does DHI grow better than Sapphire FUE?",
+       "a": "There is no strong evidence that one grows better. Graft survival depends mainly on careful handling and the experience of the team."
+      },
+      {
+       "q": "Can both techniques be used in one session?",
+       "a": "Yes. A common combination is Sapphire FUE for the crown and mid-scalp with DHI for the hairline."
+      }
+     ]
+    },
+    "aftercare-first-14-days": {
+     "title": "Aftercare Timeline: Your First 14 Days After a Hair Transplant",
+     "excerpt": "What to do (and avoid) day by day: sleeping, washing, swelling, scabs and when you can return to work, sport and the gym.",
+     "sections": [
+      {
+       "id": "days-1-3",
+       "heading": "Days 1–3: protect the grafts",
+       "paragraphs": [
+        "The grafts are most fragile in the first 72 hours. Sleep on your back with your head raised on the neck pillow from your aftercare kit, avoid touching or scratching the recipient area and do not bend forward for long periods. Mild swelling of the forehead is normal around day two or three and fades on its own.",
+        "Your first professional wash usually takes place 24–48 hours after surgery at the clinic, where we also show you exactly how to wash at home."
+       ]
+      },
+      {
+       "id": "days-4-7",
+       "heading": "Days 4–7: gentle daily washing",
+       "paragraphs": [
+        "Wash once a day using the medical shampoo and lotion in your kit:"
+       ],
+       "bullets": [
+        "Apply the lotion and leave it for a few minutes",
+        "Dab the shampoo foam on with your fingertips; never rub",
+        "Rinse with lukewarm, low-pressure water",
+        "Pat dry with a paper towel or let it air-dry"
+       ]
+      },
+      {
+       "id": "days-8-14",
+       "heading": "Days 8–14: scabs fall off",
+       "paragraphs": [
+        "From day eight you can gently massage the scabs during washing so they come away. By day ten to fourteen most patients look socially presentable. Avoid direct sun on the scalp, swimming pools, the sauna and heavy exercise during this period."
+       ]
+      },
+      {
+       "id": "beyond",
+       "heading": "Beyond two weeks",
+       "paragraphs": [
+        "Light exercise can usually resume after two weeks and the gym after about a month. Expect the transplanted hairs to shed between weeks two and six; this shock loss is temporary and new growth follows from month three."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "When can I wear a cap?",
+       "a": "A loose, clean cap can usually be worn after about seven to ten days. Avoid tight hats that press on the grafts."
+      },
+      {
+       "q": "When can I fly home?",
+       "a": "Most patients fly one or two days after surgery, once the first wash and check-up are done."
+      }
+     ]
+    },
+    "istanbul-trip-planner": {
+     "title": "Planning Your Hair Transplant Trip to Istanbul: A 3-Day Itinerary",
+     "excerpt": "From airport pick-up to your flight home: a practical schedule, packing list and tips for enjoying Istanbul safely after surgery.",
+     "sections": [
+      {
+       "id": "day-1",
+       "heading": "Day 1: arrival and consultation",
+       "paragraphs": [
+        "Your driver meets you at Istanbul Airport (IST) or Sabiha Gökçen (SAW) and takes you to your hotel. Depending on your arrival time, you visit the clinic the same day or the next morning for your in-person consultation, blood tests and hairline design with your surgeon."
+       ]
+      },
+      {
+       "id": "day-2",
+       "heading": "Day 2: procedure day",
+       "paragraphs": [
+        "Surgery usually starts in the morning and takes six to nine hours with breaks and lunch. You are awake throughout and can listen to music or watch films. In the evening you are driven back to the hotel with your medication and clear instructions."
+       ]
+      },
+      {
+       "id": "day-3",
+       "heading": "Day 3: first wash and departure",
+       "paragraphs": [
+        "The next morning you return for a check-up and your first professional wash, receive your aftercare kit and are transferred to the airport. If you stay longer, gentle sightseeing is fine; just keep your head out of the sun and avoid crowds where your scalp could be bumped."
+       ]
+      },
+      {
+       "id": "packing",
+       "heading": "What to pack",
+       "paragraphs": [
+        "A few items make the trip much easier:"
+       ],
+       "bullets": [
+        "Button-up or zip-up tops that don't pull over your head",
+        "A loose, clean cap for the flight home (only after the clinic approves)",
+        "Your regular medication and a list of any allergies",
+        "A travel neck pillow and comfortable clothes for surgery day"
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Do I need a visa for Turkey?",
+       "a": "It depends on your nationality. Many European citizens can enter visa-free for short stays; always check the official Turkish e-Visa website before booking."
+      },
+      {
+       "q": "Can someone come with me?",
+       "a": "Yes, and we recommend it. Our Premium package includes a free stay for one companion."
+      }
+     ]
+    },
+    "choose-safe-clinic-turkey": {
+     "title": "How to Choose a Safe Hair Transplant Clinic in Turkey: 9 Checks",
+     "excerpt": "Istanbul has hundreds of clinics. Use these nine checks to separate licensed, doctor-led clinics from risky 'hair mills'.",
+     "sections": [
+      {
+       "id": "licensing",
+       "heading": "1–3: licensing and the doctor",
+       "paragraphs": [
+        "Start with the basics that protect your health:"
+       ],
+       "bullets": [
+        "The clinic is licensed by the Turkish Ministry of Health and authorised for health tourism",
+        "Your surgeon is named, and their medical license can be verified",
+        "The doctor (not only technicians) designs the hairline and performs the key surgical steps"
+       ]
+      },
+      {
+       "id": "process",
+       "heading": "4–6: the medical process",
+       "paragraphs": [
+        "A safe clinic treats your transplant as surgery, not a product:"
+       ],
+       "bullets": [
+        "Blood tests and a medical history review before the procedure",
+        "One patient per surgical team per day",
+        "Sterile, single-use instruments and a proper operating room"
+       ]
+      },
+      {
+       "id": "transparency",
+       "heading": "7–9: transparency and aftercare",
+       "paragraphs": [
+        "Finally, look at how open the clinic is before and after surgery:"
+       ],
+       "bullets": [
+        "A written, dated quote with technique and maximum grafts",
+        "Verifiable results and independent reviews, not only social media",
+        "Structured follow-up for at least 12 months and a clear guarantee"
+       ]
+      },
+      {
+       "id": "trust",
+       "heading": "Trust your instinct",
+       "paragraphs": [
+        "If answers are vague, prices change, or you feel rushed into paying, look elsewhere. A good clinic will happily answer every question and will sometimes tell you that you are not yet a candidate."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "How can I verify a doctor?",
+       "a": "Ask for the surgeon's full name and diploma, and check professional registers such as the Turkish Medical Association. Reputable clinics share this openly."
+      },
+      {
+       "q": "What if something goes wrong?",
+       "a": "Choose a clinic that offers documented follow-up and a written guarantee, and keep all records of your treatment."
+      }
+     ]
+    },
+    "hair-growth-timeline": {
+     "title": "Hair Growth After a Transplant: Month-by-Month Timeline",
+     "excerpt": "Shedding, the 'ugly duckling' phase and the moment density finally kicks in: what to expect from week one to month twelve.",
+     "sections": [
+      {
+       "id": "month-0-1",
+       "heading": "Weeks 1–4: healing and shedding",
+       "paragraphs": [
+        "Scabs fall off by day ten to fourteen. Between weeks two and six most transplanted hairs shed. Don't panic: the follicle stays safely under the skin and enters a resting phase before producing new hair."
+       ]
+      },
+      {
+       "id": "month-2-4",
+       "heading": "Months 2–4: the quiet phase",
+       "paragraphs": [
+        "This is often called the 'ugly duckling' phase: the transplanted area may look similar to before surgery. Around month three, fine new hairs begin to appear, sometimes with a few small pimples as hairs break through the skin."
+       ]
+      },
+      {
+       "id": "month-5-8",
+       "heading": "Months 5–8: visible progress",
+       "paragraphs": [
+        "Growth accelerates and the hairs become thicker and darker. Most patients notice a real difference in photos around month six. Hair texture can feel slightly wiry at first and softens over time."
+       ]
+      },
+      {
+       "id": "month-9-12",
+       "heading": "Months 9–12+: the final result",
+       "paragraphs": [
+        "Density and texture mature between months nine and twelve. The crown can take up to 18 months to finish. We review your progress photos at months 3, 6, 9 and 12 as part of your follow-up."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Is shedding after a transplant normal?",
+       "a": "Yes. Shock loss between weeks two and six is expected and temporary."
+      },
+      {
+       "q": "Can I speed up growth?",
+       "a": "Following aftercare carefully, not smoking and PRP sessions may support healing, but hair follows its natural cycle."
+      }
+     ]
+    }
+   },
+   "packages": {
+    "names": {
+     "essential": "Essential",
+     "comfort": "Comfort",
+     "premium": "Premium"
+    },
+    "taglines": {
+     "essential": "Everything you need for a safe, simple trip.",
+     "comfort": "Our most-booked package with 5-star comfort.",
+     "premium": "DHI precision with a Bosphorus-view stay."
+    }
+   },
+   "faqs": [
+    {
+     "category": "general",
+     "q": "Why do so many people choose Turkey for a hair transplant?",
+     "a": "Turkey combines experienced surgical teams, modern clinics and lower operating costs, so all-inclusive packages cost a fraction of UK, EU or US prices. Istanbul is also only a few hours' flight from most of Europe and the Middle East."
+    },
+    {
+     "category": "general",
+     "q": "Who will perform my procedure?",
+     "a": "A named doctor designs your hairline, plans the graft distribution and performs the key surgical steps, supported by an experienced technician team. We operate on one patient per team per day."
+    },
+    {
+     "category": "general",
+     "q": "Am I a good candidate for a hair transplant?",
+     "a": "Most people with stable hair loss and a healthy donor area are candidates. Send us four photos (front, top, crown and sides) and a doctor will assess your case for free."
+    },
+    {
+     "category": "procedure",
+     "q": "Does a hair transplant hurt?",
+     "a": "Only the local anesthetic is felt for a few minutes. After that the procedure is comfortable. Mild tightness for two to three days is managed with simple painkillers."
+    },
+    {
+     "category": "procedure",
+     "q": "How long does the procedure take?",
+     "a": "Between six and nine hours including breaks, depending on the number of grafts and the technique."
+    },
+    {
+     "category": "procedure",
+     "q": "How many grafts can I get in one session?",
+     "a": "Up to around 4,500 grafts, depending on donor density. We never over-harvest: protecting your donor area protects future options."
+    },
+    {
+     "category": "travel",
+     "q": "How many days do I need to stay in Istanbul?",
+     "a": "Three days are enough for most procedures: consultation, surgery and the first wash. Our packages include two to four hotel nights."
+    },
+    {
+     "category": "travel",
+     "q": "Will someone pick me up at the airport?",
+     "a": "Yes. Every package includes transfers between the airport (IST or SAW), your hotel and the clinic, plus a personal interpreter."
+    },
+    {
+     "category": "travel",
+     "q": "Can I travel alone?",
+     "a": "Absolutely, many patients do. Your interpreter accompanies you throughout, and our support team is available 24/7 on WhatsApp."
+    },
+    {
+     "category": "aftercare",
+     "q": "When can I go back to work?",
+     "a": "Desk work is usually possible after three to five days. If you want no visible signs, plan seven to ten days, or ask about unshaven DHI."
+    },
+    {
+     "category": "aftercare",
+     "q": "When will I see the final result?",
+     "a": "New growth begins around month three, density improves visibly by month six and the final result appears between months nine and twelve (up to 18 months for the crown)."
+    },
+    {
+     "category": "aftercare",
+     "q": "How does follow-up work after I go home?",
+     "a": "You send us photos at set milestones and have video calls with your doctor. Depending on your package, follow-up lasts 6, 12 or 24 months."
+    },
+    {
+     "category": "pricing",
+     "q": "How much does a hair transplant cost at Nuvela?",
+     "a": "All-inclusive packages start from €2,350. After your free online assessment you receive a fixed written quote that does not change on the day."
+    },
+    {
+     "category": "pricing",
+     "q": "Do I need to pay a deposit?",
+     "a": "A small refundable deposit secures your surgery date and hotel. The balance is paid at the clinic in cash or by card."
+    },
+    {
+     "category": "pricing",
+     "q": "Is there a guarantee?",
+     "a": "Yes. You receive a written graft guarantee certificate, and our medical team supports you throughout the follow-up period."
+    }
+   ],
+   "testimonials": {
+    "t1": "From the first WhatsApp message to my 12-month check-up, everything was organised perfectly. Dr. Aras spent almost an hour on my hairline and it looks completely natural.",
+    "t2": "I chose unshaven DHI because I couldn't take long off work. Four days later nobody at the office noticed anything. Ten months on, my temples are back.",
+    "t3": "The beard design was exactly what I asked for. The team explained every step in Arabic and the hotel and transfers were excellent.",
+    "t4": "As a woman I was nervous about shaving my head, but I didn't have to. My part line looks fuller and the follow-up has been very personal.",
+    "t5": "Very professional clinic and honest advice. They told me how many grafts my donor area could really give. Growth at month eight is great.",
+    "t6": "My brows were over-plucked for years. Now I don't need pencils anymore. The shape is perfect for my face."
+   }
+  },
+  "tr": {
+   "services": {
+    "sapphire-fue": {
+     "title": "Safir FUE Saç Ekimi",
+     "shortTitle": "Safir FUE",
+     "tagline": "Daha ince kanallar, daha hızlı iyileşme, doğal yoğunluk.",
+     "summary": "En çok tercih edilen tekniğimiz: Greftler safir uçlarla açılan mikro kanallara yerleştirilir; sonuç yoğun, doğal ve iyileşme hızlıdır.",
+     "intro": "Safir FUE, klasik Foliküler Ünite Ekstraksiyonu yönteminin gelişmiş bir versiyonudur. Greftler donör bölgeden tek tek alınır ve çelik yerine parlatılmış safir uçlarla açılan küçük V şeklindeki kanallara yerleştirilir. Daha keskin ve pürüzsüz uç sayesinde kesiler daha temiz olur; bu da daha az doku hasarı, minimum kabuklanma ve greftlerin birbirine daha yakın yerleştirilerek daha yüksek yoğunluk elde edilmesi anlamına gelir.",
+     "sections": [
+      {
+       "id": "how-it-works",
+       "heading": "Safir FUE nasıl uygulanır?",
+       "paragraphs": [
+        "Donör kapasitenizi belirleyip yeni saç çizginizi birlikte tasarladıktan sonra cerrahınız, 0,6–0,8 mm'lik mikro punch ile ense ve yan bölgelerden foliküler üniteleri tek tek alır. Greftler büyütme altında ayrıştırılır ve korunmaları için soğutulmuş bir solüsyonda bekletilir.",
+        "Ardından alıcı kanallar, her grefte uygun boyuttaki safir uçlarla açılır. Cerrahınız her kanalın açısını ve yönünü kontrol eder; böylece yeni saçlar doğal saçınızla aynı yönde çıkar, fark edilmeyen bir sonucun en önemli koşulu budur."
+       ]
+      },
+      {
+       "id": "why-sapphire",
+       "heading": "Safir uçları farklı kılan nedir?",
+       "paragraphs": [
+        "Safir son derece serttir ve işlem boyunca keskinliğini koruyan çok ince, pürüzsüz bir kenara sahip olacak şekilde parlatılabilir. Çelik bıçaklarla karşılaştırıldığında kanallar daha düzenlidir ve daha hızlı iyileşir; hastaların çoğu yedi ila on gün içinde sosyal hayata dönebilir.",
+        "Şunu bilmekte fayda var: Greft alma aşaması klasik FUE ile aynıdır; safir uç yalnızca yerleştirme aşamasını iyileştirir. Bu yüzden cerrah deneyimi ve planlamanın teknik adından daha önemli olduğunu her zaman vurguluyoruz."
+       ],
+       "bullets": [
+        "Daha küçük ve temiz mikro kanallar",
+        "Daha az kızarıklık, şişlik ve kabuklanma",
+        "cm² başına daha yüksek greft yoğunluğu",
+        "Donör bölgede çizgisel iz kalmaz"
+       ]
+      },
+      {
+       "id": "recovery",
+       "heading": "İyileşme ve sonuçlar",
+       "paragraphs": [
+        "İlk günlerde küçük kabuklar oluşur ve profesyonel yıkamalar sırasında nazikçe temizlenir. İkinci ile altıncı haftalar arasında ekilen saçlar dökülür, buna şok dökülme denir ve normaldir. Yeni çıkış üçüncü-dördüncü ayda başlar, yoğunluk altıncı ayda belirgin şekilde artar ve nihai sonuç genellikle dokuzuncu ile on ikinci aylar arasında görülür."
+       ]
+      }
+     ],
+     "benefits": [
+      "Yüz oranlarınıza göre tasarlanan doğal saç çizgisi",
+      "Minimum iz ile hızlı iyileşme",
+      "Donör bölge uygunsa tek seansta 4.500'e kadar greft",
+      "Norwood 2–6 tipi dökülmesi olan erkekler için ideal"
+     ],
+     "candidates": [
+      "Saç dökülmesi stabil hale gelmiş erkekler",
+      "Sağlıklı ve yoğun donör bölgesi olanlar",
+      "Tek seansta maksimum kapatma isteyenler",
+      "Eski ve doğal görünmeyen bir ekimi düzeltmek isteyenler"
+     ],
+     "steps": [
+      {
+       "title": "Planlama ve saç çizgisi tasarımı",
+       "text": "Cerrahınız saç çizgisini çizer, greft sayısını hesaplar ve planı sizinle onaylar."
+      },
+      {
+       "title": "Lokal anestezi",
+       "text": "İğnesiz veya mikro iğneli anestezi işlemi konforlu hale getirir."
+      },
+      {
+       "title": "Greftlerin alınması",
+       "text": "Foliküller tek tek alınır ve soğutulmuş solüsyonda saklanır."
+      },
+      {
+       "title": "Safir kanallar ve yerleştirme",
+       "text": "Kanallar doğal açıda açılır ve greftler yerleştirilir."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Safir FUE acı verir mi?",
+       "a": "Başlangıçta birkaç dakika lokal anesteziyi hissedersiniz. Sonrasında hastaların çoğu rahatlar, film izler veya uyur. İki-üç gün süren hafif gerginlik basit ağrı kesicilerle kontrol edilir."
+      },
+      {
+       "q": "Saçımı kazıtmam gerekir mi?",
+       "a": "Büyük seanslarda donör bölge ve genellikle alıcı bölge kazınır. Daha az greft gerekiyorsa sadece küçük donör alanlarının kısaltıldığı traşsız DHI'yi sorabilirsiniz."
+      },
+      {
+       "q": "Kaç grefte ihtiyacım var?",
+       "a": "Kapatılacak alana ve istediğiniz yoğunluğa bağlıdır. Seanslar genellikle 2.500 ile 4.500 greft arasındadır. Bize dört fotoğraf gönderin, size kişisel bir tahmin sunalım."
+      },
+      {
+       "q": "Sonuç doğal görünür mü?",
+       "a": "Evet, kanallar doğal saç yönünüzü takip ettiğinde ve ön çizgi düzensiz, tekli greftlerle tasarlandığında. Zamanımızın büyük kısmını bu tasarım çalışmasına ayırıyoruz."
+      }
+     ],
+     "metaTitle": "İstanbul'da Safir FUE Saç Ekimi",
+     "metaDescription": "İstanbul'da her şey dahil 2.350 €'dan başlayan Safir FUE saç ekimi: doğal saç çizgisi tasarımı, 4.500'e kadar greft, otel, VIP transfer ve 12 ay takip."
+    },
+    "dhi-hair-transplant": {
+     "title": "DHI Saç Ekimi (Choi Kalemi)",
+     "shortTitle": "DHI",
+     "tagline": "Hassas yerleştirme, traşlı veya traşsız.",
+     "summary": "Greftler Choi kalemiyle doğrudan yerleştirilir; açı ve derinlik hassas şekilde kontrol edilir. Saç çizgisi ve traşsız işlemler için mükemmeldir.",
+     "intro": "Direkt Saç Ekimi (DHI), her grefti doğrudan saçlı deriye yerleştirmek için özel bir Choi implanter kalemi kullanır. Kanal tek hareketle açılıp doldurulduğu için cerrahınız her saçın derinliğini, açısını ve yönünü hassas şekilde kontrol eder. DHI özellikle saç çizgisi düzeltmeleri, mevcut saçlar arasında yoğunluk artırma ve traşsız işlemler için uygundur.",
+     "sections": [
+      {
+       "id": "how-it-works",
+       "heading": "DHI nasıl uygulanır?",
+       "paragraphs": [
+        "Greft alma aşaması FUE ile aynıdır: Greftler donör bölgeden tek tek alınır. Ardından her greft Choi kaleminin içindeki içi boş iğneye yüklenir. Kalemler farklı çaplarda olduğundan tekli, ikili veya üçlü greftlere uygun kalem seçilir.",
+        "Cerrah kalemi planlanan açıyla saçlı deriye bastırır ve greft tam doğru derinliğe bırakılır. Teknisyenlerimiz birden fazla kalemi sırayla hazırlar; böylece greftler vücut dışında mümkün olan en kısa süre kalır."
+       ]
+      },
+      {
+       "id": "unshaven",
+       "heading": "Traşsız DHI",
+       "paragraphs": [
+        "DHI mevcut saçlar arasına ekim yapabildiği için birçok hasta traşsız işlemi tercih eder. Donör bölgede yalnızca dar şeritler kısaltılır ve çevredeki saçlarla gizlenir; böylece neredeyse hiçbir işlem izi olmadan işe dönebilirsiniz."
+       ],
+       "bullets": [
+        "Yaklaşık 2.500 grefte kadar seanslar için en uygunu",
+        "Saç çizgisi düzeltme ve yoğunluk artırma için ideal",
+        "Gizli, görünür iyileşme süresi minimum"
+       ]
+      },
+      {
+       "id": "dhi-vs-fue",
+       "heading": "DHI mi, Safir FUE mi?",
+       "paragraphs": [
+        "DHI greft başına daha yavaştır ve genellikle bir günde biraz daha az greft ekilmesine izin verir; ancak hassas bölgelerde maksimum kontrol sağlar. Safir FUE geniş alanlar için daha verimlidir. Pratikte sık sık ikisini birleştiriyoruz: tepe ve orta bölge için Safir FUE, saç çizgisi için DHI. Doktorunuz fotoğraflarınızı inceledikten sonra doğru kombinasyonu önerecektir."
+       ]
+      }
+     ],
+     "benefits": [
+      "Açı, derinlik ve yön üzerinde hassas kontrol",
+      "Mevcut saçlara zarar vermeden aralarına ekim",
+      "Gizli iyileşme için traşsız seçenek",
+      "Greftlerin vücut dışında daha kısa süre kalması"
+     ],
+     "candidates": [
+      "Erken evre dökülmesi olanlar (Norwood 2–4)",
+      "Saç çizgisini indirmek veya düzeltmek isteyenler",
+      "Seyrelen bölgelerde yoğunluk artırma",
+      "İş veya kişisel nedenlerle saçını kazıtamayanlar"
+     ],
+     "steps": [
+      {
+       "title": "Tasarım ve greft sayısı",
+       "text": "Saç çizgisi çizilir ve kalemler greft boyutlarına göre seçilir."
+      },
+      {
+       "title": "Konforlu anestezi",
+       "text": "Lokal anestezi hem donör hem alıcı bölgeyi uyuşturur."
+      },
+      {
+       "title": "Greft alma",
+       "text": "Greftler mikro punch ile tek tek alınır."
+      },
+      {
+       "title": "Doğrudan yerleştirme",
+       "text": "Her greft Choi kalemiyle planlanan açıda yerleştirilir."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "DHI, FUE'den daha mı iyi?",
+       "a": "Hiçbiri her durumda daha iyi değildir. DHI hassasiyet ve traşsız işlemlerde öne çıkar; Safir FUE geniş alanlar için daha verimlidir. Sonuç en çok cerrahın planlamasına ve becerisine bağlıdır."
+      },
+      {
+       "q": "Bir DHI seansı ne kadar sürer?",
+       "a": "Molalar ve öğle yemeği dahil genellikle yedi ila dokuz saat. Büyük vakalar art arda iki güne bölünebilir."
+      },
+      {
+       "q": "DHI neden daha pahalı?",
+       "a": "DHI, greft başına daha fazla tek kullanımlık implanter iğne ve daha fazla cerrahi ekip zamanı gerektirdiği için maliyeti artırır."
+      },
+      {
+       "q": "Kadınlar DHI yaptırabilir mi?",
+       "a": "Evet. Mevcut saçlar uzun kalıp tedavi edilen alanı kapatabildiği için kadınlarda ilk tercihimiz genellikle traşsız DHI'dir."
+      }
+     ],
+     "metaTitle": "İstanbul'da DHI Saç Ekimi (Choi Kalemi)",
+     "metaDescription": "İstanbul'da Choi implanter kalemleriyle traşlı veya traşsız DHI saç ekimi, her şey dahil 2.850 €'dan başlayan fiyatlarla. Hassas saç çizgisi, gizli iyileşme, 12 ay takip."
+    },
+    "womens-hair-transplant": {
+     "title": "Kadınlarda Saç Ekimi",
+     "shortTitle": "Kadın saç ekimi",
+     "tagline": "Saçınızı kısaltmadan yoğunluğunuzu geri kazanın.",
+     "summary": "Açılan ayrım çizgisi, geniş alın ve traksiyon alopesisi için uzun saçlı, traşsız teknikler, kadın tipi dökülmede uzman doktorlar tarafından planlanır.",
+     "intro": "Kadınlarda saç dökülmesi, erkek tipi kellikten farklıdır. Genellikle yaygındır, ayrım çizgisini takip eder veya şakakları etkiler; hormonal, beslenmeye bağlı ya da çekmeye bağlı (traksiyon) nedenleri olabilir. Bu yüzden Nuvela'daki her kadın saç ekimi tıbbi bir değerlendirmeyle başlar ve mevcut saçlarınız uzun kalabilsin diye genellikle traşsız DHI öneririz.",
+     "sections": [
+      {
+       "id": "causes",
+       "heading": "Kadın tipi saç dökülmesini anlamak",
+       "paragraphs": [
+        "Cerrahi önermeden önce nedeni inceleriz. Demir, tiroid fonksiyonları ve D vitamini için kan tahlilleri değerlendirilir; hormonal değişiklikler, kullanılan ilaçlar ve saçı çeken saç modelleri sorulur. Bazı kadınlar yalnızca tıbbi tedavi, PRP veya mezoterapiye iyi yanıt verir.",
+        "Dökülme stabil ve lokal olduğunda saç ekimi idealdir, örneğin açılan ayrım çizgisi, yüksek veya düzensiz alın çizgisi, seyrelen şakaklar, yara izleri veya traksiyon alopesisi."
+       ]
+      },
+      {
+       "id": "technique",
+       "heading": "Uzun saç tekniğimiz",
+       "paragraphs": [
+        "Greftler, donör bölgede saçınızın altında gizlenen küçük ve dikkatlice kısaltılmış pencerelerden alınır. Ardından ince Choi kalemleriyle, ayrım çizginizin ve saç çizginizin doğal yönü takip edilerek mevcut saçların arasına yerleştirilir."
+       ],
+       "bullets": [
+        "Saçın tamamen kazınması gerekmez",
+        "Yumuşak ve düzensiz kenarlı feminen saç çizgisi tasarımı",
+        "Mevcut saçları desteklemek için PRP ile birleştirilebilir"
+       ]
+      },
+      {
+       "id": "results",
+       "heading": "Neler beklemelisiniz?",
+       "paragraphs": [
+        "Kadınların çoğu bir hafta içinde normal sosyal hayatına döner. Ekilen saçlar ilk haftalarda dökülür ve üçüncü aydan itibaren yeniden çıkar. Yeni saçlar mevcut saçların arasında büyüdüğü için yoğunluktaki artış kademeli ve tamamen doğal görünür."
+       ]
+      }
+     ],
+     "benefits": [
+      "Traşsız işlem, saç boyunuzu koruyun",
+      "Nedenin doktor tarafından tıbbi değerlendirmesi",
+      "Yumuşak, feminen saç çizgisi tasarımı",
+      "Yaklaşık bir haftada gizli iyileşme"
+     ],
+     "candidates": [
+      "Nedeni stabil olan açılan ayrım çizgisi veya seyrelen tepe",
+      "Yüksek veya düzensiz alın çizgisi, alın küçültme",
+      "Sıkı saç modellerine bağlı traksiyon alopesisi",
+      "Ameliyat veya yaralanma izleri"
+     ],
+     "steps": [
+      {
+       "title": "Tıbbi değerlendirme",
+       "text": "Ameliyat öncesi kan tahlilleri, öykü ve trikoskopi incelenir."
+      },
+      {
+       "title": "Gizli donör pencereleri",
+       "text": "Küçük alanlar kısaltılır ve saçınızın altında gizlenir."
+      },
+      {
+       "title": "Uzun saçlı ekim",
+       "text": "Greftler ince kalemlerle mevcut saçların arasına yerleştirilir."
+      },
+      {
+       "title": "PRP desteği",
+       "text": "İsteğe bağlı PRP seansı mevcut folikülleri güçlendirir."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Saçımı kazıtmam gerekecek mi?",
+       "a": "Hayır. Saçınızın altında gizlenen küçük donör pencereleri kullanır ve kazımadan mevcut saçların arasına ekim yaparız."
+      },
+      {
+       "q": "Uygun aday mıyım?",
+       "a": "Dökülmeniz stabil ve lokal ise büyük olasılıkla evet. Aktif bir nedene bağlı yaygın seyrelme genellikle önce tıbbi olarak tedavi edilir."
+      },
+      {
+       "q": "Sonrasında saçımı boyatabilir miyim?",
+       "a": "Boya veya kimyasal işlemler için en az dört hafta bekleyin ve doktorunuzun önerdiği nazik ürünleri kullanın."
+      },
+      {
+       "q": "Menopoz döneminde güvenli mi?",
+       "a": "Evet, dökülme stabil olduğu sürece. Mevcut saçlarınızı korumak için ekimi tıbbi tedaviyle birleştirebiliriz."
+      }
+     ],
+     "metaTitle": "İstanbul'da Kadınlarda Traşsız Saç Ekimi",
+     "metaDescription": "İstanbul'da açılan ayrım çizgisi, geniş alın ve traksiyon alopesisi için traşsız kadın saç ekimi. Tıbbi değerlendirme, feminen tasarım, 2.650 €'dan başlayan fiyatlar."
+    },
+    "beard-transplant": {
+     "title": "Sakal ve Bıyık Ekimi",
+     "shortTitle": "Sakal ekimi",
+     "tagline": "Yüzünüze göre tasarlanmış daha dolgun, daha belirgin bir sakal.",
+     "summary": "Seyrek alanları doldurun, yanak çizginizi belirginleştirin veya doğal açıyla yerleştirilen tekli greftlerle tam sakal ve bıyık oluşturun.",
+     "intro": "Sakal ekimi, folikülleri (genellikle ense bölgesinden) yanaklara, çene hattına, çeneye ve bıyık bölgesine taşır. Yüz kılları çok düşük açılarla ve değişen yönlerde çıktığı için sakal ekimi titiz bir planlama gerektirir. Şekli sizinle birlikte tasarlar, ardından yumuşak ve doğal bir görünüm için çoğunlukla tekli greftler ekeriz.",
+     "sections": [
+      {
+       "id": "design",
+       "heading": "Sakalınızın tasarımı",
+       "paragraphs": [
+        "Sakalınız yüz şeklinize, yaşınıza ve tarzınıza uymalıdır. Yanak çizgisini, boyun çizgisini, bıyık bağlantısını ve yoğunluğu konuşur, ardından tasarımı çizeriz; böylece operasyondan önce görebilirsiniz. Bazı hastaların yalnızca boşlukları doldurması gerekir; bazıları ise tam sakal tasarımı ister."
+       ],
+       "bullets": [
+        "Seyrek sakal düzeltme",
+        "Yanak ve çene hattı belirginleştirme",
+        "Bıyık ve keçi sakal oluşturma",
+        "Yara izi kamuflajı"
+       ]
+      },
+      {
+       "id": "procedure",
+       "heading": "Operasyon",
+       "paragraphs": [
+        "Greftler, kıl yapısı yüz kıllarına en yakın olan donör bölgeden FUE ile alınır. Yerleştirme, doğal sakal çıkış yönünü takip ederek çok dar bir açıyla ince safir uçlar veya DHI kalemleriyle yapılır. İşlem lokal anestezi altında dört ila altı saat sürer."
+       ]
+      },
+      {
+       "id": "recovery",
+       "heading": "İyileşme ve çıkış",
+       "paragraphs": [
+        "Her greftin etrafındaki küçük kabuklar beş ila yedi gün içinde düşer. Genellikle yaklaşık on gün sonra tıraş makinesi kullanabilirsiniz. Ekilen kıllar ilk haftalarda dökülür ve üçüncü aydan itibaren yeniden çıkar; nihai sonuç genellikle altı ila on iki ay sonra görülür ve doğal sakal gibi tıraş edilip şekillendirilebilir."
+       ]
+      }
+     ],
+     "benefits": [
+      "Kalıcı ve doğal yüz kılları",
+      "Yüz şeklinize özel tasarım",
+      "Yumuşak kenarlar için tekli greftler",
+      "Çıktıktan sonra normal şekilde tıraş ve şekillendirme"
+     ],
+     "candidates": [
+      "Seyrek veya ince sakalı olan erkekler",
+      "Belirgin yanak çizgisi veya bıyık isteyenler",
+      "Yaralanma, ameliyat veya akneye bağlı yüz izleri",
+      "Saçlı deride iyi bir donör bölgesi olanlar"
+     ],
+     "steps": [
+      {
+       "title": "Şekil tasarımı",
+       "text": "Sakal çizginizi çizer ve yoğunluğu birlikte belirleriz."
+      },
+      {
+       "title": "Lokal anestezi",
+       "text": "Konforlu bir seans için yüz ve donör bölge uyuşturulur."
+      },
+      {
+       "title": "FUE ile greft alma",
+       "text": "İnce greftler ense bölgesinden alınır."
+      },
+      {
+       "title": "Düşük açılı yerleştirme",
+       "text": "Her kıl doğal sakal yönünü takip edecek şekilde yerleştirilir."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Sakal için kaç greft gerekir?",
+       "a": "Boşlukları doldurmak için 1.000–1.500 greft, tam sakal ve bıyık tasarımı için genellikle 2.500–3.000 greft kullanılır."
+      },
+      {
+       "q": "Ne zaman tıraş olabilirim?",
+       "a": "Çoğu hasta yaklaşık on gün sonra tıraş makinesi, yaklaşık bir ay sonra jilet kullanabilir."
+      },
+      {
+       "q": "Yüzümde iz kalır mı?",
+       "a": "Mikro kanallar çok küçüktür ve görünür iz bırakmadan iyileşir. Hafif kızarıklık bir iki hafta içinde kaybolur."
+      },
+      {
+       "q": "Saç ekimiyle birlikte yaptırabilir miyim?",
+       "a": "Donör bölgeniz yeterince güçlüyse bazen mümkündür. Saçlı derinizin asla aşırı kullanılmaması için donör kapasitesini dikkatle değerlendiririz."
+      }
+     ],
+     "metaTitle": "İstanbul'da Sakal Ekimi",
+     "metaDescription": "İstanbul'da her şey dahil 1.950 €'dan başlayan sakal ve bıyık ekimi. Kişiye özel sakal tasarımı, tekli greftler, doğal açılar ve beş-yedi günde hızlı iyileşme."
+    },
+    "eyebrow-transplant": {
+     "title": "Kaş Ekimi",
+     "shortTitle": "Kaş ekimi",
+     "tagline": "Doğal şekilde uzayan, dolgun ve simetrik kaşlar.",
+     "summary": "Fazla alınmış, ince veya izli kaşları ince tekli greftlerle yeniden oluşturun, gözlerinizi çerçeveleyecek ve yüzünüze uyacak şekilde tasarlanır.",
+     "intro": "Kaş ekimi; aşırı alma, yara izleri, tıbbi durumlar veya genetik nedenlerle incelmiş kaşları geri kazandırır. Yaptığımız en hassas işlemlerden biridir: Her kaşa genellikle 150 ila 350 tekli greft, kaş kıllarının doğal akışını yeniden oluşturmak için neredeyse düz bir açıyla tek tek yerleştirilir.",
+     "sections": [
+      {
+       "id": "design",
+       "heading": "Önce kaş tasarımı",
+       "paragraphs": [
+        "Kaşlarınızı yüz oranlarınıza göre planlarız, burunla hizalı başlangıç noktası, irisin dış kenarının üzerinde kemer ve incelen bir kuyruk. Referans fotoğraflar getirebilir ve sevdiğiniz şekli yakalayabilmemiz için o gün kaşlarınızı makyajla doldurabilirsiniz."
+       ]
+      },
+      {
+       "id": "procedure",
+       "heading": "Operasyon",
+       "paragraphs": [
+        "En ince tekli greftler, kılların daha ince olduğu kulak arkası veya ense bölgesinden seçilir. Ultra ince DHI kalemleri veya mikro uçlarla, kıllar cilde yatık duracak ve kaşın yönünü takip edecek şekilde yerleştirilir: başta yukarı doğru, ardından kuyruğa doğru giderek yana doğru."
+       ],
+       "bullets": [
+        "Kaş başına 150–350 greft",
+        "Lokal anestezi altında üç-dört saat",
+        "İki-üç günde işe dönüş"
+       ]
+      },
+      {
+       "id": "aftercare",
+       "heading": "Bakım ve düzeltme",
+       "paragraphs": [
+        "Bir hafta boyunca kaşlarınıza makyaj yapmaktan kaçının ve birkaç gece sırt üstü uyuyun. Ekilen kıllar saçlı derinin büyüme döngüsünü koruduğu için doğal kaş kıllarından daha uzun uzar; bu yüzden iki-üç haftada bir düzeltmeniz gerekir, birçok hasta bu ekstra kontrolü sever."
+       ]
+      }
+     ],
+     "benefits": [
+      "Microblading'e kalıcı alternatif",
+      "Kişiye özel şekil ve simetri",
+      "Doğal görünen tekli kıllar",
+      "Kısa iyileşme süresi"
+     ],
+     "candidates": [
+      "Fazla alınmış veya doğal olarak seyrek kaşlar",
+      "Kaşı bölen yara izleri",
+      "Günlük makyaj veya dövme yenilemesinden yorulanlar",
+      "Yaralanma sonrası kaş kaybı (neden stabil olduğunda)"
+     ],
+     "steps": [
+      {
+       "title": "Şekil planlaması",
+       "text": "Gözlerinizi çerçeveleyen simetrik kaşlar tasarlarız."
+      },
+      {
+       "title": "Greft seçimi",
+       "text": "Kaşlar için yalnızca ince tekli kıllar seçilir."
+      },
+      {
+       "title": "Düz açılı yerleştirme",
+       "text": "Kıllar doğal kaş akışını takip edecek şekilde yerleştirilir."
+      },
+      {
+       "title": "Kontrol ve bakım",
+       "text": "Simetriyi kontrol eder ve nazik bakımı anlatırız."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Kaşlar doğal görünür mü?",
+       "a": "Evet. Doğru açı ve yönde tekli greftler kullanmak, ekilen kaşları doğal kaşlardan ayırt edilemez hale getirir."
+      },
+      {
+       "q": "Kaşları düzeltmem gerekir mi?",
+       "a": "Evet, ekilen kıllar saç gibi uzadığı için genellikle iki-üç haftada bir."
+      },
+      {
+       "q": "Microblading üzerine yapılabilir mi?",
+       "a": "Evet. Eski pigment ekime engel değildir ve yeni kıllar çoğu zaman dövmeyi gereksiz hale getirir."
+      },
+      {
+       "q": "Sonuçları ne zaman görürüm?",
+       "a": "Yeni kaş kılları üçüncü ay civarında çıkmaya başlar; nihai sonuç altı ila on aydır."
+      }
+     ],
+     "metaTitle": "İstanbul'da Kaş Ekimi",
+     "metaDescription": "İstanbul'da her şey dahil 1.650 €'dan başlayan kaş ekimi. Kişiye özel kaş tasarımı, kaş başına 150–350 tekli greft, doğal yön ve iki günde iyileşme."
+    },
+    "prp-therapy": {
+     "title": "PRP Saç Tedavisi",
+     "shortTitle": "PRP tedavisi",
+     "tagline": "İncelen saçları güçlendirmek için kendi büyüme faktörleriniz.",
+     "summary": "Kendi kanınızdan elde edilen trombositten zengin plazma, zayıf folikülleri desteklemek ve ekim sonrası iyileşmeyi hızlandırmak için saçlı deriye enjekte edilir.",
+     "intro": "Trombositten zengin plazma (PRP), kendi kanınızdan alınan küçük bir örnekten hazırlanır. Kanın santrifüjde döndürülmesi, doku onarımında rol oynayan büyüme faktörlerini salgılayan trombositleri yoğunlaştırır. Saçlı deriye enjekte edilen PRP, incelen folikülleri güçlendirmeye, dökülmeyi yavaşlatmaya ve ekim sonrası iyileşmeyi desteklemeye yardımcı olabilir.",
+     "sections": [
+      {
+       "id": "process",
+       "heading": "Bir PRP seansı nasıl geçer?",
+       "paragraphs": [
+        "Yaklaşık 20 ml kan alır, tıbbi bir santrifüjde işler ve trombositten zengin plazma katmanını ayırırız. Soğutucu veya uyuşturucu bir kremin ardından plazma, çok ince iğnelerle seyrelen bölgelere enjekte edilir. Tüm seans 45 ila 60 dakika sürer ve hemen günlük hayatınıza dönebilirsiniz."
+       ]
+      },
+      {
+       "id": "who",
+       "heading": "PRP kimlere fayda sağlar?",
+       "paragraphs": [
+        "PRP, tamamen kaybolmuş değil, incelmekte olan saçlarda en iyi sonucu verir, foliküllerin hâlâ canlı olması gerekir. Erkek ve kadın tipi dökülmenin erken evrelerinde ve ekim sonrası destekleyici tedavi olarak popülerdir. Sonuçlar kişiden kişiye değişir; bunu danışmanlıkta açıkça anlatırız."
+       ],
+       "bullets": [
+        "Erkek ve kadınlarda erken evre seyrelme",
+        "Saç ekimi sonrası destek",
+        "Cerrahi olmayan bir seçenek tercih edenler"
+       ]
+      },
+      {
+       "id": "plan",
+       "heading": "Tedavi planı",
+       "paragraphs": [
+        "Genellikle yaklaşık bir ay arayla üç-dört seans, ardından her altı ayda bir idame seansı öneririz. PRP kendi kanınızdan elde edildiği için alerjik reaksiyon riski çok düşüktür."
+       ]
+      }
+     ],
+     "benefits": [
+      "Cerrahi değil ve hızlı",
+      "Kendi kanınız, çok düşük alerji riski",
+      "İyileşme süresi yok",
+      "Ekim sonrası iyileşmeyi destekler"
+     ],
+     "candidates": [
+      "Erkek ve kadınlarda erken seyrelme",
+      "Saç ekimi sonrası hastalar",
+      "Henüz cerrahiye hazır olmayanlar"
+     ],
+     "steps": [
+      {
+       "title": "Kan alma",
+       "text": "Rutin bir kan tahlili gibi küçük bir örnek alınır."
+      },
+      {
+       "title": "Santrifüj",
+       "text": "Trombositler medikal sınıf bir sistemde yoğunlaştırılır."
+      },
+      {
+       "title": "Saçlı deri konforu",
+       "text": "Soğutucu veya uyuşturucu krem uygulanır."
+      },
+      {
+       "title": "Mikro enjeksiyonlar",
+       "text": "PRP seyrelen bölgelere eşit şekilde enjekte edilir."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "PRP acıtır mı?",
+       "a": "Uyuşturucu krem sayesinde çoğu hasta yalnızca hafif iğne batmaları hisseder. Saçlı deri bir gün hassas olabilir."
+      },
+      {
+       "q": "Kaç seansa ihtiyacım olur?",
+       "a": "Genellikle yaklaşık dört hafta arayla üç-dört seans, ardından her altı ayda bir idame."
+      },
+      {
+       "q": "PRP saç ekiminin yerini tutar mı?",
+       "a": "Hayır. PRP mevcut saçları güçlendirebilir ancak foliküllerin kaybolduğu yerde saç çıkaramaz. Kel bölgeler için ekim gerekir."
+      },
+      {
+       "q": "PRP paketlerinize dahil mi?",
+       "a": "Evet, her saç ekimi paketi iyileşmeyi desteklemek için en az bir PRP seansı içerir."
+      }
+     ],
+     "metaTitle": "İstanbul'da PRP Saç Tedavisi",
+     "metaDescription": "İstanbul'da seansı 150 €'dan başlayan PRP saç tedavisi. Kendi trombositten zengin plazmanızla incelen saçları güçlendirin ve ekim sonrası iyileşmeyi destekleyin."
+    },
+    "hair-mesotherapy": {
+     "title": "Saç Mezoterapisi",
+     "shortTitle": "Mezoterapi",
+     "tagline": "Daha sağlıklı saçlar için vitamin dolu mikro enjeksiyonlar.",
+     "summary": "Folikülleri beslemek ve saç kalitesini artırmak için kişiye özel vitamin, amino asit ve mineral karışımı saçlı deriye uygulanır.",
+     "intro": "Saç mezoterapisi; vitamin, mineral, amino asit ve hyaluronik asit karışımını mikro enjeksiyonlarla doğrudan saçlı deriye ulaştırır. Amaç, stres, beslenme veya mevsimsel dökülme nedeniyle incelmiş, matlaşmış ya da kırılganlaşmış saçları destekleyerek foliküllerin çevresindeki ortamı iyileştirmektir.",
+     "sections": [
+      {
+       "id": "how",
+       "heading": "Nasıl çalışır?",
+       "paragraphs": [
+        "Saçlı deri temizlendikten sonra doktorunuz solüsyonun çok küçük miktarlarını düzenli aralıklarla derinin üst katmanına enjekte eder. Seanslar yaklaşık 30 ila 45 dakika sürer ve iyi tolere edilir. Mezoterapi, tamamlayıcı bir etki için PRP ile birleştirilebilir."
+       ]
+      },
+      {
+       "id": "who",
+       "heading": "Kimler için uygun?",
+       "paragraphs": [
+        "Mezoterapi; yaygın seyrelme, mevsimsel veya strese bağlı dökülme yaşayan kadın ve erkeklere ya da saç ekimi öncesi veya sonrası saç kalitesini artırmak isteyen hastalara uygundur. Foliküllerin kaybolduğu durumlarda cerrahinin yerini tutmaz."
+       ],
+       "bullets": [
+        "Yaygın seyrelme ve dökülme",
+        "Mat, kırılgan veya zayıf saçlar",
+        "Ekim öncesi ve sonrası destek"
+       ]
+      }
+     ],
+     "benefits": [
+      "İyileşme süresi olmayan hızlı seanslar",
+      "Kişiye özel formül",
+      "PRP ile uyumlu"
+     ],
+     "candidates": [
+      "Yaygın seyrelme",
+      "Stres veya mevsimsel dökülme",
+      "Saç ekimine hazırlanan hastalar"
+     ],
+     "steps": [
+      {
+       "title": "Saçlı deri analizi",
+       "text": "Saç yoğunluğunu ve saçlı deri sağlığını değerlendiririz."
+      },
+      {
+       "title": "Kişisel formül",
+       "text": "Karışım ihtiyaçlarınıza göre hazırlanır."
+      },
+      {
+       "title": "Mikro enjeksiyonlar",
+       "text": "Solüsyon tüm saçlı deriye uygulanır."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Kaç seans önerilir?",
+       "a": "Genellikle iki hafta arayla dört-altı seans, ardından ara sıra idame seansları."
+      },
+      {
+       "q": "İyileşme süresi var mı?",
+       "a": "Hayır. Birkaç saat boyunca küçük kırmızı noktalar görebilirsiniz. O gün saçınızı yıkamamaya özen gösterin."
+      },
+      {
+       "q": "Mezoterapi ile PRP'yi birleştirebilir miyim?",
+       "a": "Evet, birçok hasta tamamlayıcı etki için iki tedaviyi dönüşümlü olarak uygular."
+      }
+     ],
+     "metaTitle": "İstanbul'da Saç Mezoterapisi",
+     "metaDescription": "İstanbul'da seansı 120 €'dan başlayan saç mezoterapisi, folikülleri besleyen, dökülmeyi azaltan ve saç kalitesini artıran vitamin dolu mikro enjeksiyonlar."
+    }
+   },
+   "cases": {
+    "sapphire-fue-3800-norwood-4": {
+     "highlight": "Yumuşak ve düzensiz bir saç çizgisiyle ön ve orta bölgenin tamamen kapatılması.",
+     "tags": [
+      "Saç çizgisi",
+      "Orta bölge",
+      "Norwood 4"
+     ]
+    },
+    "dhi-2600-hairline": {
+     "highlight": "DHI kalemleriyle şakak noktaları yeniden oluşturuldu, saç çizgisi 1,5 cm indirildi.",
+     "tags": [
+      "Saç çizgisi",
+      "Şakaklar",
+      "DHI"
+     ]
+    },
+    "beard-2200-full-design": {
+     "highlight": "Yanak çizgisi belirginleştirildi, çenedeki seyrek alanlar dolduruldu.",
+     "tags": [
+      "Yanak çizgisi",
+      "Tam sakal"
+     ]
+    },
+    "eyebrow-550-reconstruction": {
+     "highlight": "Fazla alınmış kaşlar ince tekli greftlerle yeniden oluşturuldu.",
+     "tags": [
+      "Şekil",
+      "Simetri"
+     ]
+    },
+    "womens-2100-part-line": {
+     "highlight": "Açılan ayrım çizgisi traşsız uzun saç DHI ile dolduruldu.",
+     "tags": [
+      "Traşsız",
+      "Ayrım çizgisi"
+     ]
+    },
+    "sapphire-fue-4500-crown": {
+     "highlight": "İleri derece dökülme: saç çizgisi, orta bölge ve tepe tek seansta.",
+     "tags": [
+      "Tepe",
+      "Norwood 5–6",
+      "Maks. seans"
+     ]
+    },
+    "dhi-3000-unshaven": {
+     "highlight": "Traşsız DHI ile yoğunluk artırma, dört gün sonra işe dönüş.",
+     "tags": [
+      "Traşsız",
+      "Yoğunluk"
+     ]
+    },
+    "beard-1600-cheek-line": {
+     "highlight": "Daha keskin yanak çizgisi ve bıyık bağlantısı.",
+     "tags": [
+      "Bıyık",
+      "Yanak çizgisi"
+     ]
+    },
+    "eyebrow-380-density": {
+     "highlight": "İnce kaş kuyrukları doldurularak dolgun ve dengeli kaşlar elde edildi.",
+     "tags": [
+      "Yoğunluk",
+      "Kaş kuyruğu"
+     ]
+    }
+   },
+   "doctors": {
+    "selin-aras": {
+     "role": "Tıbbi Direktör · Dermatolog",
+     "bio": "Dr. Aras, hastane dermatolojisindeki on yılın ardından Nuvela'nın tıbbi ekibini kurdu. Tüm saç çizgisi tasarım seanslarına liderlik eder; karmaşık ve düzeltme vakalarında uzmandır.",
+     "specialties": [
+      "Saç çizgisi tasarımı",
+      "Düzeltme vakaları",
+      "Trikoskopi"
+     ]
+    },
+    "kerem-yalcin": {
+     "role": "Saç Ekimi Cerrahı",
+     "bio": "Plastik cerrah olan Dr. Yalçın, büyük Safir FUE ve kombine seansları gerçekleştirir ve Nuvela'nın cerrahi teknisyenlerini eğitir.",
+     "specialties": [
+      "Safir FUE",
+      "Büyük seanslar",
+      "Sakal tasarımı"
+     ]
+    },
+    "leyla-demir": {
+     "role": "Estetik Tıp Hekimi",
+     "bio": "Dr. Demir; PRP, mezoterapi ve tıbbi tedavi planlarından oluşan cerrahi olmayan programımızı yönetir ve özellikle kadın tipi saç dökülmesine odaklanır.",
+     "specialties": [
+      "Kadın tipi dökülme",
+      "PRP",
+      "Mezoterapi"
+     ]
+    },
+    "ayse-korkmaz": {
+     "role": "Uluslararası Hasta Hizmetleri Müdürü",
+     "bio": "Ayşe ve çok dilli ekibi, ilk WhatsApp mesajından 12. ay kontrolünüze kadar seyahatinizin her ayrıntısıyla ilgilenir.",
+     "specialties": [
+      "Seyahat planlama",
+      "Hasta desteği",
+      "Ekim sonrası takip"
+     ]
+    }
+   },
+   "blog": {
+    "hair-transplant-cost-turkey": {
+     "title": "Türkiye'de Saç Ekimi Fiyatları (2026): Pakete Gerçekte Neler Dahil?",
+     "excerpt": "İstanbul'da fiyatlar yaklaşık 1.500 € ile 6.000 € arasında değişiyor. Fiyatı belirleyen etkenler, her şey dahil bir paketin kapsaması gerekenler ve kaçınılması gereken uyarı işaretleri.",
+     "sections": [
+      {
+       "id": "price-range",
+       "heading": "2026'da gerçek fiyat aralığı",
+       "paragraphs": [
+        "İstanbul'da her şey dahil saç ekimi için yayımlanan fiyatlar genellikle 1.500 € ile 6.000 € arasındadır. Saygın ve doktor liderliğindeki kliniklerin çoğu Safir FUE için 2.300 € ile 4.500 € arasında fiyat verir; DHI genellikle birkaç yüz euro daha pahalıdır. Bu, aynı işlemin İngiltere, Almanya veya ABD'deki fiyatından çoğu zaman %50–70 daha düşüktür.",
+        "Düşük fiyat, düşük standart anlamına gelmez: Türkiye'de işletme maliyetleri, maaşlar ve kiralar daha düşüktür; yüksek hasta hacmi de her şey dahil lojistiği verimli kılar. Ancak yaklaşık 1.200 €'nun altındaki aşırı ucuz teklifler bir uyarı işaretidir."
+       ]
+      },
+      {
+       "id": "what-drives-cost",
+       "heading": "Fiyatı ne belirler?",
+       "paragraphs": [
+        "Teklifler arasındaki farkın büyük kısmını beş etken açıklar:"
+       ],
+       "bullets": [
+        "Operasyonu kimin yaptığı, doktor mu, çoğunlukla teknisyenler mi",
+        "Teknik: Safir FUE, DHI veya kombinasyon",
+        "Greft sayısı (greft başı fiyat veya maksimum greftli paket)",
+        "Otel sınıfı, gece sayısı ve transfer türü",
+        "Ekim sonrası bakım: PRP seansları, ilaçlar ve takip süresi"
+       ]
+      },
+      {
+       "id": "package",
+       "heading": "İyi bir her şey dahil paket neleri kapsar?",
+       "paragraphs": [
+        "Eksiksiz bir paket; muayene, operasyon, kan tahlilleri, ilaçlar, bakım seti, ilk profesyonel yıkama, otel konaklaması, havalimanı ve klinik transferleri, tercüman ve en az altı ila on iki ay süren düzenli online takibi içermelidir.",
+        "Her zaman tekniği, maksimum greft sayısını ve her adımı tam olarak kimin yaptığını belirten yazılı, tarihli bir teklif isteyin. Nuvela'da ücretsiz online analizinizden sonra sabit bir teklif göndeririz ve fiyat operasyon günü değişmez."
+       ]
+      },
+      {
+       "id": "red-flags",
+       "heading": "Dikkat edilmesi gereken uyarı işaretleri",
+       "paragraphs": [
+        "Bir klinikte aşağıdakilerden biri varsa dikkatli olun:"
+       ],
+       "bullets": [
+        "İsmi belli bir cerrah yok veya doktorun lisansı doğrulanamıyor",
+        "Varışta artan veya 'nihai greft sayısına' bağlı fiyat",
+        "Aynı ekip tarafından aynı anda birden fazla hastanın ameliyat edilmesi",
+        "Hemen yüksek bir kapora ödemeniz için baskı"
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Türkiye'de daha ucuz saç ekimi daha mı kötü?",
+       "a": "Her zaman değil, ama çok düşük fiyatlar genellikle işin çoğunu teknisyenlerin yaptığı veya birkaç hastanın tek ekibi paylaştığı anlamına gelir. Sadece fiyatı değil, kimin ameliyat ettiğini karşılaştırın."
+      },
+      {
+       "q": "Greft başına mı ödeme yapılır?",
+       "a": "Bazı klinikler greft başına 1–4 € alır. Biz sürpriz olmaması için donör bölgeniz için güvenli maksimum greft sayısını kapsayan sabit bir paketi tercih ediyoruz."
+      }
+     ]
+    },
+    "sapphire-fue-vs-dhi": {
+     "title": "Safir FUE mi, DHI mı? Size Hangi Teknik Uygun?",
+     "excerpt": "Her iki teknik de FUE'nin varyasyonlarıdır. Fark, greftlerin nasıl yerleştirildiğindedir, size hangisinin uygun olduğu dökülmenize, hedeflerinize ve yaşam tarzınıza bağlıdır.",
+     "sections": [
+      {
+       "id": "common-ground",
+       "heading": "İki tekniğin ortak noktaları",
+       "paragraphs": [
+        "Safir FUE ve DHI aynı şekilde başlar: Foliküler üniteler donör bölgeden mikro punch ile tek tek alınır. Şerit, dikiş veya çizgisel iz yoktur. Fark tamamen yerleştirme aşamasındadır."
+       ]
+      },
+      {
+       "id": "sapphire",
+       "heading": "Kısaca Safir FUE",
+       "paragraphs": [
+        "Cerrah önce tüm alıcı kanalları safir uçlarla açar, ardından ekip greftleri bu kanallara yerleştirir. Kanalları önceden açmak verimlidir; bu yüzden Safir FUE 3.000–4.500 greftlik büyük seanslar ve orta bölge ile tepe bölgesini kapatmak için idealdir."
+       ],
+       "bullets": [
+        "Geniş alanlar için en iyisi",
+        "Yüksek yoğunluk mümkün",
+        "Genellikle biraz daha uygun fiyatlı"
+       ]
+      },
+      {
+       "id": "dhi",
+       "heading": "Kısaca DHI",
+       "paragraphs": [
+        "DHI'de Choi implanter kalemi kanalı açar ve grefti tek hareketle yerleştirir. Bu, açı ve derinlik üzerinde ince kontrol sağlar ve mevcut saçlar arasına ekime izin verir, DHI'nin saç çizgisi, yoğunluk artırma ve traşsız işlemlerde popüler olmasının nedeni budur."
+       ],
+       "bullets": [
+        "Saç çizgisi ve yoğunluk artırma için en iyisi",
+        "Traşsız seçenek",
+        "Greft başına daha yavaş, bu yüzden daha küçük seanslar"
+       ]
+      },
+      {
+       "id": "which",
+       "heading": "Peki hangisini seçmelisiniz?",
+       "paragraphs": [
+        "Geniş bir dökülmeniz varsa ve maksimum kapatma istiyorsanız Safir FUE genellikle daha verimli seçimdir. Erken evre dökülmeniz varsa, saçınızı uzun tutmak istiyorsanız veya esas olarak saç çizginizi düzeltmek istiyorsanız DHI çoğu zaman daha mantıklıdır. Hastalarımızın birçoğu kombinasyon alır.",
+        "En önemlisi, teknik adı cerrahın planlamasından, saç çizgisi tasarımından ve greftlere gösterilen özenden daha az önemlidir. Her kliniğe saç çizginizi kimin tasarlayacağını ve greftleri kimin yerleştireceğini sorun."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "DHI, Safir FUE'den daha iyi mi tutar?",
+       "a": "Birinin daha iyi tuttuğuna dair güçlü bir kanıt yoktur. Greftlerin tutma oranı esas olarak özenli işlemeye ve ekibin deneyimine bağlıdır."
+      },
+      {
+       "q": "İki teknik tek seansta kullanılabilir mi?",
+       "a": "Evet. Yaygın bir kombinasyon, tepe ve orta bölge için Safir FUE, saç çizgisi için DHI'dir."
+      }
+     ]
+    },
+    "aftercare-first-14-days": {
+     "title": "Ekim Sonrası Bakım: Saç Ekiminden Sonraki İlk 14 Gün",
+     "excerpt": "Gün gün yapmanız (ve kaçınmanız) gerekenler, uyku, yıkama, şişlik, kabuklar ve işe, spora ve salona ne zaman dönebileceğiniz.",
+     "sections": [
+      {
+       "id": "days-1-3",
+       "heading": "1–3. günler: Greftleri koruyun",
+       "paragraphs": [
+        "Greftler ilk 72 saatte en hassas dönemindedir. Bakım setinizdeki boyun yastığıyla başınız yüksekte sırt üstü uyuyun, alıcı bölgeye dokunmaktan veya kaşımaktan kaçının ve uzun süre öne eğilmeyin. İkinci-üçüncü gün alında hafif şişlik normaldir ve kendiliğinden geçer.",
+        "İlk profesyonel yıkamanız genellikle operasyondan 24–48 saat sonra klinikte yapılır; evde nasıl yıkayacağınızı da orada tam olarak gösteririz."
+       ]
+      },
+      {
+       "id": "days-4-7",
+       "heading": "4–7. günler: Günlük nazik yıkama",
+       "paragraphs": [
+        "Setinizdeki medikal şampuan ve losyonla günde bir kez yıkayın:"
+       ],
+       "bullets": [
+        "Losyonu uygulayın ve birkaç dakika bekletin",
+        "Şampuan köpüğünü parmak uçlarınızla bastırarak uygulayın, asla ovmayın",
+        "Ilık, düşük basınçlı suyla durulayın",
+        "Kâğıt havluyla tamponlayarak kurulayın veya doğal kurumaya bırakın"
+       ]
+      },
+      {
+       "id": "days-8-14",
+       "heading": "8–14. günler: Kabuklar düşer",
+       "paragraphs": [
+        "Sekizinci günden itibaren yıkama sırasında kabuklara nazikçe masaj yaparak düşmelerini sağlayabilirsiniz. On ila on dördüncü günlerde hastaların çoğu sosyal hayata dönmeye hazırdır. Bu dönemde saçlı deriyi doğrudan güneşten, havuzdan, saunadan ve ağır egzersizden koruyun."
+       ]
+      },
+      {
+       "id": "beyond",
+       "heading": "İki haftadan sonra",
+       "paragraphs": [
+        "Hafif egzersize genellikle iki hafta sonra, spor salonuna yaklaşık bir ay sonra dönülebilir. Ekilen saçların ikinci ile altıncı haftalar arasında dökülmesini bekleyin, bu şok dökülme geçicidir ve yeni çıkış üçüncü aydan itibaren başlar."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Ne zaman şapka takabilirim?",
+       "a": "Bol ve temiz bir şapka genellikle yedi ila on gün sonra takılabilir. Greftlere baskı yapan dar şapkalardan kaçının."
+      },
+      {
+       "q": "Ne zaman evime uçabilirim?",
+       "a": "Hastaların çoğu ilk yıkama ve kontrol yapıldıktan sonra, operasyondan bir-iki gün sonra uçar."
+      }
+     ]
+    },
+    "istanbul-trip-planner": {
+     "title": "İstanbul'a Saç Ekimi Seyahatinizi Planlayın: 3 Günlük Program",
+     "excerpt": "Havalimanında karşılamadan dönüş uçuşunuza kadar, pratik bir program, bavul listesi ve operasyon sonrası İstanbul'un güvenle tadını çıkarmak için ipuçları.",
+     "sections": [
+      {
+       "id": "day-1",
+       "heading": "1. gün: Varış ve muayene",
+       "paragraphs": [
+        "Şoförünüz sizi İstanbul Havalimanı'nda (IST) veya Sabiha Gökçen'de (SAW) karşılar ve otelinize götürür. Varış saatinize göre aynı gün ya da ertesi sabah yüz yüze muayene, kan tahlilleri ve cerrahınızla saç çizgisi tasarımı için kliniğe gelirsiniz."
+       ]
+      },
+      {
+       "id": "day-2",
+       "heading": "2. gün: Operasyon günü",
+       "paragraphs": [
+        "Operasyon genellikle sabah başlar ve molalar ile öğle yemeği dahil altı ila dokuz saat sürer. İşlem boyunca uyanıksınızdır; müzik dinleyebilir veya film izleyebilirsiniz. Akşam ilaçlarınız ve net talimatlarla otele götürülürsünüz."
+       ]
+      },
+      {
+       "id": "day-3",
+       "heading": "3. gün: İlk yıkama ve dönüş",
+       "paragraphs": [
+        "Ertesi sabah kontrol ve ilk profesyonel yıkama için kliniğe döner, bakım setinizi alır ve havalimanına transfer edilirsiniz. Daha uzun kalırsanız sakin bir gezi sorun değil, sadece başınızı güneşten koruyun ve saçlı derinizin çarpabileceği kalabalıklardan uzak durun."
+       ]
+      },
+      {
+       "id": "packing",
+       "heading": "Bavulunuza neler koymalısınız?",
+       "paragraphs": [
+        "Birkaç eşya seyahati çok kolaylaştırır:"
+       ],
+       "bullets": [
+        "Başınızdan geçirmeniz gerekmeyen düğmeli veya fermuarlı üstler",
+        "Dönüş uçuşu için bol ve temiz bir şapka (klinik onay verdikten sonra)",
+        "Düzenli ilaçlarınız ve alerji listeniz",
+        "Operasyon günü için boyun yastığı ve rahat kıyafetler"
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Türkiye için vizeye ihtiyacım var mı?",
+       "a": "Uyruğunuza bağlıdır. Birçok Avrupa vatandaşı kısa süreli kalışlar için vizesiz girebilir; rezervasyondan önce mutlaka resmî Türkiye e-Vize sitesini kontrol edin."
+      },
+      {
+       "q": "Yanımda biri gelebilir mi?",
+       "a": "Evet, öneriyoruz. Premium paketimiz bir refakatçi için ücretsiz konaklama içerir."
+      }
+     ]
+    },
+    "choose-safe-clinic-turkey": {
+     "title": "Türkiye'de Güvenilir Saç Ekimi Kliniği Nasıl Seçilir? 9 Kontrol",
+     "excerpt": "İstanbul'da yüzlerce klinik var. Lisanslı ve doktor liderliğindeki klinikleri riskli 'saç ekimi fabrikalarından' ayırmak için bu dokuz kontrolü kullanın.",
+     "sections": [
+      {
+       "id": "licensing",
+       "heading": "1–3: Lisans ve doktor",
+       "paragraphs": [
+        "Sağlığınızı koruyan temel konularla başlayın:"
+       ],
+       "bullets": [
+        "Klinik Sağlık Bakanlığı tarafından lisanslı ve sağlık turizmi yetki belgesine sahip",
+        "Cerrahınızın adı belli ve tıbbi lisansı doğrulanabiliyor",
+        "Saç çizgisini yalnızca teknisyenler değil, doktor tasarlıyor ve kritik cerrahi adımları uyguluyor"
+       ]
+      },
+      {
+       "id": "process",
+       "heading": "4–6: Tıbbi süreç",
+       "paragraphs": [
+        "Güvenilir bir klinik saç ekiminizi bir ürün değil, bir ameliyat olarak görür:"
+       ],
+       "bullets": [
+        "İşlem öncesi kan tahlilleri ve tıbbi geçmiş değerlendirmesi",
+        "Her cerrahi ekip için günde bir hasta",
+        "Steril, tek kullanımlık aletler ve uygun bir ameliyathane"
+       ]
+      },
+      {
+       "id": "transparency",
+       "heading": "7–9: Şeffaflık ve takip",
+       "paragraphs": [
+        "Son olarak kliniğin operasyon öncesi ve sonrası ne kadar şeffaf olduğuna bakın:"
+       ],
+       "bullets": [
+        "Teknik ve maksimum greft sayısını içeren yazılı, tarihli teklif",
+        "Doğrulanabilir sonuçlar ve bağımsız yorumlar, sadece sosyal medya değil",
+        "En az 12 ay düzenli takip ve net bir garanti"
+       ]
+      },
+      {
+       "id": "trust",
+       "heading": "İçgüdünüze güvenin",
+       "paragraphs": [
+        "Cevaplar belirsizse, fiyatlar değişiyorsa veya ödeme yapmanız için acele ettiriliyorsanız başka bir klinik arayın. İyi bir klinik her soruyu memnuniyetle yanıtlar ve bazen henüz uygun aday olmadığınızı söyler."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Bir doktoru nasıl doğrulayabilirim?",
+       "a": "Cerrahın tam adını ve diplomasını isteyin; Türk Tabipleri Birliği gibi mesleki kayıtları kontrol edin. Saygın klinikler bu bilgiyi açıkça paylaşır."
+      },
+      {
+       "q": "Bir şeyler ters giderse ne olur?",
+       "a": "Belgelenmiş takip ve yazılı garanti sunan bir klinik seçin ve tedavinize ait tüm kayıtları saklayın."
+      }
+     ]
+    },
+    "hair-growth-timeline": {
+     "title": "Saç Ekimi Sonrası Çıkış: Ay Ay Zaman Çizelgesi",
+     "excerpt": "Dökülme, 'çirkin ördek yavrusu' dönemi ve yoğunluğun nihayet ortaya çıktığı an, ilk haftadan on ikinci aya kadar neler beklemelisiniz.",
+     "sections": [
+      {
+       "id": "month-0-1",
+       "heading": "1–4. haftalar: İyileşme ve dökülme",
+       "paragraphs": [
+        "Kabuklar on ila on dördüncü günde düşer. İkinci ile altıncı haftalar arasında ekilen saçların çoğu dökülür. Panik yapmayın, folikül derinin altında güvende kalır ve yeni saç üretmeden önce dinlenme evresine girer."
+       ]
+      },
+      {
+       "id": "month-2-4",
+       "heading": "2–4. aylar: Sessiz dönem",
+       "paragraphs": [
+        "Buna genellikle 'çirkin ördek yavrusu' dönemi denir: Ekim bölgesi operasyon öncesine benzer görünebilir. Üçüncü ay civarında ince yeni saçlar çıkmaya başlar; bazen saçlar deriyi delerken küçük sivilceler oluşabilir."
+       ]
+      },
+      {
+       "id": "month-5-8",
+       "heading": "5–8. aylar: Görünür ilerleme",
+       "paragraphs": [
+        "Çıkış hızlanır ve saçlar kalınlaşıp koyulaşır. Hastaların çoğu fotoğraflarda gerçek farkı altıncı ay civarında fark eder. Saç dokusu başta biraz sert hissedilebilir ve zamanla yumuşar."
+       ]
+      },
+      {
+       "id": "month-9-12",
+       "heading": "9–12+ aylar: Nihai sonuç",
+       "paragraphs": [
+        "Yoğunluk ve doku dokuzuncu ile on ikinci aylar arasında olgunlaşır. Tepe bölgesinin tamamlanması 18 ayı bulabilir. Takibiniz kapsamında 3., 6., 9. ve 12. aylarda ilerleme fotoğraflarınızı değerlendiririz."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "Ekim sonrası dökülme normal mi?",
+       "a": "Evet. İkinci ile altıncı haftalar arasındaki şok dökülme beklenen ve geçici bir durumdur."
+      },
+      {
+       "q": "Çıkışı hızlandırabilir miyim?",
+       "a": "Bakım talimatlarına dikkatle uymak, sigara içmemek ve PRP seansları iyileşmeyi destekleyebilir; ancak saç kendi doğal döngüsünü takip eder."
+      }
+     ]
+    }
+   },
+   "packages": {
+    "names": {
+     "essential": "Essential",
+     "comfort": "Comfort",
+     "premium": "Premium"
+    },
+    "taglines": {
+     "essential": "Güvenli ve kolay bir seyahat için ihtiyacınız olan her şey.",
+     "comfort": "5 yıldızlı konforla en çok tercih edilen paketimiz.",
+     "premium": "Boğaz manzaralı konaklama ile DHI hassasiyeti."
+    }
+   },
+   "faqs": [
+    {
+     "category": "general",
+     "q": "Neden bu kadar çok kişi saç ekimi için Türkiye'yi seçiyor?",
+     "a": "Türkiye deneyimli cerrahi ekipleri, modern klinikleri ve daha düşük işletme maliyetlerini bir araya getirir; bu sayede her şey dahil paketler İngiltere, AB veya ABD fiyatlarının çok altındadır. İstanbul ayrıca Avrupa'nın ve Orta Doğu'nun büyük bölümüne yalnızca birkaç saatlik uçuş mesafesindedir."
+    },
+    {
+     "category": "general",
+     "q": "Operasyonumu kim yapacak?",
+     "a": "İsmi belli bir doktor saç çizginizi tasarlar, greft dağılımını planlar ve deneyimli bir teknisyen ekibinin desteğiyle kritik cerrahi adımları uygular. Her ekip günde yalnızca bir hastayı ameliyat eder."
+    },
+    {
+     "category": "general",
+     "q": "Saç ekimi için uygun aday mıyım?",
+     "a": "Dökülmesi stabil ve donör bölgesi sağlıklı olan çoğu kişi uygun adaydır. Bize ön, üst, tepe ve yanlardan dört fotoğraf gönderin; bir doktor vakanızı ücretsiz değerlendirsin."
+    },
+    {
+     "category": "procedure",
+     "q": "Saç ekimi acı verir mi?",
+     "a": "Sadece lokal anestezi birkaç dakika hissedilir. Sonrasında işlem konforludur. İki-üç gün süren hafif gerginlik basit ağrı kesicilerle kontrol edilir."
+    },
+    {
+     "category": "procedure",
+     "q": "Operasyon ne kadar sürer?",
+     "a": "Greft sayısına ve tekniğe bağlı olarak molalar dahil altı ila dokuz saat."
+    },
+    {
+     "category": "procedure",
+     "q": "Tek seansta kaç greft ekilebilir?",
+     "a": "Donör yoğunluğuna bağlı olarak yaklaşık 4.500 grefte kadar. Donör bölgeyi asla aşırı kullanmayız: donör bölgenizi korumak gelecekteki seçeneklerinizi korur."
+    },
+    {
+     "category": "travel",
+     "q": "İstanbul'da kaç gün kalmam gerekir?",
+     "a": "Çoğu işlem için üç gün yeterlidir: muayene, operasyon ve ilk yıkama. Paketlerimiz iki ila dört gece otel konaklaması içerir."
+    },
+    {
+     "category": "travel",
+     "q": "Beni havalimanında karşılayacak mısınız?",
+     "a": "Evet. Her paket havalimanı (IST veya SAW), otel ve klinik arasındaki transferleri ve kişisel tercümanı içerir."
+    },
+    {
+     "category": "travel",
+     "q": "Yalnız seyahat edebilir miyim?",
+     "a": "Kesinlikle, birçok hasta yalnız gelir. Tercümanınız tüm süreç boyunca size eşlik eder ve destek ekibimize WhatsApp'tan 7/24 ulaşabilirsiniz."
+    },
+    {
+     "category": "aftercare",
+     "q": "Ne zaman işe dönebilirim?",
+     "a": "Masa başı işlere genellikle üç-beş gün sonra dönülebilir. Hiçbir iz görünmesin istiyorsanız yedi-on gün planlayın veya traşsız DHI'yi sorun."
+    },
+    {
+     "category": "aftercare",
+     "q": "Nihai sonucu ne zaman göreceğim?",
+     "a": "Yeni çıkış üçüncü ay civarında başlar, yoğunluk altıncı ayda belirgin şekilde artar ve nihai sonuç dokuzuncu ile on ikinci aylar arasında ortaya çıkar (tepe bölgesi için 18 aya kadar)."
+    },
+    {
+     "category": "aftercare",
+     "q": "Eve döndükten sonra takip nasıl işliyor?",
+     "a": "Belirli aşamalarda fotoğraflarınızı gönderir ve doktorunuzla görüntülü görüşme yaparsınız. Paketinize göre takip 6, 12 veya 24 ay sürer."
+    },
+    {
+     "category": "pricing",
+     "q": "Nuvela'da saç ekimi ne kadar?",
+     "a": "Her şey dahil paketler 2.350 €'dan başlar. Ücretsiz online analizinizden sonra operasyon günü değişmeyen sabit, yazılı bir teklif alırsınız."
+    },
+    {
+     "category": "pricing",
+     "q": "Kapora ödemem gerekir mi?",
+     "a": "Küçük ve iade edilebilir bir kapora operasyon tarihinizi ve otelinizi garanti altına alır. Kalan tutar klinikte nakit veya kartla ödenir."
+    },
+    {
+     "category": "pricing",
+     "q": "Garanti var mı?",
+     "a": "Evet. Yazılı bir greft garanti belgesi alırsınız ve tıbbi ekibimiz takip süresi boyunca yanınızdadır."
+    }
+   ],
+   "testimonials": {
+    "t1": "İlk WhatsApp mesajından 12. ay kontrolüme kadar her şey kusursuz organize edildi. Dr. Aras saç çizgim için neredeyse bir saat ayırdı, tamamen doğal görünüyor.",
+    "t2": "İşten uzun süre izin alamadığım için traşsız DHI'yi seçtim. Dört gün sonra ofiste kimse bir şey fark etmedi. On ay sonra şakaklarım geri geldi.",
+    "t3": "Sakal tasarımı tam istediğim gibi oldu. Ekip her adımı Arapça anlattı; otel ve transferler mükemmeldi.",
+    "t4": "Bir kadın olarak saçımı kazıtmaktan çekiniyordum, gerek kalmadı. Ayrım çizgim daha dolgun görünüyor ve takip süreci çok kişisel.",
+    "t5": "Çok profesyonel bir klinik ve dürüst tavsiyeler. Donör bölgemin gerçekte kaç greft verebileceğini açıkça söylediler. Sekizinci aydaki çıkış harika.",
+    "t6": "Kaşlarımı yıllarca fazla almıştım. Artık kaş kalemine ihtiyacım yok. Şekil yüzüme mükemmel uyuyor."
+   }
+  },
+  "ar": {
+   "services": {
+    "sapphire-fue": {
+     "title": "زراعة الشعر بتقنية FUE بالياقوت",
+     "shortTitle": "FUE بالياقوت",
+     "tagline": "قنوات أدق، تعافٍ أسرع، كثافة طبيعية.",
+     "summary": "تقنيتنا الأكثر طلبًا: تُزرع البصيلات في قنوات دقيقة تُفتح بشفرات الياقوت للحصول على نتيجة كثيفة وطبيعية مع تعافٍ سريع.",
+     "intro": "تقنية FUE بالياقوت هي تطوير لطريقة اقتطاف الوحدات البصيلية التقليدية. تُستخرج البصيلات واحدة تلو الأخرى من المنطقة المانحة، ثم تُزرع في قنوات صغيرة على شكل حرف V تُفتح بشفرات من الياقوت المصقول بدلًا من الفولاذ. الحافة الأكثر حدة ونعومة تعني شقوقًا أنظف، وبالتالي ضررًا أقل للأنسجة وقشورًا أقل وإمكانية زراعة البصيلات بشكل أقرب لكثافة أعلى.",
+     "sections": [
+      {
+       "id": "how-it-works",
+       "heading": "كيف تتم تقنية FUE بالياقوت؟",
+       "paragraphs": [
+        "بعد تقييم قدرة المنطقة المانحة وتصميم خط الشعر الجديد معًا، يستخرج الجراح الوحدات البصيلية من مؤخرة الرأس وجانبيه باستخدام أداة دقيقة بقطر 0.6–0.8 مم. تُفرز البصيلات تحت التكبير وتُحفظ في محلول مبرد لحمايتها.",
+        "بعد ذلك تُفتح قنوات الزراعة بشفرات ياقوت يتناسب حجمها مع كل بصيلة. يتحكم الجراح في زاوية واتجاه كل قناة بحيث ينمو الشعر الجديد بنفس اتجاه شعرك الطبيعي، وهذا هو العامل الأهم لنتيجة لا يمكن ملاحظتها."
+       ]
+      },
+      {
+       "id": "why-sapphire",
+       "heading": "ما الذي يميز شفرات الياقوت؟",
+       "paragraphs": [
+        "الياقوت شديد الصلابة ويمكن صقله لحافة ناعمة ودقيقة تبقى حادة طوال العملية. مقارنة بالشقوق الفولاذية، تكون القنوات أكثر انتظامًا وتلتئم أسرع، ولهذا يعود معظم المرضى إلى حياتهم الاجتماعية بعد سبعة إلى عشرة أيام.",
+        "من المهم أن تعرف أن مرحلة الاستخراج مطابقة لتقنية FUE التقليدية، وأن الشفرة تحسّن مرحلة الزراعة فقط. لذلك نؤكد دائمًا أن خبرة الجراح والتخطيط أهم من اسم التقنية."
+       ],
+       "bullets": [
+        "قنوات أصغر وأنظف",
+        "احمرار وتورم وقشور أقل",
+        "كثافة أعلى لكل سنتيمتر مربع",
+        "لا ندبة خطية في المنطقة المانحة"
+       ]
+      },
+      {
+       "id": "recovery",
+       "heading": "التعافي والنتائج",
+       "paragraphs": [
+        "تتكون قشور صغيرة في الأيام الأولى وتُزال بلطف خلال الغسلات الاحترافية. بين الأسبوعين الثاني والسادس يتساقط الشعر المزروع، وهذا طبيعي ويُسمى التساقط المؤقت. يبدأ النمو الجديد في الشهر الثالث أو الرابع، وتزداد الكثافة بوضوح بحلول الشهر السادس، وتظهر النتيجة النهائية عادة بين الشهرين التاسع والثاني عشر."
+       ]
+      }
+     ],
+     "benefits": [
+      "خط شعر طبيعي مصمم وفق ملامح وجهك",
+      "تعافٍ سريع مع آثار بالكاد تُرى",
+      "حتى 4,500 بصيلة في جلسة واحدة إذا سمحت المنطقة المانحة",
+      "مثالية للرجال بدرجات صلع نوروود 2–6"
+     ],
+     "candidates": [
+      "الرجال الذين استقر لديهم تساقط الشعر",
+      "أصحاب المنطقة المانحة الكثيفة والسليمة",
+      "من يرغب في أقصى تغطية في جلسة واحدة",
+      "من يريد تصحيح زراعة قديمة غير طبيعية"
+     ],
+     "steps": [
+      {
+       "title": "التخطيط وتصميم خط الشعر",
+       "text": "يرسم الجراح خط الشعر ويحسب عدد البصيلات ويؤكد الخطة معك."
+      },
+      {
+       "title": "التخدير الموضعي",
+       "text": "تخدير دون إبر أو بإبر دقيقة يجعل العملية مريحة."
+      },
+      {
+       "title": "استخراج البصيلات",
+       "text": "تُستخرج البصيلات واحدة تلو الأخرى وتُحفظ في محلول مبرد."
+      },
+      {
+       "title": "قنوات الياقوت والزراعة",
+       "text": "تُفتح القنوات بالزاوية الطبيعية وتُزرع البصيلات."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل تقنية FUE بالياقوت مؤلمة؟",
+       "a": "ستشعر بالتخدير الموضعي لبضع دقائق في البداية فقط. بعد ذلك يسترخي معظم المرضى أو يشاهدون الأفلام أو ينامون. الشد الخفيف لمدة يومين أو ثلاثة يُعالج بمسكنات بسيطة."
+      },
+      {
+       "q": "هل يجب حلق رأسي؟",
+       "a": "في الجلسات الكبيرة تُحلق المنطقة المانحة وعادةً منطقة الزراعة أيضًا. إذا كنت تحتاج إلى عدد أقل من البصيلات فاسأل عن تقنية DHI دون حلاقة، حيث تُقص مناطق صغيرة فقط."
+      },
+      {
+       "q": "كم بصيلة أحتاج؟",
+       "a": "يعتمد ذلك على المساحة المراد تغطيتها والكثافة المطلوبة. تتراوح الجلسات المعتادة بين 2,500 و4,500 بصيلة. أرسل لنا أربع صور وسنعطيك تقديرًا شخصيًا."
+      },
+      {
+       "q": "هل ستبدو النتيجة طبيعية؟",
+       "a": "نعم، عندما تتبع القنوات اتجاه شعرك الطبيعي ويُصمم خط الشعر ببصيلات مفردة غير منتظمة في المقدمة. وهذا هو العمل الذي نخصص له معظم وقتنا."
+      }
+     ],
+     "metaTitle": "زراعة الشعر بتقنية FUE بالياقوت في إسطنبول",
+     "metaDescription": "زراعة الشعر بتقنية FUE بالياقوت في إسطنبول ابتداءً من 2,350 يورو شاملة: تصميم خط شعر طبيعي، حتى 4,500 بصيلة، فندق ونقل VIP ومتابعة 12 شهرًا."
+    },
+    "dhi-hair-transplant": {
+     "title": "زراعة الشعر بتقنية DHI (قلم تشوي)",
+     "shortTitle": "DHI",
+     "tagline": "زراعة دقيقة، مع الحلاقة أو بدونها.",
+     "summary": "تُزرع البصيلات مباشرة بقلم تشوي مع تحكم دقيق في الزاوية والعمق. ممتازة لخط الشعر والعمليات دون حلاقة.",
+     "intro": "تعتمد تقنية الزراعة المباشرة للشعر (DHI) على قلم تشوي المتخصص لزرع كل بصيلة مباشرة في فروة الرأس. ولأن القناة تُفتح وتُملأ بحركة واحدة، يتحكم الجراح بدقة في عمق كل شعرة وزاويتها واتجاهها. تناسب تقنية DHI بشكل خاص تحسين خط الشعر وزيادة الكثافة بين الشعر الموجود والعمليات دون حلاقة.",
+     "sections": [
+      {
+       "id": "how-it-works",
+       "heading": "كيف تتم تقنية DHI؟",
+       "paragraphs": [
+        "مرحلة الاستخراج مطابقة لتقنية FUE: تُستخرج البصيلات بشكل فردي من المنطقة المانحة. ثم تُحمَّل كل بصيلة في إبرة مجوفة داخل قلم تشوي. تتوفر الأقلام بأقطار مختلفة، لذا نختار القلم المناسب للبصيلات الأحادية أو الثنائية أو الثلاثية.",
+        "يضغط الجراح القلم في فروة الرأس بالزاوية المخطط لها فتُطلق البصيلة على العمق الصحيح تمامًا. يجهّز فنيونا عدة أقلام بالتناوب حتى تبقى البصيلات خارج الجسم أقل وقت ممكن."
+       ]
+      },
+      {
+       "id": "unshaven",
+       "heading": "تقنية DHI دون حلاقة",
+       "paragraphs": [
+        "لأن تقنية DHI تسمح بالزراعة بين الشعر الموجود، يختار كثير من المرضى العملية دون حلاقة. تُقص فقط شرائط ضيقة في المنطقة المانحة وتختفي تحت الشعر المحيط، فتعود إلى عملك دون أي أثر واضح تقريبًا."
+       ],
+       "bullets": [
+        "الأفضل للجلسات حتى نحو 2,500 بصيلة",
+        "مثالية لتحسين خط الشعر وزيادة الكثافة",
+        "سرية، فترة نقاهة غير ملحوظة تقريبًا"
+       ]
+      },
+      {
+       "id": "dhi-vs-fue",
+       "heading": "DHI أم FUE بالياقوت؟",
+       "paragraphs": [
+        "تقنية DHI أبطأ لكل بصيلة وتسمح عادة بعدد أقل قليلًا من البصيلات في يوم واحد، لكنها توفر أقصى درجات التحكم في المناطق الدقيقة. أما FUE بالياقوت فأكثر كفاءة للمساحات الكبيرة. عمليًا نجمع بينهما كثيرًا: FUE بالياقوت لمنتصف الرأس والتاج، وDHI لخط الشعر. سيوصي طبيبك بالمزيج المناسب بعد تقييم صورك."
+       ]
+      }
+     ],
+     "benefits": [
+      "تحكم دقيق في الزاوية والعمق والاتجاه",
+      "زراعة بين الشعر الموجود دون الإضرار به",
+      "خيار دون حلاقة لتعافٍ سري",
+      "بقاء البصيلات خارج الجسم لوقت أقصر"
+     ],
+     "candidates": [
+      "المرضى في المراحل المبكرة من التساقط (نوروود 2–4)",
+      "خفض خط الشعر أو تحسينه",
+      "زيادة الكثافة في المناطق الخفيفة",
+      "من لا يستطيع الحلاقة لأسباب مهنية أو شخصية"
+     ],
+     "steps": [
+      {
+       "title": "التصميم وعدد البصيلات",
+       "text": "يُرسم خط الشعر وتُختار الأقلام حسب أحجام البصيلات."
+      },
+      {
+       "title": "تخدير مريح",
+       "text": "يُخدر كل من المنطقة المانحة ومنطقة الزراعة موضعيًا."
+      },
+      {
+       "title": "الاستخراج",
+       "text": "تُستخرج البصيلات بشكل فردي بأداة دقيقة."
+      },
+      {
+       "title": "الزراعة المباشرة",
+       "text": "تُزرع كل بصيلة بقلم تشوي بالزاوية المخطط لها."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل تقنية DHI أفضل من FUE؟",
+       "a": "لا توجد تقنية أفضل في كل الحالات. تتفوق DHI في الدقة والعمليات دون حلاقة، بينما FUE بالياقوت أكثر كفاءة للمساحات الكبيرة. تعتمد النتيجة أساسًا على تخطيط الجراح ومهارته."
+      },
+      {
+       "q": "كم تستغرق جلسة DHI؟",
+       "a": "عادة من سبع إلى تسع ساعات بما في ذلك فترات الراحة والغداء. قد تُقسم الحالات الكبيرة على يومين متتاليين."
+      },
+      {
+       "q": "لماذا تكلفة DHI أعلى؟",
+       "a": "تحتاج تقنية DHI إلى عدد أكبر من إبر الزراعة أحادية الاستخدام ووقت أطول للفريق الجراحي لكل بصيلة، مما يرفع التكلفة."
+      },
+      {
+       "q": "هل يمكن للنساء إجراء DHI؟",
+       "a": "نعم. غالبًا ما تكون تقنية DHI دون حلاقة خيارنا الأول للنساء لأن الشعر الموجود يبقى طويلًا ويغطي المنطقة المعالجة."
+      }
+     ],
+     "metaTitle": "زراعة الشعر بتقنية DHI في إسطنبول (قلم تشوي)",
+     "metaDescription": "زراعة الشعر بتقنية DHI في إسطنبول بأقلام تشوي، مع الحلاقة أو بدونها، ابتداءً من 2,850 يورو شاملة. خط شعر دقيق وتعافٍ سري ومتابعة 12 شهرًا."
+    },
+    "womens-hair-transplant": {
+     "title": "زراعة الشعر للنساء",
+     "shortTitle": "زراعة للنساء",
+     "tagline": "استعيدي الكثافة دون قص شعرك.",
+     "summary": "تقنيات دون حلاقة للشعر الطويل لعلاج اتساع الفرق وارتفاع الجبهة والثعلبة الشدّية، بتخطيط أطباء متخصصين في تساقط الشعر لدى النساء.",
+     "intro": "يختلف تساقط الشعر لدى النساء عن الصلع الوراثي لدى الرجال؛ فهو غالبًا منتشر أو يتبع خط الفرق أو يصيب الصدغين، وقد تكون أسبابه هرمونية أو غذائية أو ناتجة عن الشد. لذلك تبدأ كل عملية زراعة للنساء في نوفيلا بتقييم طبي، ونوصي عادة بتقنية DHI دون حلاقة ليبقى شعرك الحالي طويلًا.",
+     "sections": [
+      {
+       "id": "causes",
+       "heading": "فهم تساقط الشعر لدى النساء",
+       "paragraphs": [
+        "قبل التوصية بالجراحة ندرس السبب. نراجع تحاليل الحديد ووظائف الغدة الدرقية وفيتامين د، ونسأل عن التغيرات الهرمونية والأدوية وتسريحات الشعر التي تشدّه. تستجيب بعض النساء جيدًا للعلاج الدوائي أو البلازما PRP أو الميزوثيرابي وحدها.",
+        "تكون الزراعة مثالية عندما يكون التساقط مستقرًا وموضعيًا، مثل اتساع خط الفرق، أو ارتفاع خط الشعر أو عدم انتظامه، أو خفة الصدغين، أو الندبات، أو الثعلبة الشدّية."
+       ]
+      },
+      {
+       "id": "technique",
+       "heading": "تقنيتنا للشعر الطويل",
+       "paragraphs": [
+        "تُؤخذ البصيلات من نوافذ صغيرة مقصوصة بعناية في المنطقة المانحة وتختفي تحت شعرك. ثم تُزرع بين الشعر الموجود بأقلام تشوي دقيقة، مع اتباع الاتجاه الطبيعي لخط الفرق وخط الشعر."
+       ],
+       "bullets": [
+        "لا حاجة لحلاقة الرأس بالكامل",
+        "تصميم خط شعر أنثوي بحواف ناعمة وغير منتظمة",
+        "يمكن دمجها مع البلازما PRP لدعم الشعر الموجود"
+       ]
+      },
+      {
+       "id": "results",
+       "heading": "ما الذي تتوقعينه؟",
+       "paragraphs": [
+        "تعود معظم النساء إلى حياتهن الاجتماعية الطبيعية خلال أسبوع. يتساقط الشعر المزروع في الأسابيع الأولى ثم ينمو من جديد بدءًا من الشهر الثالث. ولأن الشعر الجديد ينمو بين الشعر الموجود، يظهر تحسن الكثافة تدريجيًا ويبدو طبيعيًا تمامًا."
+       ]
+      }
+     ],
+     "benefits": [
+      "عملية دون حلاقة، حافظي على طول شعرك",
+      "تقييم طبي للسبب على يد طبيب",
+      "تصميم خط شعر أنثوي وناعم",
+      "تعافٍ سري خلال أسبوع تقريبًا"
+     ],
+     "candidates": [
+      "اتساع الفرق أو خفة التاج بسبب مستقر",
+      "خط شعر مرتفع أو غير منتظم، بما في ذلك خفض الجبهة",
+      "الثعلبة الشدّية الناتجة عن التسريحات المشدودة",
+      "ندبات ناتجة عن جراحة أو إصابة"
+     ],
+     "steps": [
+      {
+       "title": "التقييم الطبي",
+       "text": "نراجع التحاليل والتاريخ المرضي وفحص فروة الرأس قبل الجراحة."
+      },
+      {
+       "title": "نوافذ مانحة مخفية",
+       "text": "تُقص مناطق صغيرة وتختفي تحت شعرك."
+      },
+      {
+       "title": "زراعة مع الشعر الطويل",
+       "text": "تُزرع البصيلات بين الشعر الموجود بأقلام دقيقة."
+      },
+      {
+       "title": "دعم بالبلازما",
+       "text": "جلسة PRP اختيارية لتقوية البصيلات الموجودة."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل سأضطر لحلاقة رأسي؟",
+       "a": "لا. نستخدم نوافذ مانحة صغيرة مخفية تحت شعرك، ونزرع بين الشعر الموجود دون حلاقة."
+      },
+      {
+       "q": "هل أنا مرشحة مناسبة؟",
+       "a": "إذا كان التساقط مستقرًا وموضعيًا فالأرجح نعم. أما الخفة المنتشرة الناتجة عن سبب نشط فتُعالج عادة دوائيًا أولًا."
+      },
+      {
+       "q": "هل يمكنني صبغ شعري بعد العملية؟",
+       "a": "انتظري أربعة أسابيع على الأقل قبل الصبغة أو العلاجات الكيميائية، واستخدمي منتجات لطيفة يوصي بها طبيبك."
+      },
+      {
+       "q": "هل العملية آمنة في سن اليأس؟",
+       "a": "نعم، طالما أن التساقط مستقر. وقد نجمع الزراعة مع علاج دوائي لحماية شعرك الحالي."
+      }
+     ],
+     "metaTitle": "زراعة الشعر للنساء دون حلاقة في إسطنبول",
+     "metaDescription": "زراعة الشعر للنساء دون حلاقة في إسطنبول لعلاج اتساع الفرق وارتفاع الجبهة والثعلبة الشدّية. تقييم طبي وتصميم أنثوي ابتداءً من 2,650 يورو."
+    },
+    "beard-transplant": {
+     "title": "زراعة اللحية والشارب",
+     "shortTitle": "زراعة اللحية",
+     "tagline": "لحية أكثف وأوضح مصممة لتناسب وجهك.",
+     "summary": "املأ الفراغات، أو حدد خط الخد، أو احصل على لحية وشارب كاملين ببصيلات مفردة تُزرع بالزاوية الطبيعية.",
+     "intro": "تنقل زراعة اللحية البصيلات (عادة من مؤخرة فروة الرأس) إلى الخدين وخط الفك والذقن والشارب. ولأن شعر الوجه ينمو بزوايا منخفضة جدًا وباتجاهات متغيرة، يتطلب العمل على اللحية تخطيطًا دقيقًا. نصمم الشكل معك، ثم نزرع غالبًا بصيلات مفردة لمظهر ناعم وطبيعي.",
+     "sections": [
+      {
+       "id": "design",
+       "heading": "تصميم لحيتك",
+       "paragraphs": [
+        "يجب أن تناسب لحيتك شكل وجهك وعمرك وأسلوبك. نناقش خط الخد وخط الرقبة واتصال الشارب والكثافة، ثم نرسم التصميم لتراه قبل العملية. يحتاج بعض المرضى إلى ملء الفراغات فقط، بينما يرغب آخرون في تصميم لحية كاملة."
+       ],
+       "bullets": [
+        "تصحيح اللحية المتفرقة",
+        "تحديد خط الخد وخط الفك",
+        "إعادة بناء الشارب والسكسوكة",
+        "إخفاء الندبات"
+       ]
+      },
+      {
+       "id": "procedure",
+       "heading": "العملية",
+       "paragraphs": [
+        "تُستخرج البصيلات بتقنية FUE من المنطقة المانحة حيث يكون ملمس الشعر الأقرب لشعر الوجه. تتم الزراعة بشفرات ياقوت دقيقة أو أقلام DHI بزاوية حادة جدًا، مع اتباع اتجاه نمو اللحية الطبيعي. تستغرق العملية من أربع إلى ست ساعات تحت التخدير الموضعي."
+       ]
+      },
+      {
+       "id": "recovery",
+       "heading": "الالتئام والنمو",
+       "paragraphs": [
+        "تسقط القشور الصغيرة حول كل بصيلة خلال خمسة إلى سبعة أيام. يمكنك عادة استخدام ماكينة التشذيب بعد نحو عشرة أيام. يتساقط الشعر المزروع في الأسابيع الأولى ثم ينمو من جديد من الشهر الثالث، وتظهر النتيجة الكاملة عادة بعد ستة إلى اثني عشر شهرًا، ويمكن حلاقتها وتصفيفها مثل اللحية الطبيعية."
+       ]
+      }
+     ],
+     "benefits": [
+      "شعر وجه دائم وطبيعي",
+      "تصميم مخصص لشكل وجهك",
+      "بصيلات مفردة لحواف ناعمة",
+      "حلاقة وتصفيف طبيعيان بعد النمو"
+     ],
+     "candidates": [
+      "الرجال ذوو اللحية المتفرقة أو الخفيفة",
+      "من يرغب في خط خد واضح أو شارب",
+      "ندبات الوجه الناتجة عن إصابة أو جراحة أو حب الشباب",
+      "من لديه منطقة مانحة جيدة في فروة الرأس"
+     ],
+     "steps": [
+      {
+       "title": "تصميم الشكل",
+       "text": "نرسم خط لحيتك ونتفق معًا على الكثافة."
+      },
+      {
+       "title": "تخدير موضعي",
+       "text": "يُخدر الوجه والمنطقة المانحة لجلسة مريحة."
+      },
+      {
+       "title": "الاستخراج بتقنية FUE",
+       "text": "تُستخرج بصيلات دقيقة من مؤخرة الرأس."
+      },
+      {
+       "title": "زراعة بزاوية منخفضة",
+       "text": "تُزرع كل شعرة باتجاه نمو اللحية الطبيعي."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "كم بصيلة تحتاج اللحية؟",
+       "a": "قد يحتاج ملء الفراغات إلى 1,000–1,500 بصيلة، بينما يستخدم تصميم لحية وشارب كاملين عادة 2,500–3,000 بصيلة."
+      },
+      {
+       "q": "متى يمكنني الحلاقة؟",
+       "a": "يمكن لمعظم المرضى استخدام ماكينة التشذيب بعد نحو عشرة أيام والشفرة بعد نحو شهر."
+      },
+      {
+       "q": "هل ستترك ندبات على وجهي؟",
+       "a": "القنوات الدقيقة صغيرة جدًا وتلتئم دون آثار ظاهرة. ويختفي الاحمرار الخفيف خلال أسبوع أو أسبوعين."
+      },
+      {
+       "q": "هل يمكن دمجها مع زراعة الشعر؟",
+       "a": "أحيانًا، إذا كانت المنطقة المانحة قوية بما يكفي. نقيّم قدرة المنطقة المانحة بعناية حتى لا تُستنزف فروة رأسك أبدًا."
+      }
+     ],
+     "metaTitle": "زراعة اللحية في إسطنبول",
+     "metaDescription": "زراعة اللحية والشارب في إسطنبول ابتداءً من 1,950 يورو شاملة. تصميم لحية مخصص، بصيلات مفردة، زوايا طبيعية والتئام سريع خلال خمسة إلى سبعة أيام."
+    },
+    "eyebrow-transplant": {
+     "title": "زراعة الحواجب",
+     "shortTitle": "زراعة الحواجب",
+     "tagline": "حواجب كثيفة ومتناسقة تنمو بشكل طبيعي.",
+     "summary": "استعد الحواجب المنتوفة بإفراط أو الخفيفة أو ذات الندبات ببصيلات مفردة دقيقة، مصممة لتؤطر عينيك وتناسب وجهك.",
+     "intro": "تعيد زراعة الحواجب الكثافة للحواجب التي خفّت بسبب النتف المفرط أو الندبات أو الحالات الطبية أو العوامل الوراثية. وهي من أدق العمليات التي نجريها: يحصل كل حاجب عادة على 150 إلى 350 بصيلة مفردة تُزرع واحدة تلو الأخرى بزاوية شبه مسطحة لإعادة الانسياب الطبيعي لشعر الحاجب.",
+     "sections": [
+      {
+       "id": "design",
+       "heading": "التصميم أولًا",
+       "paragraphs": [
+        "نخطط حواجبك وفق نسب وجهك، نقطة بداية متوازية مع الأنف، وقوس فوق الحافة الخارجية للقزحية، وذيل يستدق تدريجيًا. يمكنك إحضار صور مرجعية وملء حواجبك بالمكياج يوم العملية لنطابق الشكل الذي تحبه."
+       ]
+      },
+      {
+       "id": "procedure",
+       "heading": "العملية",
+       "paragraphs": [
+        "تُختار أدق البصيلات المفردة من خلف الأذنين أو أسفل مؤخرة الرأس حيث يكون الشعر أرفع. تُزرع بأقلام DHI فائقة الدقة أو شفرات دقيقة بحيث يستلقي الشعر على الجلد ويتبع اتجاه الحاجب: للأعلى في البداية ثم يميل تدريجيًا نحو الذيل."
+       ],
+       "bullets": [
+        "150–350 بصيلة لكل حاجب",
+        "ثلاث إلى أربع ساعات تحت التخدير الموضعي",
+        "العودة إلى العمل خلال يومين إلى ثلاثة"
+       ]
+      },
+      {
+       "id": "aftercare",
+       "heading": "العناية والتشذيب",
+       "paragraphs": [
+        "تجنب وضع المكياج على الحواجب لمدة أسبوع ونم على ظهرك لبضع ليالٍ. ولأن الشعر المزروع يحتفظ بدورة نمو شعر الرأس، فإنه يطول أكثر من شعر الحاجب الطبيعي، لذا ستحتاج إلى تشذيبه كل أسبوعين إلى ثلاثة، ويحب كثير من المرضى هذا التحكم الإضافي."
+       ]
+      }
+     ],
+     "benefits": [
+      "بديل دائم للمايكروبليدنغ",
+      "شكل وتناسق مخصصان",
+      "شعيرات مفردة طبيعية المظهر",
+      "فترة نقاهة قصيرة"
+     ],
+     "candidates": [
+      "الحواجب المنتوفة بإفراط أو الخفيفة طبيعيًا",
+      "الندبات التي تقطع الحاجب",
+      "من سئم المكياج اليومي أو تجديد الوشم",
+      "فقدان الحواجب بعد إصابة (بعد استقرار السبب)"
+     ],
+     "steps": [
+      {
+       "title": "تخطيط الشكل",
+       "text": "نصمم حواجب متناسقة تؤطر عينيك."
+      },
+      {
+       "title": "اختيار البصيلات",
+       "text": "تُختار فقط الشعيرات المفردة الدقيقة للحواجب."
+      },
+      {
+       "title": "زراعة بزاوية مسطحة",
+       "text": "تُزرع الشعيرات لتتبع الانسياب الطبيعي للحاجب."
+      },
+      {
+       "title": "الفحص والعناية",
+       "text": "نتحقق من التناسق ونشرح خطوات العناية اللطيفة."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل ستبدو الحواجب طبيعية؟",
+       "a": "نعم. استخدام بصيلات مفردة بالزاوية والاتجاه الصحيحين يجعل الحواجب المزروعة غير قابلة للتمييز عن الطبيعية."
+      },
+      {
+       "q": "هل أحتاج إلى تشذيبها؟",
+       "a": "نعم، عادة كل أسبوعين إلى ثلاثة، لأن الشعر المزروع ينمو مثل شعر الرأس."
+      },
+      {
+       "q": "هل يمكن إجراؤها فوق المايكروبليدنغ؟",
+       "a": "نعم. الصبغة القديمة لا تمنع الزراعة، وغالبًا ما يجعل الشعر الجديد الوشم غير ضروري."
+      },
+      {
+       "q": "متى سأرى النتائج؟",
+       "a": "تبدأ شعيرات الحاجب الجديدة بالظهور في الشهر الثالث تقريبًا، وتظهر النتيجة النهائية بعد ستة إلى عشرة أشهر."
+      }
+     ],
+     "metaTitle": "زراعة الحواجب في إسطنبول",
+     "metaDescription": "زراعة الحواجب في إسطنبول ابتداءً من 1,650 يورو شاملة. تصميم حواجب مخصص، 150–350 بصيلة مفردة لكل حاجب، اتجاه طبيعي وتعافٍ خلال يومين."
+    },
+    "prp-therapy": {
+     "title": "علاج الشعر بالبلازما PRP",
+     "shortTitle": "علاج PRP",
+     "tagline": "عوامل النمو من جسمك لتقوية الشعر الخفيف.",
+     "summary": "تُحقن البلازما الغنية بالصفائح الدموية المستخلصة من دمك في فروة الرأس لدعم البصيلات الضعيفة وتسريع الالتئام بعد الزراعة.",
+     "intro": "تُحضَّر البلازما الغنية بالصفائح الدموية (PRP) من عينة صغيرة من دمك. يؤدي تدوير الدم في جهاز طرد مركزي إلى تركيز الصفائح الدموية التي تفرز عوامل نمو تساهم في إصلاح الأنسجة. وعند حقنها في فروة الرأس، قد تساعد البلازما على تقوية البصيلات الضعيفة وإبطاء التساقط ودعم الالتئام بعد الزراعة.",
+     "sections": [
+      {
+       "id": "process",
+       "heading": "كيف تتم جلسة البلازما؟",
+       "paragraphs": [
+        "نسحب نحو 20 مل من الدم، ونعالجه في جهاز طرد مركزي طبي، ونفصل طبقة البلازما الغنية بالصفائح. بعد وضع كريم مبرد أو مخدر، تُحقن البلازما في المناطق الخفيفة بإبر دقيقة جدًا. تستغرق الجلسة كاملة من 45 إلى 60 دقيقة ويمكنك العودة إلى يومك مباشرة."
+       ]
+      },
+      {
+       "id": "who",
+       "heading": "من يستفيد من البلازما؟",
+       "paragraphs": [
+        "تعطي البلازما أفضل النتائج على الشعر الذي يخف وليس المفقود تمامًا، إذ يجب أن تكون البصيلات لا تزال حية. وهي شائعة في المراحل المبكرة من التساقط الوراثي لدى الرجال والنساء، وكعلاج داعم بعد الزراعة. تختلف النتائج من شخص لآخر، ونوضح ذلك بصراحة خلال الاستشارة."
+       ],
+       "bullets": [
+        "الخفة المبكرة لدى الرجال والنساء",
+        "الدعم بعد زراعة الشعر",
+        "من يفضّل خيارًا غير جراحي"
+       ]
+      },
+      {
+       "id": "plan",
+       "heading": "خطة العلاج",
+       "paragraphs": [
+        "نوصي عادة بثلاث إلى أربع جلسات بفاصل شهر تقريبًا، تليها جلسة صيانة كل ستة أشهر. ولأن البلازما مستخلصة من دمك، فإن خطر الحساسية منخفض جدًا."
+       ]
+      }
+     ],
+     "benefits": [
+      "غير جراحي وسريع",
+      "من دمك، خطر حساسية منخفض جدًا",
+      "دون فترة نقاهة",
+      "يدعم التئام الزراعة"
+     ],
+     "candidates": [
+      "الخفة المبكرة لدى الرجال والنساء",
+      "المرضى بعد الزراعة",
+      "من ليس مستعدًا للجراحة بعد"
+     ],
+     "steps": [
+      {
+       "title": "سحب الدم",
+       "text": "تؤخذ عينة صغيرة مثل تحليل الدم الروتيني."
+      },
+      {
+       "title": "الطرد المركزي",
+       "text": "تُركّز الصفائح الدموية بنظام طبي معتمد."
+      },
+      {
+       "title": "راحة فروة الرأس",
+       "text": "يُوضع كريم مبرد أو مخدر."
+      },
+      {
+       "title": "حقن دقيقة",
+       "text": "تُحقن البلازما بالتساوي في المناطق الخفيفة."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل علاج البلازما مؤلم؟",
+       "a": "يشعر معظم المرضى بوخزات خفيفة فقط بفضل الكريم المخدر. وقد تكون فروة الرأس حساسة ليوم واحد."
+      },
+      {
+       "q": "كم جلسة سأحتاج؟",
+       "a": "عادة ثلاث إلى أربع جلسات بفاصل أربعة أسابيع تقريبًا، ثم جلسة صيانة كل ستة أشهر."
+      },
+      {
+       "q": "هل يمكن للبلازما أن تغني عن الزراعة؟",
+       "a": "لا. يمكن للبلازما تقوية الشعر الموجود لكنها لا تُنبت الشعر حيث فُقدت البصيلات. المناطق الصلعاء تحتاج إلى زراعة."
+      },
+      {
+       "q": "هل البلازما مشمولة في باقاتكم؟",
+       "a": "نعم، تتضمن كل باقة زراعة جلسة PRP واحدة على الأقل لدعم الالتئام."
+      }
+     ],
+     "metaTitle": "علاج الشعر بالبلازما PRP في إسطنبول",
+     "metaDescription": "علاج الشعر بالبلازما PRP في إسطنبول ابتداءً من 150 يورو للجلسة. قوِّ الشعر الخفيف وادعم التئام الزراعة ببلازما دمك الغنية بالصفائح، دون فترة نقاهة."
+    },
+    "hair-mesotherapy": {
+     "title": "الميزوثيرابي للشعر",
+     "shortTitle": "الميزوثيرابي",
+     "tagline": "حقن دقيقة غنية بالفيتامينات لشعر أكثر صحة.",
+     "summary": "مزيج مخصص من الفيتامينات والأحماض الأمينية والمعادن يُحقن في فروة الرأس لتغذية البصيلات وتحسين جودة الشعر.",
+     "intro": "يوصل الميزوثيرابي للشعر مزيجًا من الفيتامينات والمعادن والأحماض الأمينية وحمض الهيالورونيك مباشرة إلى فروة الرأس عبر حقن دقيقة. والهدف تحسين البيئة المحيطة بالبصيلات ودعم الشعر الذي أصبح خفيفًا أو باهتًا أو هشًا بسبب التوتر أو النظام الغذائي أو التساقط الموسمي.",
+     "sections": [
+      {
+       "id": "how",
+       "heading": "كيف يعمل؟",
+       "paragraphs": [
+        "بعد تنظيف فروة الرأس، يحقن الطبيب كميات صغيرة جدًا من المحلول في الطبقة العليا من الجلد على فترات منتظمة. تستغرق الجلسات نحو 30 إلى 45 دقيقة ويتحملها المرضى جيدًا. ويمكن دمج الميزوثيرابي مع البلازما PRP لتأثير تكاملي."
+       ]
+      },
+      {
+       "id": "who",
+       "heading": "لمن يناسب؟",
+       "paragraphs": [
+        "يناسب الميزوثيرابي الرجال والنساء الذين يعانون من خفة منتشرة أو تساقط موسمي أو ناتج عن التوتر، أو المرضى الراغبين في تحسين جودة الشعر قبل الزراعة أو بعدها. ولا يُغني عن الجراحة عند فقدان البصيلات."
+       ],
+       "bullets": [
+        "الخفة والتساقط المنتشر",
+        "الشعر الباهت أو الهش أو الضعيف",
+        "الدعم قبل الزراعة وبعدها"
+       ]
+      }
+     ],
+     "benefits": [
+      "جلسات سريعة دون فترة نقاهة",
+      "تركيبة مخصصة",
+      "يتكامل جيدًا مع البلازما"
+     ],
+     "candidates": [
+      "الخفة المنتشرة",
+      "التساقط الموسمي أو الناتج عن التوتر",
+      "المرضى الذين يستعدون للزراعة"
+     ],
+     "steps": [
+      {
+       "title": "تحليل فروة الرأس",
+       "text": "نقيّم كثافة الشعر وصحة فروة الرأس."
+      },
+      {
+       "title": "تركيبة شخصية",
+       "text": "يُحضّر المزيج حسب احتياجاتك."
+      },
+      {
+       "title": "حقن دقيقة",
+       "text": "يُوزّع المحلول على كامل فروة الرأس."
+      }
+     ],
+     "faqs": [
+      {
+       "q": "كم جلسة يُنصح بها؟",
+       "a": "عادة من أربع إلى ست جلسات بفاصل أسبوعين، تليها جلسات صيانة متباعدة."
+      },
+      {
+       "q": "هل هناك فترة نقاهة؟",
+       "a": "لا. قد تلاحظ نقاطًا حمراء صغيرة لبضع ساعات. تجنب غسل شعرك بقية اليوم."
+      },
+      {
+       "q": "هل يمكن دمج الميزوثيرابي مع البلازما؟",
+       "a": "نعم، يتناوب كثير من المرضى بين العلاجين لتأثير تكاملي."
+      }
+     ],
+     "metaTitle": "الميزوثيرابي للشعر في إسطنبول",
+     "metaDescription": "الميزوثيرابي للشعر في إسطنبول ابتداءً من 120 يورو للجلسة، حقن دقيقة غنية بالفيتامينات لتغذية البصيلات وتقليل التساقط وتحسين جودة الشعر."
+    }
+   },
+   "cases": {
+    "sapphire-fue-3800-norwood-4": {
+     "highlight": "تغطية كاملة لمقدمة الرأس ومنتصفه مع خط شعر ناعم وغير منتظم.",
+     "tags": [
+      "خط الشعر",
+      "منتصف الرأس",
+      "نوروود 4"
+     ]
+    },
+    "dhi-2600-hairline": {
+     "highlight": "إعادة بناء زوايا الصدغين وخفض خط الشعر 1.5 سم بأقلام DHI.",
+     "tags": [
+      "خط الشعر",
+      "الصدغان",
+      "DHI"
+     ]
+    },
+    "beard-2200-full-design": {
+     "highlight": "تحديد خط الخد وملء المناطق المتفرقة في الفك للحصول على لحية كاملة.",
+     "tags": [
+      "خط الخد",
+      "لحية كاملة"
+     ]
+    },
+    "eyebrow-550-reconstruction": {
+     "highlight": "إعادة بناء حواجب منتوفة بإفراط ببصيلات مفردة دقيقة.",
+     "tags": [
+      "الشكل",
+      "التناسق"
+     ]
+    },
+    "womens-2100-part-line": {
+     "highlight": "استعادة كثافة خط الفرق المتسع بتقنية DHI للشعر الطويل دون حلاقة.",
+     "tags": [
+      "دون حلاقة",
+      "خط الفرق"
+     ]
+    },
+    "sapphire-fue-4500-crown": {
+     "highlight": "تساقط متقدم: خط الشعر ومنتصف الرأس والتاج في جلسة واحدة.",
+     "tags": [
+      "التاج",
+      "نوروود 5–6",
+      "جلسة قصوى"
+     ]
+    },
+    "dhi-3000-unshaven": {
+     "highlight": "زيادة الكثافة بتقنية DHI دون حلاقة، العودة إلى العمل بعد أربعة أيام.",
+     "tags": [
+      "دون حلاقة",
+      "الكثافة"
+     ]
+    },
+    "beard-1600-cheek-line": {
+     "highlight": "خط خد أكثر حدة واتصال أفضل مع الشارب.",
+     "tags": [
+      "الشارب",
+      "خط الخد"
+     ]
+    },
+    "eyebrow-380-density": {
+     "highlight": "ملء أطراف الحواجب الخفيفة للحصول على حواجب أكثف ومتوازنة.",
+     "tags": [
+      "الكثافة",
+      "الأطراف"
+     ]
+    }
+   },
+   "doctors": {
+    "selin-aras": {
+     "role": "المديرة الطبية · طبيبة جلدية",
+     "bio": "أسست الدكتورة أراس الفريق الطبي في نوفيلا بعد عقد من العمل في الأمراض الجلدية بالمستشفيات. تقود جميع جلسات تصميم خط الشعر وتتخصص في الحالات المعقدة وحالات التصحيح.",
+     "specialties": [
+      "تصميم خط الشعر",
+      "حالات التصحيح",
+      "فحص فروة الرأس"
+     ]
+    },
+    "kerem-yalcin": {
+     "role": "جراح زراعة الشعر",
+     "bio": "الدكتور يالتشين جراح تجميل، يجري جلسات FUE بالياقوت الكبيرة والجلسات المدمجة، ويدرّب الفنيين الجراحيين في نوفيلا.",
+     "specialties": [
+      "FUE بالياقوت",
+      "الجلسات الكبيرة",
+      "تصميم اللحية"
+     ]
+    },
+    "leyla-demir": {
+     "role": "طبيبة التجميل العلاجي",
+     "bio": "تقود الدكتورة دمير برنامجنا غير الجراحي (البلازما والميزوثيرابي وخطط العلاج الدوائي) مع تركيز خاص على تساقط الشعر لدى النساء.",
+     "specialties": [
+      "تساقط الشعر لدى النساء",
+      "البلازما PRP",
+      "الميزوثيرابي"
+     ]
+    },
+    "ayse-korkmaz": {
+     "role": "مديرة رعاية المرضى الدوليين",
+     "bio": "تهتم عائشة وفريقها متعدد اللغات بكل تفاصيل رحلتك، من أول رسالة على واتساب حتى متابعة الشهر الثاني عشر.",
+     "specialties": [
+      "تخطيط السفر",
+      "دعم المرضى",
+      "المتابعة بعد الزراعة"
+     ]
+    }
+   },
+   "blog": {
+    "hair-transplant-cost-turkey": {
+     "title": "تكلفة زراعة الشعر في تركيا (2026): ما الذي تشمله الباقة فعلًا؟",
+     "excerpt": "تتراوح الأسعار في إسطنبول بين 1,500 و6,000 يورو تقريبًا. إليك العوامل التي تحدد السعر، وما يجب أن تشمله الباقة الشاملة، والعلامات التحذيرية التي ينبغي تجنبها.",
+     "sections": [
+      {
+       "id": "price-range",
+       "heading": "النطاق الحقيقي للأسعار في 2026",
+       "paragraphs": [
+        "تتراوح الأسعار المعلنة لزراعة الشعر الشاملة في إسطنبول عادة بين 1,500 و6,000 يورو. وتقع معظم العيادات الموثوقة التي يقودها أطباء بين 2,300 و4,500 يورو لتقنية FUE بالياقوت، بينما تزيد تقنية DHI عادة ببضع مئات من اليوروهات. وهذا غالبًا أقل بنسبة 50–70% من سعر العملية نفسها في بريطانيا أو ألمانيا أو الولايات المتحدة.",
+        "انخفاض السعر لا يعني انخفاض الجودة: فتكاليف التشغيل والرواتب والإيجارات أقل في تركيا، كما أن العدد الكبير من المرضى يجعل الخدمات اللوجستية الشاملة فعالة. لكن العروض الرخيصة جدًا (أقل من نحو 1,200 يورو) علامة تحذيرية."
+       ]
+      },
+      {
+       "id": "what-drives-cost",
+       "heading": "ما الذي يحدد التكلفة؟",
+       "paragraphs": [
+        "خمسة عوامل تفسر معظم الفروق بين العروض:"
+       ],
+       "bullets": [
+        "من يجري العملية، طبيب أم فنيون في الغالب",
+        "التقنية: FUE بالياقوت أو DHI أو مزيج منهما",
+        "عدد البصيلات (سعر لكل بصيلة أو باقة بحد أقصى للبصيلات)",
+        "فئة الفندق وعدد الليالي ونوع النقل",
+        "العناية بعد الزراعة: جلسات البلازما والأدوية ومدة المتابعة"
+       ]
+      },
+      {
+       "id": "package",
+       "heading": "ما الذي تشمله الباقة الشاملة الجيدة؟",
+       "paragraphs": [
+        "يجب أن تشمل الباقة الكاملة الاستشارة والعملية وتحاليل الدم والأدوية وحقيبة العناية وأول غسلة احترافية والإقامة الفندقية والنقل من المطار وإلى العيادة والمترجم ومتابعة منظمة عبر الإنترنت لمدة ستة إلى اثني عشر شهرًا على الأقل.",
+        "اطلب دائمًا عرض سعر مكتوبًا ومؤرخًا يذكر التقنية والحد الأقصى لعدد البصيلات ومن ينفذ كل خطوة بالضبط. في نوفيلا نرسل عرض سعر ثابتًا بعد التقييم المجاني عبر الإنترنت، ولا يتغير السعر يوم العملية."
+       ]
+      },
+      {
+       "id": "red-flags",
+       "heading": "علامات تحذيرية يجب الانتباه لها",
+       "paragraphs": [
+        "كن حذرًا إذا لاحظت أيًا مما يلي في العيادة:"
+       ],
+       "bullets": [
+        "عدم وجود جراح معروف بالاسم أو تعذر التحقق من ترخيص الطبيب",
+        "سعر يرتفع عند الوصول أو يعتمد على «العدد النهائي للبصيلات»",
+        "إجراء عمليات لعدة مرضى في الوقت نفسه بفريق واحد",
+        "الضغط عليك لدفع عربون كبير فورًا"
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل زراعة الشعر الأرخص في تركيا أسوأ؟",
+       "a": "ليس بالضرورة، لكن الأسعار المنخفضة جدًا تعني غالبًا أن الفنيين يقومون بمعظم العمل أو أن عدة مرضى يتشاركون فريقًا واحدًا. قارن من يجري العملية وليس السعر فقط."
+      },
+      {
+       "q": "هل أدفع حسب عدد البصيلات؟",
+       "a": "تحتسب بعض العيادات 1–4 يورو لكل بصيلة. نحن نفضل باقة ثابتة تغطي الحد الأقصى الآمن من البصيلات لمنطقتك المانحة، حتى لا تكون هناك مفاجآت."
+      }
+     ]
+    },
+    "sapphire-fue-vs-dhi": {
+     "title": "FUE بالياقوت أم DHI: أي تقنية تناسبك؟",
+     "excerpt": "كلتا التقنيتين من صور تقنية FUE. الفرق في طريقة زراعة البصيلات، واختيار الأنسب لك يعتمد على درجة التساقط وأهدافك ونمط حياتك.",
+     "sections": [
+      {
+       "id": "common-ground",
+       "heading": "ما المشترك بين التقنيتين؟",
+       "paragraphs": [
+        "تبدأ تقنيتا FUE بالياقوت وDHI بالطريقة نفسها: تُستخرج الوحدات البصيلية من المنطقة المانحة واحدة تلو الأخرى بأداة دقيقة. لا شريحة ولا غرز ولا ندبة خطية. يكمن الفرق بالكامل في مرحلة الزراعة."
+       ]
+      },
+      {
+       "id": "sapphire",
+       "heading": "FUE بالياقوت باختصار",
+       "paragraphs": [
+        "يفتح الجراح أولًا جميع قنوات الزراعة بشفرات الياقوت، ثم يضع الفريق البصيلات فيها. فتح القنوات مسبقًا أمر فعال، ولهذا تُعد FUE بالياقوت مثالية للجلسات الكبيرة من 3,000 إلى 4,500 بصيلة ولتغطية منتصف الرأس والتاج."
+       ],
+       "bullets": [
+        "الأفضل للمساحات الكبيرة",
+        "إمكانية كثافة عالية",
+        "تكلفة أقل قليلًا عادة"
+       ]
+      },
+      {
+       "id": "dhi",
+       "heading": "DHI باختصار",
+       "paragraphs": [
+        "في تقنية DHI يفتح قلم تشوي القناة ويزرع البصيلة بحركة واحدة. يمنح ذلك تحكمًا دقيقًا في الزاوية والعمق ويسمح بالزراعة بين الشعر الموجود، ولهذا تحظى DHI بشعبية في تصميم خط الشعر وزيادة الكثافة والعمليات دون حلاقة."
+       ],
+       "bullets": [
+        "الأفضل لخط الشعر وزيادة الكثافة",
+        "خيار دون حلاقة",
+        "أبطأ لكل بصيلة، لذا الجلسات أصغر"
+       ]
+      },
+      {
+       "id": "which",
+       "heading": "إذن، أيهما تختار؟",
+       "paragraphs": [
+        "إذا كان التساقط واسعًا وترغب في أقصى تغطية، فغالبًا ما تكون FUE بالياقوت الخيار الأكثر كفاءة. وإذا كان التساقط في مراحله المبكرة أو تريد الإبقاء على شعرك طويلًا أو تحتاج أساسًا إلى تحسين خط الشعر، فغالبًا ما تكون DHI أنسب. ويحصل كثير من مرضانا على مزيج من التقنيتين.",
+        "والأهم أن اسم التقنية أقل أهمية من تخطيط الجراح وتصميم خط الشعر والتعامل مع البصيلات. اسأل أي عيادة: من سيصمم خط شعري ومن سيزرع البصيلات؟"
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل تنمو بصيلات DHI أفضل من FUE بالياقوت؟",
+       "a": "لا يوجد دليل قوي على أن إحداهما تنمو أفضل. تعتمد نسبة نجاح البصيلات أساسًا على العناية في التعامل معها وخبرة الفريق."
+      },
+      {
+       "q": "هل يمكن استخدام التقنيتين في جلسة واحدة؟",
+       "a": "نعم. من المزيج الشائع استخدام FUE بالياقوت للتاج ومنتصف الرأس وDHI لخط الشعر."
+      }
+     ]
+    },
+    "aftercare-first-14-days": {
+     "title": "العناية بعد الزراعة: أول 14 يومًا بعد زراعة الشعر",
+     "excerpt": "ما يجب فعله (وتجنبه) يومًا بيوم، النوم والغسل والتورم والقشور، ومتى يمكنك العودة إلى العمل والرياضة والنادي.",
+     "sections": [
+      {
+       "id": "days-1-3",
+       "heading": "الأيام 1–3: احمِ البصيلات",
+       "paragraphs": [
+        "تكون البصيلات في أشد حالاتها حساسية خلال أول 72 ساعة. نم على ظهرك مع رفع رأسك على وسادة الرقبة الموجودة في حقيبة العناية، وتجنب لمس منطقة الزراعة أو حكها، ولا تنحنِ للأمام لفترات طويلة. التورم الخفيف في الجبهة في اليوم الثاني أو الثالث طبيعي ويزول من تلقاء نفسه.",
+        "تتم أول غسلة احترافية عادة بعد 24–48 ساعة من العملية في العيادة، حيث نريك أيضًا طريقة الغسل في المنزل بالتفصيل."
+       ]
+      },
+      {
+       "id": "days-4-7",
+       "heading": "الأيام 4–7: غسل يومي لطيف",
+       "paragraphs": [
+        "اغسل شعرك مرة يوميًا باستخدام الشامبو واللوشن الطبيين في حقيبتك:"
+       ],
+       "bullets": [
+        "ضع اللوشن واتركه بضع دقائق",
+        "ضع رغوة الشامبو بلمسات خفيفة بأطراف أصابعك، دون فرك أبدًا",
+        "اشطف بماء فاتر منخفض الضغط",
+        "جفف بالتربيت بمنديل ورقي أو اتركه يجف طبيعيًا"
+       ]
+      },
+      {
+       "id": "days-8-14",
+       "heading": "الأيام 8–14: تسقط القشور",
+       "paragraphs": [
+        "من اليوم الثامن يمكنك تدليك القشور بلطف أثناء الغسل حتى تسقط. وبحلول اليوم العاشر إلى الرابع عشر يكون معظم المرضى مستعدين للعودة إلى حياتهم الاجتماعية. تجنب خلال هذه الفترة أشعة الشمس المباشرة على فروة الرأس وأحواض السباحة والساونا والتمارين الشاقة."
+       ]
+      },
+      {
+       "id": "beyond",
+       "heading": "بعد أسبوعين",
+       "paragraphs": [
+        "يمكن عادة استئناف التمارين الخفيفة بعد أسبوعين والنادي الرياضي بعد نحو شهر. توقع تساقط الشعر المزروع بين الأسبوعين الثاني والسادس، هذا التساقط مؤقت ويتبعه نمو جديد بدءًا من الشهر الثالث."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "متى يمكنني ارتداء قبعة؟",
+       "a": "يمكن عادة ارتداء قبعة واسعة ونظيفة بعد سبعة إلى عشرة أيام. تجنب القبعات الضيقة التي تضغط على البصيلات."
+      },
+      {
+       "q": "متى يمكنني السفر إلى بلدي؟",
+       "a": "يسافر معظم المرضى بعد يوم أو يومين من العملية، بعد إجراء أول غسلة والفحص."
+      }
+     ]
+    },
+    "istanbul-trip-planner": {
+     "title": "خطط لرحلة زراعة الشعر إلى إسطنبول: برنامج من 3 أيام",
+     "excerpt": "من الاستقبال في المطار حتى رحلة العودة، جدول عملي وقائمة بما تحتاجه ونصائح للاستمتاع بإسطنبول بأمان بعد العملية.",
+     "sections": [
+      {
+       "id": "day-1",
+       "heading": "اليوم الأول: الوصول والاستشارة",
+       "paragraphs": [
+        "يستقبلك السائق في مطار إسطنبول (IST) أو مطار صبيحة كوكجن (SAW) ويوصلك إلى الفندق. وبحسب موعد وصولك، تزور العيادة في اليوم نفسه أو صباح اليوم التالي للاستشارة الحضورية وتحاليل الدم وتصميم خط الشعر مع الجراح."
+       ]
+      },
+      {
+       "id": "day-2",
+       "heading": "اليوم الثاني: يوم العملية",
+       "paragraphs": [
+        "تبدأ العملية عادة صباحًا وتستغرق من ست إلى تسع ساعات مع فترات راحة وغداء. تكون مستيقظًا طوال الوقت ويمكنك الاستماع إلى الموسيقى أو مشاهدة الأفلام. وفي المساء تُنقل إلى الفندق مع أدويتك وتعليمات واضحة."
+       ]
+      },
+      {
+       "id": "day-3",
+       "heading": "اليوم الثالث: الغسلة الأولى والمغادرة",
+       "paragraphs": [
+        "في صباح اليوم التالي تعود للفحص وأول غسلة احترافية، وتستلم حقيبة العناية، ثم تُنقل إلى المطار. وإذا بقيت فترة أطول فلا بأس بجولة هادئة، فقط احمِ رأسك من الشمس وتجنب الأماكن المزدحمة التي قد تتعرض فيها فروة رأسك للاصطدام."
+       ]
+      },
+      {
+       "id": "packing",
+       "heading": "ماذا تحزم في حقيبتك؟",
+       "paragraphs": [
+        "بعض الأغراض تجعل الرحلة أسهل بكثير:"
+       ],
+       "bullets": [
+        "ملابس بأزرار أو سحّاب لا تحتاج إلى تمريرها فوق رأسك",
+        "قبعة واسعة ونظيفة لرحلة العودة (بعد موافقة العيادة فقط)",
+        "أدويتك المعتادة وقائمة بأي حساسية لديك",
+        "وسادة رقبة للسفر وملابس مريحة ليوم العملية"
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل أحتاج إلى تأشيرة لتركيا؟",
+       "a": "يعتمد ذلك على جنسيتك. يمكن لمواطني كثير من الدول الدخول دون تأشيرة لإقامات قصيرة؛ تحقق دائمًا من الموقع الرسمي للتأشيرة الإلكترونية التركية قبل الحجز."
+      },
+      {
+       "q": "هل يمكن أن يرافقني أحد؟",
+       "a": "نعم، ونوصي بذلك. تتضمن باقتنا المميزة إقامة مجانية لمرافق واحد."
+      }
+     ]
+    },
+    "choose-safe-clinic-turkey": {
+     "title": "كيف تختار عيادة زراعة شعر آمنة في تركيا: 9 نقاط للتحقق",
+     "excerpt": "في إسطنبول مئات العيادات. استخدم هذه النقاط التسع للتمييز بين العيادات المرخصة التي يقودها أطباء و«مصانع الشعر» الخطرة.",
+     "sections": [
+      {
+       "id": "licensing",
+       "heading": "1–3: الترخيص والطبيب",
+       "paragraphs": [
+        "ابدأ بالأساسيات التي تحمي صحتك:"
+       ],
+       "bullets": [
+        "العيادة مرخصة من وزارة الصحة التركية ومعتمدة للسياحة العلاجية",
+        "الجراح معروف بالاسم ويمكن التحقق من ترخيصه الطبي",
+        "الطبيب (وليس الفنيين فقط) هو من يصمم خط الشعر وينفذ الخطوات الجراحية الأساسية"
+       ]
+      },
+      {
+       "id": "process",
+       "heading": "4–6: الإجراءات الطبية",
+       "paragraphs": [
+        "العيادة الآمنة تتعامل مع زراعتك كعملية جراحية لا كمنتج:"
+       ],
+       "bullets": [
+        "تحاليل دم ومراجعة للتاريخ الطبي قبل العملية",
+        "مريض واحد لكل فريق جراحي في اليوم",
+        "أدوات معقمة أحادية الاستخدام وغرفة عمليات مناسبة"
+       ]
+      },
+      {
+       "id": "transparency",
+       "heading": "7–9: الشفافية والمتابعة",
+       "paragraphs": [
+        "وأخيرًا، انظر إلى مدى شفافية العيادة قبل العملية وبعدها:"
+       ],
+       "bullets": [
+        "عرض سعر مكتوب ومؤرخ يتضمن التقنية والحد الأقصى للبصيلات",
+        "نتائج قابلة للتحقق وتقييمات مستقلة، لا وسائل التواصل الاجتماعي فقط",
+        "متابعة منظمة لمدة 12 شهرًا على الأقل وضمان واضح"
+       ]
+      },
+      {
+       "id": "trust",
+       "heading": "ثق بحدسك",
+       "paragraphs": [
+        "إذا كانت الإجابات غامضة أو تغيرت الأسعار أو شعرت بالاستعجال للدفع، فابحث في مكان آخر. العيادة الجيدة تجيب عن كل سؤال بسرور، وقد تخبرك أحيانًا بأنك لست مرشحًا مناسبًا بعد."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "كيف أتحقق من الطبيب؟",
+       "a": "اطلب الاسم الكامل للجراح وشهادته، وتحقق من السجلات المهنية مثل نقابة الأطباء التركية. العيادات الموثوقة تشارك هذه المعلومات بكل وضوح."
+      },
+      {
+       "q": "ماذا لو حدث خطأ ما؟",
+       "a": "اختر عيادة تقدم متابعة موثقة وضمانًا مكتوبًا، واحتفظ بجميع سجلات علاجك."
+      }
+     ]
+    },
+    "hair-growth-timeline": {
+     "title": "نمو الشعر بعد الزراعة: الجدول الزمني شهرًا بشهر",
+     "excerpt": "التساقط ومرحلة «البطة القبيحة» واللحظة التي تظهر فيها الكثافة أخيرًا، ما الذي تتوقعه من الأسبوع الأول حتى الشهر الثاني عشر.",
+     "sections": [
+      {
+       "id": "month-0-1",
+       "heading": "الأسابيع 1–4: الالتئام والتساقط",
+       "paragraphs": [
+        "تسقط القشور بحلول اليوم العاشر إلى الرابع عشر. وبين الأسبوعين الثاني والسادس يتساقط معظم الشعر المزروع. لا تقلق، تبقى البصيلة آمنة تحت الجلد وتدخل مرحلة راحة قبل أن تنتج شعرًا جديدًا."
+       ]
+      },
+      {
+       "id": "month-2-4",
+       "heading": "الأشهر 2–4: المرحلة الهادئة",
+       "paragraphs": [
+        "تُسمى هذه غالبًا مرحلة «البطة القبيحة»، إذ قد تبدو منطقة الزراعة مشابهة لما كانت عليه قبل العملية. وفي الشهر الثالث تقريبًا تبدأ شعيرات جديدة رفيعة بالظهور، وقد تظهر أحيانًا بثور صغيرة أثناء اختراق الشعر للجلد."
+       ]
+      },
+      {
+       "id": "month-5-8",
+       "heading": "الأشهر 5–8: تقدم ملحوظ",
+       "paragraphs": [
+        "يتسارع النمو ويصبح الشعر أكثف وأغمق. يلاحظ معظم المرضى فرقًا حقيقيًا في الصور قرابة الشهر السادس. وقد يبدو ملمس الشعر خشنًا قليلًا في البداية ثم يلين مع الوقت."
+       ]
+      },
+      {
+       "id": "month-9-12",
+       "heading": "الأشهر 9–12+: النتيجة النهائية",
+       "paragraphs": [
+        "تنضج الكثافة والملمس بين الشهرين التاسع والثاني عشر. وقد تحتاج منطقة التاج حتى 18 شهرًا لتكتمل. نراجع صور تقدمك في الأشهر 3 و6 و9 و12 ضمن برنامج المتابعة."
+       ]
+      }
+     ],
+     "faqs": [
+      {
+       "q": "هل التساقط بعد الزراعة طبيعي؟",
+       "a": "نعم. التساقط المؤقت بين الأسبوعين الثاني والسادس متوقع ومؤقت."
+      },
+      {
+       "q": "هل يمكنني تسريع النمو؟",
+       "a": "قد يدعم الالتزام بتعليمات العناية والامتناع عن التدخين وجلسات البلازما عملية الالتئام، لكن الشعر يتبع دورته الطبيعية."
+      }
+     ]
+    }
+   },
+   "packages": {
+    "names": {
+     "essential": "الأساسية",
+     "comfort": "المريحة",
+     "premium": "المميزة"
+    },
+    "taglines": {
+     "essential": "كل ما تحتاجه لرحلة آمنة وبسيطة.",
+     "comfort": "باقتنا الأكثر حجزًا مع راحة فندق 5 نجوم.",
+     "premium": "دقة تقنية DHI مع إقامة مطلة على البوسفور."
+    }
+   },
+   "faqs": [
+    {
+     "category": "general",
+     "q": "لماذا يختار كثيرون تركيا لزراعة الشعر؟",
+     "a": "تجمع تركيا بين فرق جراحية متمرسة وعيادات حديثة وتكاليف تشغيل أقل، لذا تبلغ تكلفة الباقات الشاملة جزءًا بسيطًا من أسعار بريطانيا وأوروبا والولايات المتحدة. كما أن إسطنبول على بعد ساعات قليلة بالطائرة من معظم أوروبا والشرق الأوسط."
+    },
+    {
+     "category": "general",
+     "q": "من سيجري العملية؟",
+     "a": "يصمم طبيب معروف بالاسم خط شعرك ويخطط لتوزيع البصيلات وينفذ الخطوات الجراحية الأساسية، بدعم من فريق فنيين متمرس. يعمل كل فريق على مريض واحد فقط في اليوم."
+    },
+    {
+     "category": "general",
+     "q": "هل أنا مرشح مناسب لزراعة الشعر؟",
+     "a": "معظم الأشخاص الذين استقر لديهم التساقط ولديهم منطقة مانحة سليمة مرشحون مناسبون. أرسل لنا أربع صور (من الأمام والأعلى والتاج والجانبين) وسيقيّم الطبيب حالتك مجانًا."
+    },
+    {
+     "category": "procedure",
+     "q": "هل زراعة الشعر مؤلمة؟",
+     "a": "لا يُشعر إلا بالتخدير الموضعي لبضع دقائق، وبعدها تكون العملية مريحة. ويُعالج الشد الخفيف ليومين أو ثلاثة بمسكنات بسيطة."
+    },
+    {
+     "category": "procedure",
+     "q": "كم تستغرق العملية؟",
+     "a": "من ست إلى تسع ساعات بما في ذلك فترات الراحة، بحسب عدد البصيلات والتقنية."
+    },
+    {
+     "category": "procedure",
+     "q": "كم بصيلة يمكن زراعتها في جلسة واحدة؟",
+     "a": "حتى نحو 4,500 بصيلة بحسب كثافة المنطقة المانحة. لا نستنزف المنطقة المانحة أبدًا: فحمايتها تحمي خياراتك المستقبلية."
+    },
+    {
+     "category": "travel",
+     "q": "كم يومًا أحتاج للبقاء في إسطنبول؟",
+     "a": "ثلاثة أيام تكفي لمعظم العمليات: الاستشارة والعملية وأول غسلة. وتتضمن باقاتنا من ليلتين إلى أربع ليالٍ في الفندق."
+    },
+    {
+     "category": "travel",
+     "q": "هل سيستقبلني أحد في المطار؟",
+     "a": "نعم. تشمل كل باقة النقل بين المطار (IST أو SAW) والفندق والعيادة، بالإضافة إلى مترجم شخصي."
+    },
+    {
+     "category": "travel",
+     "q": "هل يمكنني السفر وحدي؟",
+     "a": "بالتأكيد، يفعل ذلك كثير من المرضى. يرافقك المترجم طوال الوقت، وفريق الدعم متاح على مدار الساعة عبر واتساب."
+    },
+    {
+     "category": "aftercare",
+     "q": "متى يمكنني العودة إلى العمل؟",
+     "a": "يمكن عادة العودة إلى العمل المكتبي بعد ثلاثة إلى خمسة أيام. وإذا كنت لا تريد أي آثار ظاهرة فخطط لسبعة إلى عشرة أيام، أو اسأل عن تقنية DHI دون حلاقة."
+    },
+    {
+     "category": "aftercare",
+     "q": "متى سأرى النتيجة النهائية؟",
+     "a": "يبدأ النمو الجديد في الشهر الثالث تقريبًا، وتتحسن الكثافة بوضوح بحلول الشهر السادس، وتظهر النتيجة النهائية بين الشهرين التاسع والثاني عشر (حتى 18 شهرًا للتاج)."
+    },
+    {
+     "category": "aftercare",
+     "q": "كيف تتم المتابعة بعد عودتي؟",
+     "a": "ترسل لنا صورًا في مراحل محددة وتجري مكالمات فيديو مع طبيبك. وتستمر المتابعة 6 أو 12 أو 24 شهرًا حسب باقتك."
+    },
+    {
+     "category": "pricing",
+     "q": "كم تكلفة زراعة الشعر في نوفيلا؟",
+     "a": "تبدأ الباقات الشاملة من 2,350 يورو. وبعد التقييم المجاني عبر الإنترنت تحصل على عرض سعر مكتوب وثابت لا يتغير يوم العملية."
+    },
+    {
+     "category": "pricing",
+     "q": "هل أحتاج إلى دفع عربون؟",
+     "a": "عربون صغير قابل للاسترداد يضمن موعد العملية والفندق. ويُدفع المبلغ المتبقي في العيادة نقدًا أو بالبطاقة."
+    },
+    {
+     "category": "pricing",
+     "q": "هل يوجد ضمان؟",
+     "a": "نعم. تحصل على شهادة ضمان مكتوبة للبصيلات، ويرافقك فريقنا الطبي طوال فترة المتابعة."
+    }
+   ],
+   "testimonials": {
+    "t1": "من أول رسالة على واتساب حتى فحص الشهر الثاني عشر، كان كل شيء منظمًا بإتقان. خصصت الدكتورة أراس ساعة تقريبًا لخط شعري، ويبدو طبيعيًا تمامًا.",
+    "t2": "اخترت DHI دون حلاقة لأنني لم أستطع أخذ إجازة طويلة من العمل. بعد أربعة أيام لم يلاحظ أحد في المكتب شيئًا. وبعد عشرة أشهر عاد شعر الصدغين.",
+    "t3": "جاء تصميم اللحية كما طلبت تمامًا. شرح الفريق كل خطوة باللغة العربية، وكان الفندق والنقل ممتازين.",
+    "t4": "كامرأة كنت متوترة من حلاقة رأسي، ولم أحتج لذلك. يبدو خط الفرق أكثف، والمتابعة كانت شخصية جدًا.",
+    "t5": "عيادة احترافية جدًا ونصائح صادقة. أخبروني بعدد البصيلات الذي يمكن لمنطقتي المانحة أن تعطيه فعلًا. النمو في الشهر الثامن رائع.",
+    "t6": "كنت أنتف حواجبي بإفراط لسنوات. الآن لم أعد أحتاج إلى قلم الحواجب. الشكل مثالي لوجهي."
+   }
+  }
+ }
+}

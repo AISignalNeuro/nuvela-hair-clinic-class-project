@@ -1,0 +1,8 @@
+Hello {{ appointment.full_name }},
+
+Appointment {{ appointment.reference }}{% if appointment.starts_at %} on {{ appointment.starts_at|date:"d F Y · H:i" }}{% endif %} has been canceled.
+{% if appointment.cancel_reason %}Reason: {{ appointment.cancel_reason }}
+{% endif %}
+You can book a new time at any moment: {{ public_url }}/doctors/
+
+Nuvela Hair Clinic

@@ -1,0 +1,28 @@
+{% with path=request.path %}
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="{% url 'core:home' %}"><span class="brand-mark">N</span><span>Nuvela<small>Hair Clinic · Istanbul</small></span></a>
+    <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Main">
+      <a href="{% url 'doctors:list' %}" {% if '/doctors/' in path %}class="active"{% endif %}>Doctors</a>
+      <a href="{% url 'clinic:service_list' %}" {% if '/treatments/' in path %}class="active"{% endif %}>Treatments</a>
+      <a href="{% url 'journal:post_list' %}" {% if '/journal/' in path and 'faq' not in path %}class="active"{% endif %}>Journal</a>
+      <a href="{% url 'journal:faq' %}" {% if 'faq' in path %}class="active"{% endif %}>FAQ</a>
+      <a href="{% url 'appointments:contact' %}" {% if 'contact' in path %}class="active"{% endif %}>Contact</a>
+      {% if user.is_authenticated %}<a href="{% url 'dashboard:home' %}" {% if '/dashboard/' in path %}class="active"{% endif %}>My dashboard</a>{% endif %}
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" aria-label="Content language">
+        {% for code, label in content_locales %}<a href="?lang={{ code }}" class="{% if code == content_locale %}active{% endif %}" hreflang="{{ code }}">{{ label }}</a>{% endfor %}
+      </div>
+      {% if user.is_authenticated %}
+        <span class="user-chip"><span class="user-name">{{ user.display_name|truncatechars:18 }}</span></span>
+        <form method="post" action="{% url 'accounts:logout' %}">{% csrf_token %}<button class="btn btn-light btn-sm" type="submit">Sign out</button></form>
+      {% else %}
+        <a class="btn btn-light btn-sm" href="{% url 'accounts:login' %}">Sign in</a>
+        <a class="btn btn-gold btn-sm" href="{% url 'accounts:register' %}">Register</a>
+      {% endif %}
+    </div>
+  </div>
+</header>
+{% endwith %}

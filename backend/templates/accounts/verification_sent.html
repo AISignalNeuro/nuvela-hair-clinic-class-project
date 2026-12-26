@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Check your inbox{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="card auth-card">
+    <h1>Check your inbox</h1>
+    <p>We sent a confirmation link to <strong>{{ user.email }}</strong>. Open it to activate booking.</p>
+    <p class="muted small">No e-mail? Check the spam folder or send it again. You can also confirm your phone number instead.</p>
+    <div class="row">
+      <form method="post" action="{% url 'accounts:resend_verification' %}">{% csrf_token %}<input type="hidden" name="next" value="{% url 'accounts:verification_sent' %}"><button class="btn btn-ghost" type="submit">Send again</button></form>
+      <a class="btn btn-primary" href="{% url 'accounts:verify_phone' %}">Verify by SMS</a>
+      <a class="btn btn-ghost" href="{% url 'doctors:list' %}">Browse doctors</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

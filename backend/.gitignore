@@ -1,0 +1,9 @@
+# Python / Django
+.venv/
+__pycache__/
+*.pyc
+.env
+staticfiles/
+media/
+logs/*
+!logs/.gitkeep

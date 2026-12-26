@@ -1,0 +1,33 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Confirm your appointment{% endblock %}
+{% block content %}
+<div class="container layout-side" style="margin-top:28px">
+  <div class="card">
+    <span class="eyebrow">Step 2 of 2</span>
+    <h1>Confirm your appointment</h1>
+    {% if slot %}
+      <div class="slot-picked row" style="margin-bottom:18px">
+        {% avatar doctor.initials doctor.hue "sm" %}
+        <div><strong>{{ doctor.name }}</strong><br><span class="small">{{ slot.start|date:"l, d F Y" }} · <strong>{{ slot.start|time:"H:i" }}–{{ slot.end|time:"H:i" }}</strong> (Istanbul time)</span></div>
+        <a class="btn btn-ghost btn-sm" style="margin-inline-start:auto" href="{{ doctor.get_absolute_url }}#calendar">Change</a>
+      </div>
+      <form method="post" class="form" novalidate>
+        {% csrf_token %}
+        {% include "partials/_form.html" %}
+        <button class="btn btn-primary btn-block" type="submit">Book this time</button>
+      </form>
+    {% else %}
+      <div class="alert alert-warning">This time is no longer available. <a href="{{ doctor.get_absolute_url }}#calendar">Choose another time</a>.</div>
+    {% endif %}
+  </div>
+  <aside class="card">
+    <h3>Good to know</h3>
+    <ul class="small stack" style="padding-inline-start:18px">
+      <li>You will receive a confirmation by e-mail and SMS.</li>
+      <li>We send a reminder 24 hours before the visit.</li>
+      <li>You can cancel online until 12 hours before the visit.</li>
+      <li>Your details: <strong>{{ user.display_name }}</strong>, {{ user.email|default:"" }} {{ user.phone|default:"" }} (<a href="{% url 'accounts:profile' %}">edit</a>).</li>
+    </ul>
+  </aside>
+</div>
+{% endblock %}

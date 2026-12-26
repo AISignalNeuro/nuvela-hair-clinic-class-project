@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}{{ copy.meta_title|default:copy.title }}{% endblock %}
+{% block description %}{{ copy.meta_description|default:copy.excerpt }}{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head">
+    <span class="eyebrow">{{ post.get_category_display }} · {{ post.read_time }} min read</span>
+    <h1>{{ copy.title }}</h1>
+    <p>{{ copy.excerpt }}</p>
+    {% if post.author %}<div class="row small">{% avatar post.author.initials post.author.hue "sm" %}<span><a href="{{ post.author.get_absolute_url }}">{{ post.author.name }}</a><br><span class="muted">{{ post.published_at|date:"d F Y" }}</span></span></div>{% endif %}
+  </div>
+  <div class="layout-side">
+    <article class="card prose">
+      {% for section in copy.sections %}
+        <h2 id="{{ section.id }}">{{ section.heading }}</h2>
+        {% for paragraph in section.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+        {% if section.bullets %}<ul>{% for b in section.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+      {% endfor %}
+      {% if copy.faqs %}<h2>FAQ</h2><div class="faq">{% for faq in copy.faqs %}<details><summary>{{ faq.q }}</summary><p>{{ faq.a }}</p></details>{% endfor %}</div>{% endif %}
+    </article>
+    <aside class="stack">
+      {% if post.author and post.author.accepts_appointments %}<div class="card"><h3>Questions for {{ post.author.name }}?</h3><a class="btn btn-primary btn-block" href="{{ post.author.get_absolute_url }}#calendar">Book a consultation</a></div>{% endif %}
+      {% if related %}<div class="card"><h3>Related</h3><ul class="list">{% for r in related %}{% with c=r|tr:content_locale %}<li><a href="{{ r.get_absolute_url }}">{{ c.title }}</a></li>{% endwith %}{% endfor %}</ul></div>{% endif %}
+    </aside>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,29 @@
+# Dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment files (keep only the examples)
+.env
+.env.*
+!.env.example
+
+# Runtime data
+backend/media/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local presentation files (not part of the repository)
+/*.pdf

@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Working hours{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head"><div><span class="eyebrow">Doctor dashboard</span><h1 style="margin:0">Working hours &amp; days off</h1></div></div>
+  {% include "dashboard/_doctor_tabs.html" %}
+  <div class="layout-side">
+    <section class="card">
+      <h2>Weekly working hours</h2>
+      <p class="small muted">Each block is split into slots of the given length. Patients can book every free slot up to 60 days ahead.</p>
+      <form method="post" class="form" novalidate>
+        {% csrf_token %}
+        <input type="hidden" name="action" value="hours">
+        {{ formset.management_form }}
+        {% if formset.non_form_errors %}<div class="non-field-errors">{{ formset.non_form_errors|join:" " }}</div>{% endif %}
+        <div class="table-wrap"><table class="table">
+          <thead><tr><th>Day</th><th>From</th><th>To</th><th>Slot (min)</th><th>Active</th><th>Delete</th></tr></thead>
+          <tbody>
+            {% for form in formset %}
+            <tr>
+              <td>{% for hidden in form.hidden_fields %}{{ hidden }}{% endfor %}{{ form.weekday }}{{ form.weekday.errors }}</td>
+              <td>{{ form.start_time }}{{ form.start_time.errors }}</td>
+              <td>{{ form.end_time }}<div class="small" style="color:var(--danger)">{{ form.end_time.errors|striptags }}</div></td>
+              <td style="max-width:90px">{{ form.slot_minutes }}{{ form.slot_minutes.errors }}</td>
+              <td>{{ form.is_active }}</td>
+              <td>{% if form.instance.pk %}{{ form.DELETE }}{% endif %}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table></div>
+        <div><button class="btn btn-primary" type="submit">Save working hours</button></div>
+      </form>
+    </section>
+    <aside class="stack">
+      <section class="card">
+        <h3>Add a day off</h3>
+        <form method="post" class="form" novalidate>
+          {% csrf_token %}
+          <input type="hidden" name="action" value="day_off">
+          {% include "partials/_form.html" with form=day_off_form %}
+          <button class="btn btn-ghost" type="submit">Add day off</button>
+        </form>
+      </section>
+      <section class="card">
+        <h3>Upcoming days off</h3>
+        <ul class="list">
+          {% for day in days_off %}
+          <li><span>{{ day.date|date:"D d M Y" }}<br><span class="small muted">{{ day.reason }}</span></span>
+            <form method="post">{% csrf_token %}<input type="hidden" name="action" value="remove_day_off"><input type="hidden" name="day_off" value="{{ day.pk }}"><button class="btn btn-danger btn-sm" type="submit">Remove</button></form></li>
+          {% empty %}<li class="muted small" style="display:block">No days off planned.</li>{% endfor %}
+        </ul>
+      </section>
+    </aside>
+  </div>
+</div>
+{% endblock %}

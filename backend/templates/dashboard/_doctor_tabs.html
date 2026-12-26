@@ -1,0 +1,8 @@
+{% with name=request.resolver_match.url_name %}
+<nav class="dash-tabs" aria-label="Doctor dashboard">
+  <a href="{% url 'dashboard:doctor' %}" {% if name == 'doctor' %}class="active"{% endif %}>Appointments</a>
+  <a href="{% url 'dashboard:doctor_schedule' %}" {% if name == 'doctor_schedule' %}class="active"{% endif %}>Working hours</a>
+  <a href="{% url 'dashboard:doctor_profile' %}" {% if name == 'doctor_profile' %}class="active"{% endif %}>Profile &amp; specialties</a>
+  <a href="{{ doctor.get_absolute_url }}">Public page ↗</a>
+</nav>
+{% endwith %}

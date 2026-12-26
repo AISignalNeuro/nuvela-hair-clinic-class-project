@@ -1,0 +1,40 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Treatments{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head">
+    <span class="eyebrow">Treatments</span>
+    <h1>Hair, beard and eyebrow treatments</h1>
+    <p>Every treatment starts with a consultation. Prices are all-inclusive starting prices.</p>
+  </div>
+  <div class="row" style="margin-bottom:16px">
+    <a class="btn btn-sm {% if not category %}btn-primary{% else %}btn-ghost{% endif %}" href="?category=">All</a>
+    {% for value, label in categories %}<a class="btn btn-sm {% if category == value %}btn-primary{% else %}btn-ghost{% endif %}" href="?category={{ value }}">{{ label }}</a>{% endfor %}
+  </div>
+  <div class="grid grid-3">
+    {% for service in services %}{% with copy=service|tr:content_locale %}
+    <article class="card service-card">
+      <span class="eyebrow">{{ service.get_category_display }}</span>
+      <h3><a href="{% url 'clinic:service_detail' service.slug %}">{{ copy.title }}</a></h3>
+      <p class="small muted">{{ copy.summary|truncatewords:26 }}</p>
+      <div class="spread"><span class="price">from {{ service.price_from|money:service.currency }}{% if service.price_unit %} / {{ service.price_unit }}{% endif %}</span><a class="btn btn-ghost btn-sm" href="{% url 'clinic:service_detail' service.slug %}">Details</a></div>
+    </article>{% endwith %}
+    {% empty %}<div class="empty">No treatments in this category.</div>{% endfor %}
+  </div>
+
+  {% if packages %}
+  <section class="section">
+    <span class="eyebrow">Packages</span><h2>All-inclusive packages</h2>
+    <div class="grid grid-3">
+      {% for package in packages %}{% with copy=package|tr:content_locale %}
+      <div class="card">{% if package.is_popular %}<span class="badge badge-gold">Most booked</span>{% endif %}
+        <h3 style="margin-top:6px">{{ copy.name }}</h3><p class="small muted">{{ copy.tagline }}</p>
+        <p class="price" style="font-size:1.3rem">from {{ package.price_from|money:package.currency }}</p>
+        <p class="small muted">{{ package.includes|length }} services included</p>
+      </div>{% endwith %}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  <p><a class="btn btn-ghost" href="{% url 'clinic:gallery' %}">See before / after results →</a></p>
+</div>
+{% endblock %}

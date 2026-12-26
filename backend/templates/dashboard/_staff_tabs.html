@@ -1,0 +1,9 @@
+{% with name=request.resolver_match.url_name %}
+<nav class="dash-tabs" aria-label="Clinic dashboard">
+  {% if perms.appointments.view_clinic_stats %}<a href="{% url 'dashboard:staff' %}" {% if name == 'staff' %}class="active"{% endif %}>Appointments</a>{% endif %}
+  {% if perms.appointments.handle_leads %}<a href="{% url 'dashboard:leads' %}" {% if name == 'leads' %}class="active"{% endif %}>Contact messages</a>{% endif %}
+  {% if perms.accounts.manage_users %}<a href="{% url 'dashboard:users' %}" {% if name == 'users' %}class="active"{% endif %}>Users &amp; roles</a>{% endif %}
+  {% if perms.doctors.moderate_reviews %}<a href="{% url 'dashboard:editor' %}" {% if name == 'editor' %}class="active"{% endif %}>Content &amp; reviews</a>{% endif %}
+  {% if user.is_staff %}<a href="/admin/">Django admin ↗</a>{% endif %}
+</nav>
+{% endwith %}

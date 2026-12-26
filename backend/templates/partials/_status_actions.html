@@ -1,0 +1,10 @@
+{# Status buttons for one appointment; works as AJAX (fetch) or a normal post. #}
+{% if appointment.allowed_next_statuses %}
+<form method="post" action="{% url 'dashboard:appointment_status' appointment.reference %}" class="actions" data-ajax-status>
+  {% csrf_token %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+  {% if "CONFIRMED" in appointment.allowed_next_statuses %}<button class="btn btn-ghost btn-sm" name="status" value="CONFIRMED">Confirm</button>{% endif %}
+  {% if "COMPLETED" in appointment.allowed_next_statuses %}<button class="btn btn-ok btn-sm" name="status" value="COMPLETED">Complete</button>{% endif %}
+  {% if "CANCELED" in appointment.allowed_next_statuses %}<button class="btn btn-danger btn-sm" name="status" value="CANCELED">Cancel</button>{% endif %}
+</form>
+{% else %}<span class="muted small">No further actions</span>{% endif %}

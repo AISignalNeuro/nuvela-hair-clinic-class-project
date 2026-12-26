@@ -1,0 +1,19 @@
+{% load nuvela %}{% with copy=doctor|tr:content_locale %}
+<article class="card doctor-card">
+  <div class="top">
+    {% avatar doctor.initials doctor.hue %}
+    <div>
+      <h3><a href="{{ doctor.get_absolute_url }}">{{ doctor.name }}</a></h3>
+      <div class="role">{{ copy.role }}</div>
+    </div>
+  </div>
+  <div class="chips">{% for s in doctor.specialties.all %}<span class="chip">{{ s.name }}</span>{% endfor %}</div>
+  <div class="foot">
+    <span class="small">
+      {% if doctor.rating_count %}{{ doctor.rating_avg|stars }} <span class="muted">{{ doctor.rating_avg|floatformat:1 }} ({{ doctor.rating_count }})</span>{% else %}<span class="muted">No reviews yet</span>{% endif %}
+      · <span class="muted">{{ doctor.years_experience }} yrs</span>
+    </span>
+    {% if doctor.accepts_appointments %}<a class="btn btn-primary btn-sm" href="{{ doctor.get_absolute_url }}#calendar">Book</a>{% else %}<span class="badge badge-muted">Patient care</span>{% endif %}
+  </div>
+</article>
+{% endwith %}

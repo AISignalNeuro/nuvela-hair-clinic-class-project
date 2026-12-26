@@ -1,0 +1,56 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}My dashboard{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head">
+    <div><span class="eyebrow">Patient dashboard</span><h1 style="margin:0">Hello, {{ user.full_name|default:user.display_name }}</h1></div>
+    <div class="row"><a class="btn btn-ghost" href="{% url 'accounts:profile' %}">Profile</a><a class="btn btn-primary" href="{% url 'doctors:list' %}">Book a visit</a></div>
+  </div>
+  {% if not user.is_verified %}<div class="alert alert-warning" style="margin-bottom:16px">Confirm your e-mail or phone to book visits. <a href="{% url 'accounts:verify_required' %}">Verify now</a></div>{% endif %}
+
+  <div class="stats" style="margin-bottom:18px">
+    <div class="stat accent"><div class="label">Upcoming visits</div><div class="value">{{ upcoming|length }}</div></div>
+    <div class="stat"><div class="label">Past &amp; canceled</div><div class="value">{{ history.paginator.count }}</div></div>
+    <div class="stat"><div class="label">Reviews to write</div><div class="value">{{ to_review|length }}</div></div>
+    <div class="stat"><div class="label">Verified</div><div class="value" style="font-size:1rem;margin-top:10px">{% if user.email_verified %}<span class="badge badge-ok">E-mail</span>{% endif %} {% if user.phone_verified %}<span class="badge badge-ok">Phone</span>{% endif %}{% if not user.is_verified %}<span class="badge badge-warn">Not yet</span>{% endif %}</div></div>
+  </div>
+
+  <div class="grid grid-2">
+    <section class="card">
+      <h2>Upcoming visits</h2>
+      <ul class="list">
+        {% for a in upcoming %}
+        <li><span><strong>{{ a.starts_at|date:"D d M · H:i" }}</strong><br><span class="small muted">{{ a.doctor.name }}{% if a.service %}{% with s=a.service|tr:content_locale %} · {{ s.short_title }}{% endwith %}{% endif %}</span></span>
+          <span class="row"><span class="badge {{ a.status|status_class }}">{{ a.get_status_display }}</span><a class="btn btn-ghost btn-sm" href="{{ a.get_absolute_url }}">Open</a></span></li>
+        {% empty %}<li class="empty" style="display:block">No upcoming visits. <a href="{% url 'doctors:list' %}">Find a doctor</a></li>{% endfor %}
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Rate your doctor</h2>
+      <ul class="list">
+        {% for a in to_review %}<li><span>{{ a.doctor.name }}<br><span class="small muted">{{ a.starts_at|date:"d M Y" }}</span></span><a class="btn btn-gold btn-sm" href="{{ a.get_absolute_url }}">Write a review</a></li>
+        {% empty %}<li class="muted small" style="display:block">Nothing to review right now.</li>{% endfor %}
+      </ul>
+      {% if my_reviews %}<h3 style="margin-top:14px">My reviews</h3><ul class="list small">{% for r in my_reviews %}<li><span>{{ r.doctor.name }}</span>{{ r.rating|stars }}</li>{% endfor %}</ul>{% endif %}
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:18px">
+    <h2>History</h2>
+    {% if history %}
+    <div class="table-wrap"><table class="table">
+      <thead><tr><th>Reference</th><th>Date</th><th>Doctor</th><th>Status</th><th></th></tr></thead>
+      <tbody>{% for a in history %}<tr><td class="mono">{{ a.reference }}</td><td>{{ a.starts_at|date:"d M Y H:i"|default:"—" }}</td><td>{{ a.doctor.name|default:"—" }}</td><td><span class="badge {{ a.status|status_class }}">{{ a.get_status_display }}</span></td><td><a href="{{ a.get_absolute_url }}">Details</a></td></tr>{% endfor %}</tbody>
+    </table></div>
+    {% include "partials/_pagination.html" with page=history %}
+    {% else %}<div class="empty">No past visits yet.</div>{% endif %}
+  </section>
+
+  {% if requests %}
+  <section class="card" style="margin-top:18px">
+    <h2>Consultation requests</h2>
+    <ul class="list">{% for a in requests %}<li><span class="mono">{{ a.reference }}</span><span class="small muted">{{ a.created_at|date:"d M Y" }}</span><span class="badge {{ a.status|status_class }}">{{ a.get_status_display }}</span></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

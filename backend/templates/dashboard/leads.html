@@ -1,0 +1,28 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Contact messages{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head"><div><span class="eyebrow">Clinic dashboard</span><h1 style="margin:0">Contact messages</h1></div></div>
+  {% include "dashboard/_staff_tabs.html" %}
+  <form method="get" class="filters card card-tight">
+    <div><label for="q">Search</label><input id="q" type="search" name="q" value="{{ q }}" placeholder="Name, e-mail, text, reference"></div>
+    <div><label for="status">Status</label><select id="status" name="status"><option value="">All</option>{% for value, label in statuses %}<option value="{{ value }}" {% if status == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+    <button class="btn btn-primary" type="submit">Filter</button>
+  </form>
+  <div class="table-wrap" style="margin-top:14px"><table class="table">
+    <thead><tr><th>Reference</th><th>From</th><th>Subject</th><th>Message</th><th>Status</th></tr></thead>
+    <tbody>
+      {% for lead in page_obj %}
+      <tr>
+        <td class="mono">{{ lead.reference }}<br><span class="small muted">{{ lead.created_at|date:"d M H:i" }}</span></td>
+        <td>{{ lead.full_name }}<br><a class="small" href="mailto:{{ lead.email }}">{{ lead.email }}</a></td>
+        <td>{{ lead.get_subject_display }}</td>
+        <td class="small" style="max-width:340px">{{ lead.message|truncatewords:30 }}</td>
+        <td><select data-ajax-lead data-url="{% url 'dashboard:lead_status' lead.pk %}" aria-label="Status of {{ lead.reference }}">{% for value, label in statuses %}<option value="{{ value }}" {% if lead.status == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></td>
+      </tr>
+      {% empty %}<tr><td colspan="5"><div class="empty">No messages.</div></td></tr>{% endfor %}
+    </tbody>
+  </table></div>
+  {% include "partials/_pagination.html" with page=page_obj %}
+</div>
+{% endblock %}

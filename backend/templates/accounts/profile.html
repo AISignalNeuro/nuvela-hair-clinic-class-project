@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}My profile{% endblock %}
+{% block content %}
+<div class="container layout-side" style="margin-top:28px">
+  <div class="card">
+    <h1>My profile</h1>
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      {% include "partials/_form.html" %}
+      <div class="row"><button class="btn btn-primary" type="submit">Save</button><a class="btn btn-ghost" href="{% url 'accounts:password_change' %}">Change password</a></div>
+    </form>
+  </div>
+  <aside class="card">
+    <h3>Account</h3>
+    <dl class="kv">
+      <dt>Role</dt><dd>{{ user.get_role_display }}</dd>
+      <dt>E-mail</dt><dd>{% if user.email_verified %}<span class="badge badge-ok">Confirmed</span>{% else %}<span class="badge badge-warn">Not confirmed</span>{% endif %}</dd>
+      <dt>Phone</dt><dd>{% if user.phone_verified %}<span class="badge badge-ok">Confirmed</span>{% else %}<a href="{% url 'accounts:verify_phone' %}">Confirm by SMS</a>{% endif %}</dd>
+      <dt>Signed in with</dt><dd>{{ request.session.login_method|default:"password" }}</dd>
+      <dt>Member since</dt><dd>{{ user.date_joined|date:"d M Y" }}</dd>
+    </dl>
+  </aside>
+</div>
+{% endblock %}

@@ -1,0 +1,86 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}{{ doctor.name }}{% endblock %}
+{% block description %}{{ copy.role }} at Nuvela Hair Clinic. See free times and book online.{% endblock %}
+{% block head %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head row" style="gap:18px;align-items:center">
+    {% avatar doctor.initials doctor.hue "lg" %}
+    <div>
+      <span class="eyebrow">{{ copy.role }}</span>
+      <h1 style="margin:0">{{ doctor.name }}</h1>
+      <div class="row small" style="margin-top:6px">
+        {% if rating_summary.count %}{{ rating_summary.average|stars }} <strong>{{ rating_summary.average|floatformat:1 }}</strong> <span class="muted">({{ rating_summary.count }} review{{ rating_summary.count|pluralize }})</span>{% else %}<span class="muted">No reviews yet</span>{% endif %}
+        <span class="muted">· {{ doctor.years_experience }} years of experience · speaks {{ doctor.languages|join:", "|upper }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="layout-side">
+    <div class="stack">
+      <section class="card">
+        <h2>About</h2>
+        <p>{{ copy.bio }}</p>
+        <div class="chips">{% for s in doctor.specialties.all %}<span class="chip">{{ s.name }}</span>{% endfor %}{% for t in copy.specialties %}<span class="badge badge-gold">{{ t }}</span>{% endfor %}</div>
+        {% if doctor.services.all %}
+        <h3 style="margin-top:18px">Treatments</h3>
+        <div class="row">{% for service in doctor.services.all %}{% with c=service|tr:content_locale %}<a class="btn btn-ghost btn-sm" href="{% url 'clinic:service_detail' service.slug %}">{{ c.short_title }}</a>{% endwith %}{% endfor %}</div>
+        {% endif %}
+      </section>
+
+      {% if doctor.accepts_appointments %}
+      <section class="card" id="calendar" data-calendar data-slots-url="{% url 'doctors:slots' doctor.slug %}" data-book-url="{% url 'appointments:book' doctor.slug %}">
+        <div class="spread"><h2 style="margin:0">Free times</h2><span class="small muted">Istanbul time (GMT+3)</span></div>
+        <p class="small muted">Choose a day, then a time. Days without free times are greyed out.</p>
+        <div class="calendar" role="group" aria-label="Next 14 days">
+          {% for day in days %}
+          <button type="button" class="cal-day{% if not day.free %} none{% endif %}" data-day="{{ day.date|date:'Y-m-d' }}" data-label="{{ day.date|date:'l, d F' }}" {% if not day.free %}disabled{% endif %}>
+            <span class="dow">{{ day.date|date:"D" }}</span><span class="num">{{ day.date|date:"j" }}</span><span class="free">{% if day.free %}{{ day.free }} free{% else %}—{% endif %}</span>
+          </button>
+          {% endfor %}
+        </div>
+        <h3 style="margin-top:18px" data-slots-title>Select a day</h3>
+        <div class="slots" data-slots aria-live="polite"><noscript>Enable JavaScript to load free times.</noscript></div>
+        {% if not user.is_authenticated %}<p class="small muted">You will be asked to sign in before confirming.</p>{% endif %}
+      </section>
+      {% endif %}
+
+      <section class="card" id="reviews">
+        <h2>Patient reviews</h2>
+        {% for review in reviews_page %}
+          <div class="review">
+            <div class="spread"><span>{{ review.rating|stars }} <strong>{{ review.patient.full_name|default:"Patient"|truncatewords:1 }}</strong></span><span class="small muted">{{ review.created_at|date:"d M Y" }}</span></div>
+            {% if review.comment %}<p style="margin:6px 0 0">{{ review.comment }}</p>{% endif %}
+          </div>
+        {% empty %}
+          <div class="empty">No reviews yet. Patients can review a doctor after a completed visit.</div>
+        {% endfor %}
+        {% include "partials/_pagination.html" with page=reviews_page param="reviews" %}
+      </section>
+    </div>
+
+    <aside class="stack">
+      <div class="card">
+        <h3>Consultation</h3>
+        <dl class="kv">
+          <dt>Fee</dt><dd>{% if doctor.consultation_fee %}{{ doctor.consultation_fee|money }}{% else %}Free{% endif %}</dd>
+          <dt>Languages</dt><dd>{{ doctor.languages|join:", "|upper }}</dd>
+        </dl>
+        {% if working_hours %}
+        <h3 style="margin-top:16px">Weekly hours</h3>
+        {% regroup working_hours by get_weekday_display as week %}
+        <ul class="list small">{% for day in week %}<li><span>{{ day.grouper }}</span><span class="mono">{% for block in day.list %}{{ block.start_time|time:"H:i" }}–{{ block.end_time|time:"H:i" }}{% if not forloop.last %}, {% endif %}{% endfor %}</span></li>{% endfor %}</ul>
+        {% endif %}
+      </div>
+      <div class="card">
+        <h3>Where</h3>
+        <p class="small">{% firstof doctor.office_address site.address.street %}, {{ site.address.district }}, {{ site.address.city }}</p>
+        <div class="map" data-map data-lat="{{ map_lat }}" data-lng="{{ map_lng }}" data-label="{{ doctor.name }} · Nuvela"></div>
+        <a class="small" href="{{ site.mapLinkUrl }}" target="_blank" rel="noopener">Open in OpenStreetMap</a>
+      </div>
+      {% if recent %}<div class="card card-tight"><h3>Recently viewed</h3>{% for d in recent %}<a class="btn btn-ghost btn-sm" style="margin:3px" href="{{ d.get_absolute_url }}">{{ d.name }}</a>{% endfor %}</div>{% endif %}
+    </aside>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>{% endblock %}

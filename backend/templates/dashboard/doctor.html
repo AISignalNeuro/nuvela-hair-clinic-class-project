@@ -1,0 +1,60 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Doctor dashboard{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head">
+    <div><span class="eyebrow">Doctor dashboard</span><h1 style="margin:0">{{ doctor.name }}</h1></div>
+    <span class="small muted">{% now "l, d F Y" %}</span>
+  </div>
+  {% include "dashboard/_doctor_tabs.html" %}
+  {% if not has_hours %}<div class="alert alert-warning" style="margin-bottom:16px">You have no working hours yet, so patients cannot book you. <a href="{% url 'dashboard:doctor_schedule' %}">Add working hours</a></div>{% endif %}
+
+  <div class="stats" style="margin-bottom:18px">
+    <div class="stat accent"><div class="label">Today</div><div class="value">{{ today_visits|length }}</div></div>
+    <div class="stat"><div class="label">Next 7 days</div><div class="value">{{ week_count }}</div></div>
+    <div class="stat"><div class="label">Completed visits</div><div class="value">{{ completed_count }}</div></div>
+    <div class="stat"><div class="label">Rating</div><div class="value">{% if rating.count %}{{ rating.average|floatformat:1 }}<span class="small muted"> / 5 · {{ rating.count }}</span>{% else %}—{% endif %}</div></div>
+  </div>
+
+  <div class="grid grid-2">
+    <section class="card">
+      <h2>Today's schedule</h2>
+      <ul class="list">
+        {% for a in today_visits %}
+        <li data-row>
+          <span class="row"><span class="timeline-time">{{ a.starts_at|time:"H:i" }}</span>
+            <span>{% if a.patient %}<a href="{% url 'dashboard:patient_info' a.patient.pk %}">{{ a.full_name }}</a>{% else %}{{ a.full_name }}{% endif %}<br><span class="small muted">{% with s=a.service|tr:content_locale %}{{ s.short_title|default:"General consultation" }}{% endwith %}</span></span></span>
+          <span class="row"><span class="badge {{ a.status|status_class }}" data-status-badge>{{ a.get_status_display }}</span>{% include "partials/_status_actions.html" with appointment=a %}</span>
+        </li>
+        {% empty %}<li class="empty" style="display:block">No visits today.</li>{% endfor %}
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Latest reviews</h2>
+      {% for r in latest_reviews %}<div class="review"><span>{{ r.rating|stars }}</span> <span class="small muted">{{ r.created_at|date:"d M" }}</span><p class="small" style="margin:4px 0 0">{{ r.comment|truncatewords:24 }}</p></div>
+      {% empty %}<p class="muted small">No reviews yet.</p>{% endfor %}
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Upcoming appointments</h2>
+    {% if upcoming %}
+    <div class="table-wrap"><table class="table">
+      <thead><tr><th>When</th><th>Patient</th><th>Treatment</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody>
+        {% for a in upcoming %}
+        <tr data-row>
+          <td><strong>{{ a.starts_at|date:"D d M" }}</strong> {{ a.starts_at|time:"H:i" }}</td>
+          <td>{% if a.patient %}<a href="{% url 'dashboard:patient_info' a.patient.pk %}">{{ a.full_name }}</a>{% else %}{{ a.full_name }}{% endif %}<br><span class="small muted">{{ a.phone }}</span></td>
+          <td>{% with s=a.service|tr:content_locale %}{{ s.short_title|default:"General" }}{% endwith %}</td>
+          <td><span class="badge {{ a.status|status_class }}" data-status-badge>{{ a.get_status_display }}</span></td>
+          <td>{% include "partials/_status_actions.html" with appointment=a %}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table></div>
+    {% include "partials/_pagination.html" with page=upcoming %}
+    {% else %}<div class="empty">No upcoming appointments after today.</div>{% endif %}
+  </section>
+</div>
+{% endblock %}

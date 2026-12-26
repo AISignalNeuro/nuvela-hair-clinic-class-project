@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Verify your account{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="card auth-card">
+    <h1>Verify your account</h1>
+    <p>To protect doctors' calendars, booking needs a confirmed e-mail address <em>or</em> phone number.</p>
+    <dl class="kv">
+      <dt>E-mail</dt><dd>{{ user.email|default:"—" }} {% if user.email_verified %}<span class="badge badge-ok">Confirmed</span>{% else %}<span class="badge badge-warn">Not confirmed</span>{% endif %}</dd>
+      <dt>Phone</dt><dd>{{ user.phone|default:"—" }} {% if user.phone_verified %}<span class="badge badge-ok">Confirmed</span>{% else %}<span class="badge badge-warn">Not confirmed</span>{% endif %}</dd>
+    </dl>
+    <div class="row" style="margin-top:18px">
+      {% if user.email and not user.email_verified %}
+      <form method="post" action="{% url 'accounts:resend_verification' %}">{% csrf_token %}<button class="btn btn-ghost" type="submit">E-mail me a link</button></form>
+      {% endif %}
+      <a class="btn btn-primary" href="{% url 'accounts:verify_phone' %}">Verify by SMS code</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

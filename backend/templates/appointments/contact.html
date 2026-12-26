@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Contact{% endblock %}
+{% block head %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">{% endblock %}
+{% block content %}
+<div class="container layout-side" style="margin-top:28px">
+  <div class="card">
+    <h1>Contact us</h1>
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      {% include "partials/_form.html" %}
+      <button class="btn btn-primary" type="submit">Send message</button>
+    </form>
+  </div>
+  <aside class="card">
+    <h3>{{ site.name }}</h3>
+    <p class="small">{{ site.address.street }}<br>{{ site.address.postalCode }} {{ site.address.district }}, {{ site.address.city }}<br>{{ site.phone }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <div class="map" data-map data-lat="{{ site.geo.lat }}" data-lng="{{ site.geo.lng }}" data-label="{{ site.name }}"></div>
+  </aside>
+</div>
+{% endblock %}
+{% block scripts %}<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>{% endblock %}

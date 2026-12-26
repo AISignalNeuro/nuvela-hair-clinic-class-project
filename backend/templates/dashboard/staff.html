@@ -1,0 +1,48 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Clinic dashboard{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="dash-head"><div><span class="eyebrow">{{ user.get_role_display }} dashboard</span><h1 style="margin:0">Clinic overview</h1></div><span class="small muted">{% now "l, d F Y" %}</span></div>
+  {% include "dashboard/_staff_tabs.html" %}
+
+  <div class="stats" style="margin-bottom:18px">
+    <div class="stat accent"><div class="label">Visits today</div><div class="value">{{ today_count }}</div></div>
+    <div class="stat"><div class="label">Pending</div><div class="value">{{ counts|get_item:"PENDING"|default:0 }}</div></div>
+    <div class="stat"><div class="label">Confirmed</div><div class="value">{{ counts|get_item:"CONFIRMED"|default:0 }}</div></div>
+    <div class="stat"><div class="label">Completed</div><div class="value">{{ counts|get_item:"COMPLETED"|default:0 }}</div></div>
+    <div class="stat"><div class="label">New messages</div><div class="value">{{ new_leads }}</div></div>
+    <div class="stat"><div class="label">Patients</div><div class="value">{{ patients }}</div></div>
+  </div>
+
+  <div class="card card-tight" style="margin-bottom:18px">
+    <div class="row small">{% for d in per_doctor %}<span class="chip">{{ d.name }}: {{ d.n }} upcoming</span>{% endfor %}</div>
+  </div>
+
+  <form method="get" class="filters card card-tight">
+    <div><label for="id_q">Search</label>{{ form.q }}</div>
+    <div><label for="id_status">Status</label>{{ form.status }}</div>
+    <div><label for="id_doctor">Doctor</label>{{ form.doctor }}</div>
+    <div><label for="id_day">Day</label>{{ form.day }}</div>
+    <div><label for="id_kind">Type</label>{{ form.kind }}</div>
+    <button class="btn btn-primary" type="submit">Filter</button>
+    <a class="btn btn-ghost" href="{% url 'dashboard:staff' %}">Reset</a>
+  </form>
+
+  <div class="table-wrap" style="margin-top:14px"><table class="table">
+    <thead><tr><th>Reference</th><th>Patient</th><th>Doctor / when</th><th>Treatment</th><th>Status</th><th>Actions</th></tr></thead>
+    <tbody>
+      {% for a in page_obj %}
+      <tr data-row>
+        <td class="mono"><a href="{{ a.get_absolute_url }}">{{ a.reference }}</a><br><span class="small muted">{{ a.created_at|date:"d M H:i" }}</span></td>
+        <td>{% if a.patient %}<a href="{% url 'dashboard:patient_info' a.patient.pk %}">{{ a.full_name }}</a>{% else %}{{ a.full_name }}{% endif %}<br><span class="small muted">{{ a.phone }} · {{ a.get_contact_channel_display }}</span></td>
+        <td>{% if a.doctor %}{{ a.doctor.name }}<br><span class="small muted">{{ a.starts_at|date:"D d M H:i" }}</span>{% else %}<span class="badge badge-gold">Website request</span>{% if a.preferred_date %}<br><span class="small muted">prefers {{ a.preferred_date|date:"d M" }}</span>{% endif %}{% endif %}</td>
+        <td>{% with s=a.service|tr:content_locale %}{{ s.short_title|default:"—" }}{% endwith %}</td>
+        <td><span class="badge {{ a.status|status_class }}" data-status-badge>{{ a.get_status_display }}</span></td>
+        <td>{% include "partials/_status_actions.html" with appointment=a %}</td>
+      </tr>
+      {% empty %}<tr><td colspan="6"><div class="empty">No appointments match these filters.</div></td></tr>{% endfor %}
+    </tbody>
+  </table></div>
+  {% include "partials/_pagination.html" with page=page_obj %}
+</div>
+{% endblock %}

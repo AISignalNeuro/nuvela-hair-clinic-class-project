@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Free consultation request{% endblock %}
+{% block content %}
+<div class="container layout-side" style="margin-top:28px">
+  <div class="card">
+    <span class="eyebrow">No account needed</span>
+    <h1>Request a free consultation</h1>
+    <p class="muted">Not sure which doctor or treatment you need? Leave your details and our patient-care team will call you back within 24 hours.</p>
+    <form method="post" class="form" novalidate>
+      {% csrf_token %}
+      {% include "partials/_form.html" %}
+      <button class="btn btn-primary btn-block" type="submit">Send request</button>
+    </form>
+  </div>
+  <aside class="card">
+    <h3>Prefer to choose a time yourself?</h3>
+    <p class="small">Pick a doctor and book a free slot directly from their calendar.</p>
+    <a class="btn btn-ghost btn-block" href="{% url 'doctors:list' %}">See doctors' calendars</a>
+  </aside>
+</div>
+{% endblock %}

@@ -1,0 +1,16 @@
+{# One form field with label, help text and errors. Usage: include "partials/_field.html" with field=form.email #}
+<div class="field{% if field.errors %} has-error{% endif %}">
+  {% if field.widget_type == "checkbox" %}
+    <label class="check">{{ field }} <span>{{ field.label }}</span></label>
+  {% elif field.widget_type == "checkboxselectmultiple" or field.widget_type == "radioselect" %}
+    <label>{{ field.label }}</label>
+    <div class="choice-list">{% for choice in field %}<label>{{ choice.tag }} <span>{{ choice.choice_label }}</span></label>{% endfor %}</div>
+  {% elif field.is_hidden %}
+    {{ field }}
+  {% else %}
+    <label for="{{ field.id_for_label }}">{{ field.label }}{% if field.field.required %} <span aria-hidden="true" style="color:var(--danger)">*</span>{% endif %}</label>
+    {{ field }}
+  {% endif %}
+  {% if field.help_text %}<div class="help">{{ field.help_text|safe }}</div>{% endif %}
+  {% if field.errors %}<ul class="errors">{% for error in field.errors %}<li>{{ error }}</li>{% endfor %}</ul>{% endif %}
+</div>

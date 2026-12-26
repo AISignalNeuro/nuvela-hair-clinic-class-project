@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Before / after results{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head">
+    <span class="eyebrow">Results</span>
+    <h1>Before / after cases</h1>
+    <p>Anonymised cases with graft counts and the time since the procedure. The website draws each case as an illustration, so no patient photos are published.</p>
+  </div>
+  <div class="row" style="margin-bottom:16px">
+    <a class="btn btn-sm {% if not category %}btn-primary{% else %}btn-ghost{% endif %}" href="?category=">All</a>
+    {% for value, label in categories %}<a class="btn btn-sm {% if category == value %}btn-primary{% else %}btn-ghost{% endif %}" href="?category={{ value }}">{{ label }}</a>{% endfor %}
+  </div>
+  <div class="grid grid-3">
+    {% for case in cases %}{% with c=case|tr:content_locale s=case.service|tr:content_locale %}
+    <article class="card">
+      <div class="cover teal">{{ case.grafts }} grafts · {{ case.months_after }} months</div>
+      <span class="eyebrow">{{ s.short_title }}</span>
+      <p>{{ c.highlight }}</p>
+      <div class="chips">{% for tag in c.tags %}<span class="chip">{{ tag }}</span>{% endfor %}</div>
+      <p class="small muted" style="margin-top:10px">{{ case.gender|capfirst }}, {{ case.age }} · {{ case.country }}</p>
+    </article>{% endwith %}
+    {% empty %}<div class="empty">No cases yet.</div>{% endfor %}
+  </div>
+  {% include "partials/_pagination.html" with page=page_obj %}
+</div>
+{% endblock %}

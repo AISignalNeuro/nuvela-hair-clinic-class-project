@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Link expired{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="card auth-card">
+    <h1>This link is not valid</h1>
+    <p>The confirmation link has expired or was already used. Sign in and request a new one.</p>
+    <a class="btn btn-primary" href="{% url 'accounts:verify_required' %}">Request a new link</a>
+  </div>
+</div>
+{% endblock %}

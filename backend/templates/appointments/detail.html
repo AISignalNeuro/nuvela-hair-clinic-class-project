@@ -1,0 +1,58 @@
+{% extends "base.html" %}{% load nuvela %}
+{% block title %}Appointment {{ appointment.reference }}{% endblock %}
+{% block content %}
+<div class="container layout-side" style="margin-top:28px">
+  <div class="card" data-row>
+    <div class="spread">
+      <div><span class="eyebrow">{% if appointment.is_visit %}Doctor visit{% else %}Consultation request{% endif %}</span><h1 style="margin:0">{{ appointment.reference }}</h1></div>
+      <span class="badge {{ appointment.status|status_class }}" data-status-badge>{{ appointment.get_status_display }}</span>
+    </div>
+    <dl class="kv" style="margin-top:20px">
+      {% if appointment.doctor %}<dt>Doctor</dt><dd><a href="{{ appointment.doctor.get_absolute_url }}">{{ appointment.doctor.name }}</a></dd>{% endif %}
+      {% if appointment.starts_at %}<dt>When</dt><dd>{{ appointment.starts_at|date:"l, d F Y" }} · {{ appointment.starts_at|time:"H:i" }}–{{ appointment.ends_at|time:"H:i" }}</dd>{% endif %}
+      {% if appointment.preferred_date %}<dt>Preferred date</dt><dd>{{ appointment.preferred_date|date:"d F Y" }}</dd>{% endif %}
+      {% if appointment.service %}{% with c=appointment.service|tr:content_locale %}<dt>Treatment</dt><dd>{{ c.title }}</dd>{% endwith %}{% endif %}
+      <dt>Patient</dt><dd>{{ appointment.full_name }}</dd>
+      {% if can_manage %}<dt>Phone</dt><dd>{{ appointment.phone|default:"—" }}</dd><dt>E-mail</dt><dd>{{ appointment.email|default:"—" }}</dd>{% endif %}
+      <dt>Contact by</dt><dd>{{ appointment.get_contact_channel_display }}</dd>
+      {% if appointment.note %}<dt>Note</dt><dd style="font-weight:400">{{ appointment.note|linebreaksbr }}</dd>{% endif %}
+      {% if appointment.cancel_reason %}<dt>Cancel reason</dt><dd style="font-weight:400">{{ appointment.cancel_reason }}</dd>{% endif %}
+      {% if can_manage and appointment.staff_note %}<dt>Staff note</dt><dd style="font-weight:400">{{ appointment.staff_note|linebreaksbr }}</dd>{% endif %}
+      <dt>Booked</dt><dd>{{ appointment.created_at|date:"d M Y, H:i" }}</dd>
+    </dl>
+    {% if can_manage %}
+      <h3 style="margin-top:22px">Manage</h3>
+      {% include "partials/_status_actions.html" %}
+      {% if appointment.patient and perms.appointments.view_patient_info %}<p class="small" style="margin-top:10px"><a href="{% url 'dashboard:patient_info' appointment.patient.pk %}">Patient details and history →</a></p>{% endif %}
+    {% endif %}
+  </div>
+  <aside class="stack">
+    {% if can_cancel and not can_manage %}
+    <div class="card">
+      <h3>Cancel appointment</h3>
+      <p class="small muted">Free cancellation until 12 hours before the visit.</p>
+      <form method="post" action="{% url 'appointments:cancel' appointment.reference %}" class="form">
+        {% csrf_token %}
+        {% include "partials/_form.html" with form=cancel_form %}
+        <button class="btn btn-danger btn-block" type="submit">Cancel appointment</button>
+      </form>
+    </div>
+    {% elif appointment.is_upcoming and not can_manage %}
+    <div class="card"><p class="small muted">Online cancellation has closed for this visit. Please call {{ site.phone }}.</p></div>
+    {% endif %}
+    {% if can_review %}
+    <div class="card">
+      <h3>Rate {{ appointment.doctor.name }}</h3>
+      <form method="post" action="{% url 'doctors:review' appointment.reference %}" class="form">
+        {% csrf_token %}
+        {% include "partials/_form.html" with form=review_form %}
+        <button class="btn btn-gold btn-block" type="submit">Send review</button>
+      </form>
+    </div>
+    {% elif appointment.review %}
+    <div class="card"><h3>Your review</h3>{{ appointment.review.rating|stars }}<p class="small">{{ appointment.review.comment }}</p></div>
+    {% endif %}
+    <a class="btn btn-ghost" href="{% url 'dashboard:home' %}">← Back to my dashboard</a>
+  </aside>
+</div>
+{% endblock %}

@@ -1,0 +1,10 @@
+Hello {{ appointment.full_name }},
+
+This is a reminder of your visit{% if appointment.starts_at %} on {{ appointment.starts_at|date:"l, d F · H:i" }}{% endif %}{% if appointment.doctor %} with {{ appointment.doctor.name }}{% endif %}.
+
+Reference: {{ appointment.reference }}
+Details:   {{ public_url }}{{ appointment.get_absolute_url }}
+
+Please arrive 10 minutes early. If you cannot come, cancel online so another patient can use the time.
+
+Nuvela Hair Clinic

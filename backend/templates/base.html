@@ -1,0 +1,26 @@
+{% load static %}<!doctype html>
+<html lang="{{ content_locale }}" dir="{{ content_dir }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token }}">
+  <title>{% block title %}Online appointments{% endblock %} · {{ site.name|default:"Nuvela Hair Clinic" }}</title>
+  <meta name="description" content="{% block description %}Book a consultation with Nuvela's hair transplant doctors in Istanbul.{% endblock %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/portal.css' %}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {% include "partials/_header.html" %}
+  <main id="main">
+    <div class="container">{% include "partials/_messages.html" %}</div>
+    {% block content %}{% endblock %}
+  </main>
+  {% include "partials/_footer.html" %}
+  {% block scripts %}{% endblock %}
+  <script src="{% static 'js/portal.js' %}" defer></script>
+</body>
+</html>

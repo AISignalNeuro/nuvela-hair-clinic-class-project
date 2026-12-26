@@ -1,0 +1,80 @@
+{% extends "base.html" %}{% load nuvela humanize %}
+{% block title %}Book a hair specialist{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow" style="color:#7fd3cf">Online appointments · Istanbul</span>
+    <h1>See a hair specialist <em>this week</em>, without phone calls.</h1>
+    <p>Search Nuvela's doctors by name or specialty, see their free times in a calendar and book your consultation in under a minute. You get the confirmation by e-mail and SMS.</p>
+    <form class="search" action="{% url 'doctors:list' %}" method="get" role="search">
+      {{ search_form.q }}
+      {{ search_form.specialty }}
+      <button class="btn btn-primary" type="submit">Find a doctor</button>
+    </form>
+    <div class="kpis">
+      <div><strong>{{ site.stats.procedures|default:0|intcomma }}+</strong><span>procedures</span></div>
+      <div><strong>{{ site.stats.rating }}/5</strong><span>patient rating</span></div>
+      <div><strong>{{ site.stats.countries }}</strong><span>countries</span></div>
+      <div><strong>3</strong><span>languages: EN · TR · AR</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="spread"><div><span class="eyebrow">Our doctors</span><h2>Book directly in a free slot</h2></div><a class="btn btn-ghost" href="{% url 'doctors:list' %}">All doctors</a></div>
+    <div class="grid grid-3" style="margin-top:14px">{% for doctor in doctors %}{% include "partials/_doctor_card.html" %}{% endfor %}</div>
+    {% if recent %}
+    <p class="small muted" style="margin-top:16px">Recently viewed:
+      {% for d in recent %}<a href="{{ d.get_absolute_url }}">{{ d.name }}</a>{% if not forloop.last %} · {% endif %}{% endfor %}</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="container">
+    <span class="eyebrow">Treatments</span><h2>What we treat</h2>
+    <div class="grid grid-4" style="margin-top:14px">
+      {% for service in services %}{% with copy=service|tr:content_locale %}
+      <a class="card card-tight service-card" href="{% url 'clinic:service_detail' service.slug %}" style="color:inherit;text-decoration:none">
+        <h3>{{ copy.short_title }}</h3>
+        <p class="small muted">{{ copy.tagline }}</p>
+        <span class="price">from {{ service.price_from|money:service.currency }}</span>
+      </a>{% endwith %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid-2">
+    <div>
+      <span class="eyebrow">How it works</span><h2>Three steps to your consultation</h2>
+      <ol class="stack" style="padding-inline-start:20px">
+        <li><strong>Create an account</strong> and confirm your e-mail or phone number (SMS code).</li>
+        <li><strong>Pick a doctor and a free time</strong> from their calendar.</li>
+        <li><strong>Get confirmation and a reminder</strong> 24 hours before your visit. Cancel online up to 12 hours before.</li>
+      </ol>
+      <a class="btn btn-gold" href="{% url 'appointments:request' %}">Not sure? Request a free call-back</a>
+    </div>
+    <div class="card">
+      <span class="eyebrow">Patients say</span>
+      {% for t in testimonials %}
+        <blockquote style="margin:0 0 14px">{{ t.rating|stars }}<br>“{{ t.content|truncatewords:28 }}”<br><span class="small muted">{{ t.patient_name }} · {{ t.country }}</span></blockquote>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="spread"><div><span class="eyebrow">Journal</span><h2>Read before you travel</h2></div><a class="btn btn-ghost" href="{% url 'journal:post_list' %}">All articles</a></div>
+    <div class="grid grid-3" style="margin-top:14px">
+      {% for post in posts %}{% with copy=post|tr:content_locale %}
+      <a class="card card-tight" href="{{ post.get_absolute_url }}" style="color:inherit;text-decoration:none">
+        <div class="cover {{ post.theme }}">{{ post.get_category_display }}</div>
+        <h3>{{ copy.title }}</h3><p class="small muted">{{ copy.excerpt|truncatewords:20 }}</p>
+      </a>{% endwith %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

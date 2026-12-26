@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Request received{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="card auth-card" style="text-align:center">
+    <span class="eyebrow">Thank you</span>
+    <h1>We received your request</h1>
+    <p>Your reference is</p>
+    <p class="mono" style="font-size:1.6rem;font-weight:800;color:var(--navy)">{{ appointment.reference }}</p>
+    <p class="muted">We will contact you within 24 hours by {{ appointment.get_contact_channel_display }}.</p>
+    <a class="btn btn-primary" href="{% url 'doctors:list' %}">Meanwhile, meet our doctors</a>
+  </div>
+</div>
+{% endblock %}

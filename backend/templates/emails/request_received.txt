@@ -1,0 +1,7 @@
+Hello {{ appointment.full_name }},
+
+Thank you for your consultation request. Our patient-care team will contact you within 24 hours{% if appointment.contact_channel == "WHATSAPP" %} on WhatsApp{% elif appointment.contact_channel == "PHONE" %} by phone{% else %} by e-mail{% endif %}.
+
+Your reference: {{ appointment.reference }}
+
+Nuvela Hair Clinic
