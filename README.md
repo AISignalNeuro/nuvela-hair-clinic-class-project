@@ -4,6 +4,9 @@ A full-stack, multilingual website for a (fictional) hair transplant clinic in I
 
 **Live demo:** https://aisignalneuro.github.io/nuvela-hair-clinic/
 
+[![Backend CI](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/backend-ci.yml)
+[![Deploy frontend to GitHub Pages](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/deploy-pages.yml)
+
 ![Nuvela home page](docs/screenshots/home-hero.jpg)
 
 **Contents:** [UI / UX & visual design](#ui--ux--visual-design) · [Backend (Django)](#backend-django) · [Database](#database) · [Features](#features) · [Project structure](#project-structure) · [Getting started](#getting-started) · [API](#api-overview) · [Deployment](#deployment)
