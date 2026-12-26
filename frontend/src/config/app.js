@@ -3,7 +3,7 @@ const trimSlash = (s) => (s || "").replace(/\/+$/, "");
 
 export const APP = {
   // Public URL of the deployed site (used for canonical/hreflang/OG tags and the sitemap).
-  siteUrl: trimSlash(import.meta.env.VITE_SITE_URL) || "https://aisignalneuro.github.io/nuvela-hair-clinic",
+  siteUrl: trimSlash(import.meta.env.VITE_SITE_URL) || "https://aisignalneuro.github.io/nuvela-hair-clinic-class-project",
   // Backend API base, e.g. http://localhost:8000/api/v1 (Django). Empty → demo mode (no network calls).
   apiUrl: trimSlash(import.meta.env.VITE_API_URL),
   googleClientId: import.meta.env.VITE_GOOGLE_CLIENT_ID || "",

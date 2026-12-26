@@ -2,10 +2,10 @@
 
 A full-stack, multilingual website for a (fictional) hair transplant clinic in Istanbul, Turkey.
 
-**Live demo:** https://aisignalneuro.github.io/nuvela-hair-clinic/
+**Live demo:** https://aisignalneuro.github.io/nuvela-hair-clinic-class-project/
 
-[![Backend CI](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/backend-ci.yml)
-[![Deploy frontend to GitHub Pages](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/AISignalNeuro/nuvela-hair-clinic/actions/workflows/deploy-pages.yml)
+[![Backend CI](https://github.com/AISignalNeuro/nuvela-hair-clinic-class-project/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/AISignalNeuro/nuvela-hair-clinic-class-project/actions/workflows/backend-ci.yml)
+[![Deploy frontend to GitHub Pages](https://github.com/AISignalNeuro/nuvela-hair-clinic-class-project/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/AISignalNeuro/nuvela-hair-clinic-class-project/actions/workflows/deploy-pages.yml)
 
 ![Nuvela home page](docs/screenshots/home-hero.jpg)
 

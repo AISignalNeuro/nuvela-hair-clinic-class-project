@@ -10,7 +10,7 @@ import { POSTS } from "../src/content/shared/catalog.js";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = resolve(root, "dist");
-const siteUrl = (process.env.VITE_SITE_URL || "https://aisignalneuro.github.io/nuvela-hair-clinic").replace(/\/+$/, "");
+const siteUrl = (process.env.VITE_SITE_URL || "https://aisignalneuro.github.io/nuvela-hair-clinic-class-project").replace(/\/+$/, "");
 const languages = ["en", "tr", "ar"];
 
 copyFileSync(resolve(dist, "index.html"), resolve(dist, "404.html"));
